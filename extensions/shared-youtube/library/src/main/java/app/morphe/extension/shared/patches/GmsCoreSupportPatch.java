@@ -317,6 +317,14 @@ public class GmsCoreSupportPatch {
                 checkForMicroGUpdate(context);
             }
 
+            // A re-signed or custom MicroG build cannot be reliably verified for background
+            // execution on non-standard Android environments (for example HarmonyOS
+            // compatibility layers), even when the user granted every battery permission.
+            // Skip the informational dialogs for it instead of blocking startup.
+            final boolean showGmsCoreDialogs =
+                    SharedSettings.GMS_CORE_BATTERY_OPTIMIZATION_DIALOG.get()
+                            && !targetGmsCoreInstalled;
+
             // Check if GmsCore is whitelisted from battery optimizations.
             if (context.getPackageManager().hasSystemFeature(PackageManager.FEATURE_AUTOMOTIVE)) {
                 // Ignore Android Automotive devices (Google built-in),
@@ -325,7 +333,7 @@ public class GmsCoreSupportPatch {
             } else if (batteryOptimizationsEnabled(context)) {
                 Logger.printInfo(() -> "GmsCore is not whitelisted from battery optimizations");
 
-                if (SharedSettings.GMS_CORE_BATTERY_OPTIMIZATION_DIALOG.get()) {
+                if (showGmsCoreDialogs) {
                     showBatteryOptimizationDialog(context,
                             "gms_core_dialog_not_whitelisted_using_battery_optimizations_message",
                             "morphe_settings_continue",
@@ -339,7 +347,7 @@ public class GmsCoreSupportPatch {
                 if (client == null) {
                     Logger.printInfo(() -> "GmsCore is not running in the background");
 
-                    if (SharedSettings.GMS_CORE_BATTERY_OPTIMIZATION_DIALOG.get()) {
+                    if (showGmsCoreDialogs) {
                         checkIfDontKillMyAppSupportsManufacturer();
 
                         showBatteryOptimizationDialog(context,
