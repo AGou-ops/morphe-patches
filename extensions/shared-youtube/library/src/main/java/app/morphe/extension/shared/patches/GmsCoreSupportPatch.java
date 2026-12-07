@@ -249,10 +249,17 @@ public class GmsCoreSupportPatch {
             List<VariantPackage> variants = findMicroGVariants(context);
             List<VariantPackage> conflicts = new ArrayList<>();
             boolean officialGmsCoreInstalled = false;
+            boolean targetGmsCoreInstalled = false;
             for (VariantPackage variant : variants) {
                 if (variant.officialMicroG) {
                     if (variant.userId == currentUserId()) {
                         officialGmsCoreInstalled = true;
+                    }
+                } else if (variant.packageName.equals(GMS_CORE_PACKAGE_NAME)) {
+                    // Accept a re-signed or custom build of the configured MicroG. It is not
+                    // treated as the official release, so no update prompt is shown.
+                    if (variant.userId == currentUserId()) {
+                        targetGmsCoreInstalled = true;
                     }
                 } else {
                     conflicts.add(variant);
@@ -276,7 +283,7 @@ public class GmsCoreSupportPatch {
 
             // Verify MicroG-RE is installed. Conflicting installs that were ignored are
             // accepted as well, since they still provide GmsCore.
-            if (!officialGmsCoreInstalled && !conflictsIgnored) {
+            if (!officialGmsCoreInstalled && !targetGmsCoreInstalled && !conflictsIgnored) {
                 Logger.printInfo(() -> "GmsCore was not found");
 
                 // Ask to uninstall only MicroG packages that are installed for any user,

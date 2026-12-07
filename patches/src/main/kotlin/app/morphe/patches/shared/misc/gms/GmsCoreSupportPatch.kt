@@ -551,12 +551,12 @@ fun gmsCoreSupportResourcePatch(
 
                 // Spoof package name and signature.
                 application.appendChild("meta-data") {
-                    setAttribute("android:name", "$GMS_CORE_PACKAGE_NAME.SPOOFED_PACKAGE_NAME")
+                    setAttribute("android:name", "$GMS_CORE_VENDOR_GROUP_ID.android.gms.SPOOFED_PACKAGE_NAME")
                     setAttribute("android:value", fromPackageName)
                 }
 
                 application.appendChild("meta-data") {
-                    setAttribute("android:name", "$GMS_CORE_PACKAGE_NAME.SPOOFED_PACKAGE_SIGNATURE")
+                    setAttribute("android:name", "$GMS_CORE_VENDOR_GROUP_ID.android.gms.SPOOFED_PACKAGE_SIGNATURE")
                     setAttribute("android:value", spoofedPackageSignature)
                 }
 
