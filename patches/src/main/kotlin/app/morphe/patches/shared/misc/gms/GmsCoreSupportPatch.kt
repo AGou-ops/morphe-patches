@@ -49,18 +49,10 @@ internal const val EXTENSION_CLASS =
 internal const val GMS_CORE_PACKAGE_NAME = "com.yenaly1.han1meviewer"
 
 /**
- * Vendor group id used by the MicroG namespaces, such as its permissions and providers.
+ * Legacy namespace used by MicroG for c2dm, GSF, settings and similar components.
+ * Google Play services components use [GMS_CORE_PACKAGE_NAME] instead.
  */
-internal val GMS_CORE_VENDOR_GROUP_ID: String =
-    when {
-        GMS_CORE_PACKAGE_NAME.endsWith(".android.gms") ->
-            GMS_CORE_PACKAGE_NAME.removeSuffix(".android.gms")
-        GMS_CORE_PACKAGE_NAME.endsWith(".gms") ->
-            GMS_CORE_PACKAGE_NAME.removeSuffix(".gms")
-        // Custom application ids keep the two segment vendor id used by MicroG, and replace
-        // only the trailing ".android.gms" with their own suffix.
-        else -> GMS_CORE_PACKAGE_NAME.substringBeforeLast('.')
-    }
+internal const val GMS_CORE_VENDOR_GROUP_ID = "app.revanced"
 
 /**
  * A patch that allows patched Google apps to run without root and under a different package name
@@ -121,14 +113,17 @@ fun gmsCoreSupportPatch(
         // Exact string replacements.
 
         val exactReplacements = listOf(
-            "com.google" to GMS_CORE_VENDOR_GROUP_ID,
+            // Must be replaced before the generic com.google prefix.
             "com.google.android.gms" to GMS_CORE_PACKAGE_NAME,
+            "com.google" to GMS_CORE_VENDOR_GROUP_ID,
 
             // Package names.
             "$fromPackageName.SuggestionProvider" to "$toPackageName.SuggestionProvider",
             "$fromPackageName.fileprovider" to "$toPackageName.fileprovider"
         ) + (PERMISSIONS + ACTIONS + AUTHORITIES).map { fromString ->
-            fromString to fromString.replace("com.google", GMS_CORE_VENDOR_GROUP_ID)
+            fromString
+                .replace("com.google.android.gms", GMS_CORE_PACKAGE_NAME)
+                .replace("com.google", GMS_CORE_VENDOR_GROUP_ID)
         }
 
         replaceStrings(exactReplacements.map { (fromString, toString) -> string(fromString) to toString })
@@ -141,7 +136,9 @@ fun gmsCoreSupportPatch(
                 if (str.startsWith(uriPrefix)) {
                     return str.replace(
                         uriPrefix,
-                        "content://${authority.replace("com.google", GMS_CORE_VENDOR_GROUP_ID)}",
+                        "content://${authority
+                            .replace("com.google.android.gms", GMS_CORE_PACKAGE_NAME)
+                            .replace("com.google", GMS_CORE_VENDOR_GROUP_ID)}",
                     )
                 }
             }
