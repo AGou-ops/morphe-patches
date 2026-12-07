@@ -1,3 +1,9 @@
+## [2.6.3](https://github.com/AGou-ops/morphe-patches/compare/v2.6.2...v2.6.3) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* skip battery dialogs for re-signed MicroG ([e7cb541](https://github.com/AGou-ops/morphe-patches/commit/e7cb541a1f0be475a1e965a345b1987058253ffe))
+
 ## [2.6.2](https://github.com/AGou-ops/morphe-patches/compare/v2.6.1...v2.6.2) (2026-12-07)
 
 ### 🐛 Bug Fixes
