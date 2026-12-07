@@ -1,3 +1,9 @@
+## [2.6.0](https://github.com/AGou-ops/morphe-patches/compare/v2.5.0...v2.6.0) (2026-12-07)
+
+### ✨ New Features
+
+* use custom microG package for GmsCore support ([c1837ce](https://github.com/AGou-ops/morphe-patches/commit/c1837ce800b3648cfe0ba73608dee796eb52b4ec))
+
 ## [2.5.0](https://github.com/MorpheApp/morphe-patches/compare/v2.4.0...v2.5.0) (2026-12-04)
 
 ### ✨ New Features
