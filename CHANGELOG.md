@@ -1,3 +1,9 @@
+## [2.6.2](https://github.com/AGou-ops/morphe-patches/compare/v2.6.1...v2.6.2) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* accept re-signed custom MicroG builds ([31838d1](https://github.com/AGou-ops/morphe-patches/commit/31838d15eece1dcb3ac9c66e43d21d2daebb007c))
+
 ## [2.6.1](https://github.com/AGou-ops/morphe-patches/compare/v2.6.0...v2.6.1) (2026-12-07)
 
 ### 🐛 Bug Fixes
