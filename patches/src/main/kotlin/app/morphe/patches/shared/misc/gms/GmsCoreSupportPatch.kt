@@ -121,7 +121,7 @@ fun gmsCoreSupportPatch(
             "$fromPackageName.SuggestionProvider" to "$toPackageName.SuggestionProvider",
             "$fromPackageName.fileprovider" to "$toPackageName.fileprovider"
         ) + (PERMISSIONS + ACTIONS + AUTHORITIES).map { fromString ->
-            fromString
+            fromString to fromString
                 .replace("com.google.android.gms", GMS_CORE_PACKAGE_NAME)
                 .replace("com.google", GMS_CORE_VENDOR_GROUP_ID)
         }
