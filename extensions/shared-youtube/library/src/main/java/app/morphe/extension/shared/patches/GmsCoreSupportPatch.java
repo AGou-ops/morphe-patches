@@ -190,8 +190,9 @@ public class GmsCoreSupportPatch {
         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
         context.startActivity(intent);
 
-        // Gracefully exit, otherwise the broken app will continue to run.
-        System.exit(0);
+        // Do not exit the app. On compatibility layers such as HarmonyOS with Zhuoyitong,
+        // the GmsCore checks can be wrong and an intentional exit looks like a crash.
+        Logger.printInfo(() -> "Opened link without exiting the app");
     }
 
     private static void showBatteryOptimizationDialog(Activity context,
