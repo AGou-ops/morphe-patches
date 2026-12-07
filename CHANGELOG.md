@@ -1,3 +1,9 @@
+## [2.6.4](https://github.com/AGou-ops/morphe-patches/compare/v2.6.3...v2.6.4) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* do not exit the app after opening MicroG links ([e48525f](https://github.com/AGou-ops/morphe-patches/commit/e48525fd8ae8e2b090342fb6754c520ec7cbada7))
+
 ## [2.6.3](https://github.com/AGou-ops/morphe-patches/compare/v2.6.2...v2.6.3) (2026-12-07)
 
 ### 🐛 Bug Fixes
