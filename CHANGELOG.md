@@ -1,3 +1,9 @@
+## [2.6.1](https://github.com/AGou-ops/morphe-patches/compare/v2.6.0...v2.6.1) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* sign fork patch bundle with a fork-specific key ([fd1b28f](https://github.com/AGou-ops/morphe-patches/commit/fd1b28f819f50463beb20e15841dcb3043ca7a20))
+
 ## [2.6.0](https://github.com/AGou-ops/morphe-patches/compare/v2.5.0...v2.6.0) (2026-12-07)
 
 ### ✨ New Features
