@@ -562,17 +562,22 @@ Para garantir que o scrobbling seja sincronizado durante a reprodução em segun
 O banco de dados é licenciado sob a Licença de Banco de Dados Aberto ODC (ODbL). Entradas do Soul Over AI por xoundbyte são licenciadas sob CC BY 4.0. Não afiliada ou endossada pelo SoundProof ou Soul Over AI."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Arte animada</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Mostrar a arte animada do Spotify e da Apple Music no player</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Mostrar a arte animada do Spotify, Apple Music e Yandex Music no player</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Mostra o Spotify Canvas da música como plano de fundo do player, se a música possuir um. Requer um token do Spotify. O título e o artista de cada música são enviados ao Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">Mostra o Spotify Canvas da música como plano de fundo do player, se a música possuir um. Requer um token do Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Token do Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">O cookie sp_dc do Spotify. As letras do Spotify usam o mesmo token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">O Spotify não aceita mais este token. Toque para colar um novo cookie sp_dc</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Vídeos curtos do Yandex Music</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Mostra o vídeo curto do Yandex Music como plano de fundo do player, se a música possuir um. Não disponível em todos os países</string>
+  <string name="morphe_music_artwork_background_brightness_title">Brilho do vídeo de fundo</string>
   <string name="morphe_music_apple_music_artwork_title">Capa do álbum animada do Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">Mostra a capa do álbum animada do Apple Music no player, se presente. O título, artista e álbum de cada música serão enviadas ao Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">Mostra a arte animada do álbum do Apple Music no player, se o álbum possuir uma</string>
   <string name="morphe_music_animated_artwork_priority_title">Arte preferida</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Exibe o vídeo em loop do Canvas como plano de fundo do player. Usa seu token do Spotify, o mesmo das letras do Spotify.&lt;br&gt;&lt;br&gt;&lt;b&gt;Capa do Apple Music&lt;/b&gt;&lt;br&gt;Exibe a capa do álbum animada sobre a capa do player.&lt;br&gt;&lt;br&gt;&lt;b&gt;Video shots do Yandex Music&lt;/b&gt;&lt;br&gt;Exibe o vídeo em loop como plano de fundo do player. Nenhuma conta é necessária, mas o Yandex Music não está disponível em todos os países.&lt;br&gt;&lt;br&gt;&lt;b&gt;Capa preferida&lt;/b&gt;&lt;br&gt;Se mais de uma estiver ativada, a capa preferida é usada quando a música a possui. A capa animada não é exibida enquanto o player mostra um vídeo.&lt;br&gt;&lt;br&gt;&lt;b&gt;Isenção de responsabilidade&lt;/b&gt;&lt;br&gt;O Spotify Canvas usa uma API não oficial do Spotify com sua conta do Spotify. Use com cautela.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Letras não estão disponíveis para este arquivo do dispositivo.</string>
   <string name="morphe_music_lyrics_enabled_title">Usar letras de terceiros</string>
@@ -656,6 +661,9 @@ A primeira coluna é a palavra, a segunda sua leitura; colunas extras e linhas s
   <string name="morphe_music_lyrics_cache_offsets_cleared">Deslocamentos temporários limpos</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Excluir %1$s MB (%2$s itens) de todos os dados de letras em cache armazenados neste dispositivo?</string>
   <string name="morphe_music_token_dialog_get_token">Obter token</string>
+  <string name="morphe_music_token_dialog_log_in">Entrar</string>
+  <string name="morphe_music_cookie_login_continue">Continuar</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView não está disponível. Instale-o ou habilite-o para fazer login</string>
   <string name="morphe_music_apple_music_token_title">Token-de-usuário-de-mídia do Apple Music</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Cole o cookie media-user-token de music.apple.com
 
@@ -667,12 +675,18 @@ Etapas:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token removido</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: token de usuário multimídia inválido — verifique e tente novamente</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Cole o cookie sp_dc do Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Toque em Fazer login para entrar no Spotify ou cole o cookie sp_dc do Spotify.
 
-Etapas:
+Etapas para colar o cookie:
 1. Faça login em open.spotify.com
 2. Abra DevTools → Application → Cookies → open.spotify.com
 3. Copie o valor de \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Fazer login no Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"A página de login do Spotify abre neste aplicativo e o cookie sp_dc é salvo assim que você fizer login.
+
+O uso de uma conta do Spotify desta forma não é endossado pelos termos de uso do Spotify, e o Spotify pode bloquear ou desativar a conta.
+
+Faça login com um e-mail e senha ou um código de login. Fazer login com Google, Facebook ou Apple pode não funcionar aqui."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc salvo</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc removido</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: o sp_dc não funciona mais. Cole um novo nas configurações</string>
@@ -943,6 +957,7 @@ Toque duas vezes abaixo para gravar um segmento do SponsorBlock"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Idioma de destino da romanização ou transliteração:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Não foi possível traduzir a letra</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Não foi possível traduzir as letras: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Romanizado</string>
   <string name="morphe_romanize_language_DEFAULT">Automático</string>
   <string name="morphe_music_lyrics_romanizing">Romanizando</string>
@@ -1025,6 +1040,7 @@ As letras vêm de serviços de terceiros que não estão afiliados, patrocinados
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Cite nomes e valores, ex. {\"temperature\": 0,3}. Um valor sem aspas contendo / ou : é rejeitado. Modelo e mensagens não podem ser configurados aqui.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Esforço de raciocínio</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Padrão</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Muito elevado</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Chave de autenticação (Gratuita ou Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">A IA não conseguiu detectar seções para esta faixa</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Detectando</string>
@@ -1129,9 +1145,8 @@ Para mantê-lo funcionando durante a reprodução em segundo plano, defina o uso
   <string name="morphe_music_smart_loudness_auto_limit_summary">Limita o aumento para +2 dB. Um aumento maior sem isto precisará de confirmação</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Aumentar faixas quietas em até +%s dB? Partes barulhentas serão comprimidas e o Crossfade limita trilhas entrelaçadas, mas o áudio ainda pode clipar e distorcer.</string>
   <string name="morphe_music_smart_loudness_song_boost">Aumento de volume das músicas</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Aumenta o volume de todas as músicas, até o dobro da amplitude (+6 dB). Partes altas são comprimidas</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Aumentar todas as músicas em %s%%? Partes altas são comprimidas, mas o áudio ainda pode distorcer. O volume alto pode danificar sua audição, alto-falantes e fones de ouvido.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Aumentar faixas quietas em até +%1$s dB? Partes barulhentas serão comprimidas e o Crossfade limita trilhas entrelaçadas, mas o áudio ainda pode clipar e distorcer.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Pede até o dobro da amplitude do sinal (+6 dB). Maiores ganhos podem causar distorção, especialmente em trilhas altas.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Aumentar todas as músicas em %s%%? Altos ganhos podem causar picos e distorção. Altos volumes podem danificar sua audição, falantes e fones de ouvido.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Downloads inteligentes</string>
   <string name="morphe_music_smart_downloads_screen_summary">Baixe automaticamente as músicas que você ouve com frequência</string>

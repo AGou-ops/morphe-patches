@@ -562,17 +562,22 @@ Second \"item\" text"</string>
 डेटाबेस ODC Open Database License (ODbL) अंतर्गत लायसन्सप्राप्त आहे. xoundbyte च्या Soul Over AI मधील नोंदी CC BY 4.0 अंतर्गत लायसन्सप्राप्त आहेत. SoundProof किंवा Soul Over AI शी संलग्न किंवा त्यांच्याद्वारे समर्थित नाही."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">अ‍ॅनिमेटेड आर्टवर्क</string>
-  <string name="morphe_music_animated_artwork_screen_summary">प्लेअरमध्ये Spotify आणि Apple Music चे अ‍ॅनिमेटेड आर्टवर्क दाखवा</string>
+  <string name="morphe_music_animated_artwork_screen_summary">प्लेयरमध्ये Spotify, Apple Music आणि Yandex Music चे अ‍ॅनिमेटेड आर्टवर्क दाखवा</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">गाण्याला Spotify Canvas असल्यास, ते प्लेअरच्या बॅकग्राउंड म्हणून दाखवते. यासाठी Spotify टोकन आवश्यक आहे. प्रत्येक गाण्याचे शीर्षक आणि कलाकार Spotify ला पाठवले जातात</string>
+  <string name="morphe_music_spotify_canvas_summary">जर गाण्याचे Spotify Canvas उपलब्ध असेल, तर ते प्लेयरच्या बॅकग्राउंड म्हणून दाखवा. यासाठी Spotify टोकन आवश्यक आहे</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotify टोकन</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Spotify चे sp_dc कुकी. Spotify लिरिक्ससाठी देखील हेच टोकन वापरले जाते</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify आता हे टोकन स्वीकारत नाही. नवीन sp_dc कुकी पेस्ट करण्यासाठी टॅप करा</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Yandex Music व्हिडिओ शॉट्स</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">जर गाण्याचे व्हिडिओ शॉट उपलब्ध असेल, तर Yandex Music चा व्हिडिओ शॉट प्लेयरच्या बॅकग्राउंड म्हणून दाखवा. सर्व देशांमध्ये उपलब्ध नाही</string>
+  <string name="morphe_music_artwork_background_brightness_title">बॅकग्राउंड व्हिडिओ ब्राइटनेस</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music अ‍ॅनिमेटेड आर्टवर्क</string>
-  <string name="morphe_music_apple_music_artwork_summary">जर अल्बममध्ये असेल, तर प्लेअरमध्ये Apple Music चे अ‍ॅनिमेटेड अल्बम आर्टवर्क दर्शवते. प्रत्येक गाण्याचे शीर्षक, कलाकार आणि अल्बम Apple Music ला पाठवले जातात</string>
+  <string name="morphe_music_apple_music_artwork_summary">जर अल्बमचे अ‍ॅनिमेटेड अल्बम आर्टवर्क उपलब्ध असेल, तर Apple Music चे अ‍ॅनिमेटेड अल्बम आर्टवर्क प्लेयरमध्ये दाखवा</string>
   <string name="morphe_music_animated_artwork_priority_title">पसंतीचे आर्टवर्क</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;प्लेअर बॅकग्राउंड म्हणून लूपिंग कॅनव्हास व्हिडिओ दाखवतो. स्पॉटिफाय लिरिक्सप्रमाणेच तुमच्या स्पॉटिफाय टोकनचा वापर करतो.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music artwork&lt;/b&gt;&lt;br&gt;प्लेअर आर्टवर्कवर अ‍ॅनिमेटेड अल्बम आर्टवर्क दाखवतो.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music video shots&lt;/b&gt;&lt;br&gt;प्लेअर बॅकग्राउंड म्हणून लूपिंग व्हिडिओ शॉट दाखवतो. कोणत्याही खात्याची आवश्यकता नाही, परंतु Yandex Music सर्व देशांमध्ये उपलब्ध नाही.&lt;br&gt;&lt;br&gt;&lt;b&gt;Preferred artwork&lt;/b&gt;&lt;br&gt;एकापेक्षा जास्त सक्षम असल्यास, गाण्यामध्ये उपलब्ध असताना पसंतीचे आर्टवर्क वापरले जाते. जेव्हा प्लेअर व्हिडिओ दाखवत असतो तेव्हा अ‍ॅनिमेटेड आर्टवर्क दाखवले जात नाही.&lt;br&gt;&lt;br&gt;&lt;b&gt;Disclaimer&lt;/b&gt;&lt;br&gt;Spotify Canvas तुमच्या स्पॉटिफाय खात्यासह अनधिकृत Spotify API वापरते. याचा वापर सावधगिरीने करा.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">या डिव्हाइस फाइलसाठी लिरिक्स उपलब्ध नाहीत.</string>
   <string name="morphe_music_lyrics_enabled_title">तृतीय-पक्ष गीतांचा वापर करा</string>
@@ -656,6 +661,9 @@ Rime Wordlist ने कोणत्या याद्या वाचाव्
   <string name="morphe_music_lyrics_cache_offsets_cleared">तात्पुरते ऑफसेट्स क्लियर झाले</string>
   <string name="morphe_music_lyrics_cache_confirm_all">या डिव्हाइसवर साठवलेला %1$s MB (%2$s आयटम्स) सर्व कॅश केलेले लिरिक्स डेटा हटवायचे आहेत?</string>
   <string name="morphe_music_token_dialog_get_token">टोकन मिळवा</string>
+  <string name="morphe_music_token_dialog_log_in">लॉग इन करा</string>
+  <string name="morphe_music_cookie_login_continue">पुढे जा</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView उपलब्ध नाही. लॉग इन करण्यासाठी ते इंस्टॉल करा किंवा सक्षम करा</string>
   <string name="morphe_music_apple_music_token_title">Apple Music Media-user-token</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"music.apple.com वरून media-user-token कुकी पेस्ट करा
 
@@ -667,12 +675,18 @@ Rime Wordlist ने कोणत्या याद्या वाचाव्
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token हटवले</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: अवैध media-user-token - कृपया तपासा आणि पुन्हा प्रयत्न करा</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Spotify वरून sp_dc कुकी पेस्ट करा.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Spotify मध्ये लॉग इन करण्यासाठी 'लॉग इन' वर टॅप करा, किंवा Spotify कडून sp_dc कुकी पेस्ट करा.
 
-पायऱ्या:
+कुकी पेस्ट करण्याच्या पायऱ्या:
 १. open.spotify.com वर साइन इन करा
 २. DevTools → Application → Cookies → open.spotify.com उघडा
 ३. \"sp_dc\" ची व्हॅल्यू कॉपी करा"</string>
+  <string name="morphe_music_spotify_login_title">Spotify मध्ये लॉग इन करा</string>
+  <string name="morphe_music_spotify_login_confirm">"Spotify लॉग इन पेज या ॲपमध्ये उघडते आणि तुम्ही लॉग इन केल्यावर sp_dc कुकी सेव्ह केली जाते.
+
+Spotify खाते या पद्धतीने वापरणे Spotify च्या वापराच्या अटींद्वारे समर्थित नाही आणि Spotify खाते ब्लॉक किंवा अक्षम करू शकते.
+
+ईमेल आणि पासवर्ड किंवा लॉग इन कोड वापरून लॉग इन करा. Google, Facebook किंवा Apple वापरून लॉग इन करणे येथे कदाचित काम करणार नाही."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc सेव्ह झाले</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc हटवले</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc आता काम करत नाही. सेटिंग्जमध्ये नवीन टोकन पेस्ट करा</string>
@@ -948,6 +962,7 @@ SponsorBlock विभाग रेकॉर्ड करण्यासाठ�
   <string name="morphe_music_lyrics_romanization_target_language">"रोमनायझेशन किंवा लिप्यंतरणाची लक्ष्य भाषा:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">लिरिक्सचे भाषांतर करू शकलो नाही</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">लिरिक्स अनुवादित करता आले नाहीत: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">रोमनाइझ्ड</string>
   <string name="morphe_romanize_language_DEFAULT">स्वयंचलित</string>
   <string name="morphe_music_lyrics_romanizing">रोमनाइझिंग…</string>
@@ -1030,6 +1045,7 @@ SponsorBlock विभाग रेकॉर्ड करण्यासाठ�
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">नावे आणि मूल्ये अवतरण चिन्हात लिहा, उदा. {\"temperature\": 0.3}. / किंवा : चे अवतरण नसलेले मूल्य नाकारले जाते. मॉडेल आणि संदेश येथे सेट केले जाऊ शकत नाहीत.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">तर्कसंगत प्रयत्न</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">डीफॉल्ट</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">अत्यंत उच्च</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">प्रमाणीकरण की (Free किंवा Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI या ट्रॅकसाठी विभाग शोधू शकले नाही</string>
   <string name="morphe_music_lyrics_ai_section_detecting">शोधत आहे</string>
@@ -1134,9 +1150,8 @@ SponsorBlock विभाग रेकॉर्ड करण्यासाठ�
   <string name="morphe_music_smart_loudness_auto_limit_summary">बूस्ट +2 dB पर्यंत मर्यादित करते. याशिवाय जास्त बूस्टसाठी पुष्टीकरणाची आवश्यकता असते</string>
   <string name="morphe_music_smart_loudness_confirm_gain">शांत गाणी +%s dB पर्यंत बूस्ट करायची आहेत का? मोठ्या आवाजाचे भाग कॉम्प्रेस केले जातात आणि क्रॉसफेड ओव्हरलॅपिंग ट्रॅक्सना मर्यादित करते, तरीही ऑडिओ क्लिप आणि विस्कळीत होऊ शकतो.</string>
   <string name="morphe_music_smart_loudness_song_boost">गाण्याचा आवाज बूस्ट करा</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">सर्व गाण्यांचा आवाज वाढवतो, अँप्लिट्यूडच्या दुप्पट पर्यंत (+6 dB). मोठ्या आवाजाचे भाग कॉम्प्रेस केले जातात</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">सर्व गाणी %s%% ने बूस्ट करायची आहेत का? मोठ्या आवाजाचे भाग कॉम्प्रेस केले जातात, परंतु ऑडिओ अजूनही विस्कळीत होऊ शकतो. जास्त आवाजामुळे तुमच्या ऐकण्याच्या क्षमतेला, स्पीकर्स आणि हेडफोन्सना इजा होऊ शकते.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">शांत ट्रॅक +%1$s dB पर्यंत वाढवायचे आहेत? मोठ्या भागांचे कॉम्प्रेशन केले जाते आणि क्रॉसफेड ओव्हरलॅपिंग ट्रॅक्स मर्यादित करते, परंतु तरीही ऑडिओ क्लिप आणि डिस्टॉर्ट होऊ शकतो.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">सिग्नल ॲम्प्लिट्यूडच्या दुप्पटपर्यंत विनंती (+6 dB). उच्च गेनमुळे क्लिपिंग होऊ शकते, विशेषतः मोठ्या आवाजाच्या ट्रॅक्सवर.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">सर्व गाणी %s%% ने बूस्ट करायची आहेत? उच्च गेनमुळे क्लिपिंग आणि डिस्टॉर्शन होऊ शकते. जास्त आवाजामुळे तुमची श्रवणशक्ती, स्पीकर्स आणि हेडफोन्स खराब होऊ शकतात.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">स्मार्ट डाउनलोड्स</string>
   <string name="morphe_music_smart_downloads_screen_summary">तुम्ही वारंवार ऐकलेली गाणी स्वयंचलितपणे डाउनलोड करा</string>

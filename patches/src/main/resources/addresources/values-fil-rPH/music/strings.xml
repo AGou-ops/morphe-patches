@@ -562,17 +562,22 @@ Para matiyak na naka-sync ang scrobbling habang nagpe-play sa background, sigura
 Ang database ay lisensyado sa ilalim ng ODC Open Database License (ODbL). Ang mga entry mula sa Soul Over AI ni xoundbyte ay lisensyado sa ilalim ng CC BY 4.0. Hindi kaakibat o hindi sinusuportahan ng SoundProof o Soul Over AI."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Animated na artwork</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Ipakita ang animated na artwork ng Spotify at Apple Music sa player</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Ipakita ang animated artwork ng Spotify, Apple Music at Yandex Music sa player</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Ipinapakita ang Spotify Canvas ng kanta bilang background ng player, kung mayroon nito ang kanta. Nangangailangan ng Spotify token. Ang pamagat at artist ng bawat kanta ay ipinapadala sa Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">Ipinapakita ang Spotify Canvas ng kanta bilang background ng player, kung mayroon nito. Nangangailangan ng Spotify token</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotify token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Ang sp_dc cookie ng Spotify. Ang mga lyrics ng Spotify ay gumagamit ng parehong token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Hindi na tinatanggap ng Spotify ang token na ito. I-tap upang mag-paste ng bagong sp_dc cookie</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Mga video shot ng Yandex Music</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Ipinapakita ang video shot ng Yandex Music bilang background ng player, kung mayroon nito. Hindi available sa lahat ng bansa</string>
+  <string name="morphe_music_artwork_background_brightness_title">Liwanag ng background video</string>
   <string name="morphe_music_apple_music_artwork_title">Animated artwork ng Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">Ipinapakita ang animated album artwork ng Apple Music sa player, kung ang album ay mayroon nito. Ang pamagat, artist at album ng bawat kanta ay ipinapadala sa Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">Ipinapakita ang animated album artwork ng Apple Music sa player, kung ang album ay mayroon nito</string>
   <string name="morphe_music_animated_artwork_priority_title">Ninanais na artwork</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Ipinapakita ang looping Canvas video bilang background ng player. Ginagamit ang iyong Spotify token, gaya ng sa Spotify lyrics.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music artwork&lt;/b&gt;&lt;br&gt;Ipinapakita ang animated album artwork sa ibabaw ng player artwork.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music video shots&lt;/b&gt;&lt;br&gt;Ipinapakita ang looping video shot bilang background ng player. Walang account na kinakailangan, ngunit ang Yandex Music ay hindi available sa lahat ng bansa.&lt;br&gt;&lt;br&gt;&lt;b&gt;Preferred artwork&lt;/b&gt;&lt;br&gt;Kung higit sa isa ang naka-enable, ginagamit ang preferred artwork kapag mayroon nito ang kanta. Ang animated artwork ay hindi ipinapakita habang nagpapalabas ng video ang player.&lt;br&gt;&lt;br&gt;&lt;b&gt;Disclaimer&lt;/b&gt;&lt;br&gt;Ang Spotify Canvas ay gumagamit ng unofficial Spotify API gamit ang iyong Spotify account. Gamitin ito nang may pag-iingat.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Hindi available ang lyrics para sa file ng device na ito.</string>
   <string name="morphe_music_lyrics_enabled_title">Gumamit ng mga liriko mula sa third-party</string>
@@ -656,6 +661,9 @@ Ang unang column ay ang salita, ang pangalawa ay ang pagbasa nito; ang mga karag
   <string name="morphe_music_lyrics_cache_offsets_cleared">Nalinis na ang mga temporary offset</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Burahin ang %1$s MB (%2$s na mga item) ng lahat ng naka-cache na data ng lyrics na nakaimbak sa device na ito?</string>
   <string name="morphe_music_token_dialog_get_token">Kumuha ng token</string>
+  <string name="morphe_music_token_dialog_log_in">Mag-log in</string>
+  <string name="morphe_music_cookie_login_continue">Magpatuloy</string>
+  <string name="morphe_music_cookie_login_no_webview">Hindi available ang Android System WebView. I-install o i-enable ito para makapag-log in</string>
   <string name="morphe_music_apple_music_token_title">Token ng Media-user ng Apple Music</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"I-paste ang media-user-token cookie mula sa music.apple.com
 
@@ -667,12 +675,18 @@ Mga hakbang:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: na-clear ang media-user-token</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: hindi wasto ang media-user-token - pakiusap suriin at subukan muli</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"I-paste ang sp_dc cookie mula sa Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"I-tap ang Log in para mag-log in sa Spotify, o i-paste ang sp_dc cookie mula sa Spotify.
 
-Mga hakbang:
+Mga hakbang para i-paste ang cookie:
 1. Mag-sign in sa open.spotify.com
 2. Buksan ang DevTools → Application → Cookies → open.spotify.com
-3. Kopyahin ang halaga ng \"sp_dc\""</string>
+3. Kopyahin ang value ng \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Mag-log in sa Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"Magbubukas ang Spotify login page sa app na ito, at ise-save ang sp_dc cookie kapag nakapag-log in ka na.
+
+Ang paggamit ng account ng Spotify sa paraang ito ay hindi kinikilala ng mga tuntunin sa paggamit ng Spotify, at maaaring i-block o i-disable ng Spotify ang account.
+
+Mag-log in gamit ang email at password o isang login code. Maaaring hindi gumana rito ang pag-log in gamit ang Google, Facebook o Apple."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: nai-save ang sp_dc</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: na-clear ang sp_dc</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: hindi na gumagana ang sp_dc. Mag-paste ng bago sa settings</string>
@@ -943,6 +957,7 @@ I-tap ang ibaba nang dalawang beses para mag-record ng SponsorBlock segment"</st
   <string name="morphe_music_lyrics_romanization_target_language">"Wika ng target ng Romanization o transliteration:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Hindi ma-isalin ang lyrics</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Hindi ma-translate ang lyrics: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Romanisado</string>
   <string name="morphe_romanize_language_DEFAULT">Awtomatiko</string>
   <string name="morphe_music_lyrics_romanizing">Nire-romanize…</string>
@@ -1025,6 +1040,7 @@ Ang mga lyrics ay galing sa mga third-party service na hindi konektado sa, hindi
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Lagyan ng quote ang mga pangalan at value, hal. {\"temperature\": 0.3}. Ang value na walang quote at may / o : ay tinatanggihan. Hindi maaaring itakda ang Model at messages dito.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Pagsisikap sa pangangatwiran</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Default</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Napakataas</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Authentication key (Free o Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">Hindi nakilala ng AI ang mga seksyon para sa track na ito</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Kinikilala</string>
@@ -1129,9 +1145,8 @@ Upang mapanatili itong gumagana habang naka-playback sa background, i-set ang ba
   <string name="morphe_music_smart_loudness_auto_limit_summary">Nililimitahan ang boost sa +2 dB. Ang mas mataas na boost nang wala ito ay kailangang kumpirmahin</string>
   <string name="morphe_music_smart_loudness_confirm_gain">I-boost ang mga tahimik na track hanggang +%s dB? Ang mga malalakas na bahagi ay kino-compress at nililimitahan ng Crossfade ang mga nag-o-overlap na track, ngunit maaari pa ring mag-clip at mag-distort ang audio.</string>
   <string name="morphe_music_smart_loudness_song_boost">Boost sa volume ng kanta</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Itataas ang volume ng lahat ng kanta, hanggang dalawang beses ng amplitude (+6 dB). Ang mga malalakas na bahagi ay kino-compress</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">I-boost ang lahat ng kanta ng %s%%? Ang mga malalakas na bahagi ay kino-compress, ngunit maaari pa ring mag-distort ang audio. Ang mataas na volume ay maaaring makapinsala sa iyong pandinig, mga speaker at headphones.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">I-boost ang mga tahimik na track hanggang +%1$s dB? Ang mga malalakas na bahagi ay i-co-compress at nililimitahan ng Crossfade ang mga overlapping na track, ngunit maaari pa ring mag-clip at mag-distort ang audio.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Hinihiling ang hanggang dalawang beses ng signal amplitude (+6 dB). Ang mas mataas na gain ay maaaring magdulot ng clipping, lalo na sa malalakas na track.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">I-boost ang lahat ng kanta nang %s%%? Ang mas mataas na gain ay maaaring magdulot ng clipping at distortion. Ang mataas na volume ay maaaring makapinsala sa iyong pandinig, mga speaker at headphones.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Smart downloads</string>
   <string name="morphe_music_smart_downloads_screen_summary">Awtomatikong i-download ang mga kanta na madalas mong pinapatugtog</string>

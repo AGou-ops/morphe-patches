@@ -562,17 +562,22 @@ Fade-ийн хугацаанаас богино дуунууд crossfade хий�
 Өгөгдлийн сан нь ODC Open Database License (ODbL) лицензийн дагуу зөвшөөрөгдсөн. xoundbyte-ийн Soul Over AI-аас авсан бичлэгүүд нь CC BY 4.0 лицензийн дагуу зөвшөөрөгдсөн. SoundProof болон Soul Over AI-тай холбогдоогүй, тэдгээрийн дэмжлэггүйгээр ажилладаг."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Хөдөлгөөнт урлагийн бүтээл</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Тоглуулагчид Spotify болон Apple Music-ийн хөдөлгөөнт урлагийн бүтээлийг харуулах</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Тоглуулагчид Spotify, Apple Music болон Yandex Music-ийн хөдөлгөөнт зургийг харуулах</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Хэрэв дуунд байгаа бол тухайн дууны Spotify Canvas-ийг тоглуулагчийн арын дэвсгэр болгож харуулна. Spotify токен шаардлагатай. Дуу бүрийн нэр болон уран бүтээлчийн мэдээллийг Spotify руу илгээнэ</string>
+  <string name="morphe_music_spotify_canvas_summary">Хэрэв дуунд байгаа бол Spotify Canvas-ийг тоглуулагчийн арын дэвсгэр болгон харуулна. Spotify токен шаардлагатай</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotify токен</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Spotify-ийн sp_dc куки. Spotify-ийн дууны үг нь ижил токен ашигладаг</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify энэ токенг хүこれхээ больсон байна. Шинэ sp_dc кукиг хуулж тавихад дарна уу</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Yandex Music-ийн видео хэсгүүд</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Хэрэв дуунд байгаа бол Yandex Music-ийн видео хэсгийг тоглуулагчийн арын дэвсгэр болгон харуулна. Бүх улс оронд боломжгүй</string>
+  <string name="morphe_music_artwork_background_brightness_title">Арын дэвсгэр видеоны гэрэлтүүлэг</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music-ийн хөдөлгөөнт зураг</string>
-  <string name="morphe_music_apple_music_artwork_summary">Хэрэв альбомд байгаа бол тоглуулагч дээр Apple Music-ийн хөдөлгөөнт альбомын зургийг харуулна. Дуу бүрийн нэр, уран бүтээлч болон альбомыг Apple Music рүү илгээнэ</string>
+  <string name="morphe_music_apple_music_artwork_summary">Хэрэв цомгийнх нь хөдөлгөөнт зураг байгаа бол Apple Music-ийн хөдөлгөөнт цомгийн зургийг тоглуулагчид харуулна</string>
   <string name="morphe_music_animated_artwork_priority_title">Гол урлагийн бүтээл</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Тоглуулагчийн арын дэвсгэр дээр давтагдах Canvas видеог харуулна. Spotify-ийн дууны үгтэй адил таны Spotify токенг ашиглана.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music-ийн зураг&lt;/b&gt;&lt;br&gt;Тоглуулагчийн зургийн дээр хөдөлгөөнт цомгийн зургийг харуулна.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music-ийн видео хэсгүүд&lt;/b&gt;&lt;br&gt;Тоглуулагчийн арын дэвсгэр дээр давтагдах видео хэсгийг харуулна. Бүртгэл шаардлагагүй боловч Yandex Music бүх оронд боломжгүйг анхаарна уу.&lt;br&gt;&lt;br&gt;&lt;b&gt;Гол зураг&lt;/b&gt;&lt;br&gt;Нэгээс олон сонголт идэвхжүүлсэн бол дуунд байгаа тохиолдолд гол зургийг ашиглана. Тоглуулагч видео харуулах үед хөдөлгөөнт зураг харуулахгүй.&lt;br&gt;&lt;br&gt;&lt;b&gt;Мэдэгдэл&lt;/b&gt;&lt;br&gt;Spotify Canvas нь таны Spotify хаягтай албан бус Spotify API ашигладаг. Болгоомжтой ашиглана уу.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Энэ төхөөрөмжийн файлд дууны үг байхгүй байна.</string>
   <string name="morphe_music_lyrics_enabled_title">Гуравдагч талын дууны үг ашиглах</string>
@@ -656,6 +661,9 @@ Rime-ийн үгсийн жагсаалтад уншуулах жагсаалт�
   <string name="morphe_music_lyrics_cache_offsets_cleared">Түр зуурын офсетуудыг цэвэрлэлээ</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Энэ төхөөрөмж дээр хадгалагдсан %1$s МБ (%2$s элемент) бүх кэш дууны үгний өгөгдлийг устгах уу?</string>
   <string name="morphe_music_token_dialog_get_token">Токен авах</string>
+  <string name="morphe_music_token_dialog_log_in">Нэвтрэх</string>
+  <string name="morphe_music_cookie_login_continue">Үргэлжлүүлэх</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView-ийг олдохгүй байна. Нэвтрэхийн тулд үүнийг суулгах эсвэл идэвхжүүлнэ үү</string>
   <string name="morphe_music_apple_music_token_title">Apple Music Media-user-token</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"music.apple.com сайтаас media-user-token кукиг хуулж тавина уу
 
@@ -667,12 +675,18 @@ Rime-ийн үгсийн жагсаалтад уншуулах жагсаалт�
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token устгагдлаа</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: media-user-token буруу байна - шалгаад дахин оролдоно уу</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Spotify-аас sp_dc кукиг хуулж тавина уу.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Spotify-д нэвтрэхийн тулд \"Нэвтрэх\" товчийг дарна уу, эсвэл Spotify-ийн sp_dc cookie-г хуулж тавина уу.
 
-Алхмууд:
-1. open.spotify.com сайт руу нэвтрэх
+Cookie хуулж тавих алхмууд:
+1. open.spotify.com дээр нэвтрэх
 2. DevTools → Application → Cookies → open.spotify.com цэсийг нээх
 3. \"sp_dc\" утгыг хуулах"</string>
+  <string name="morphe_music_spotify_login_title">Spotify-д нэвтрэх</string>
+  <string name="morphe_music_spotify_login_confirm">"Spotify-ийн нэвтрэх хуудас энэ аппликейшн дотор нээгдэх бөгөөд та нэвтэрсний дараа sp_dc cookie хадгалагдана.
+
+Spotify-ийн бүртгэлийг ингэж ашиглах нь Spotify-ийн ашиглалтын нөхцөлд нийцэхгүй бөгөөд Spotify тухайн бүртгэлийг блоклох эсвэл идэвхгүй болгох магадлалтай.
+
+Имэйл, нууц үг эсвэл нэвтрэх кодоор нэвтрэнэ үү. Google, Facebook эсвэл Apple-аар нэвтрэх нь энд ажиллахгүй байж болзошгүй."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc хадгалагдлаа</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc устгагдлаа</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc-ийн хугацаа дууссан. Тохиргоо хэсэгт шинээр оруулна уу</string>
@@ -948,6 +962,7 @@ SponsorBlock хэсгийг бүртгэхийн тулд доорх хэсэг�
   <string name="morphe_music_lyrics_romanization_target_language">"Романизаци эсвэл галиглалтын зорилтот хэл:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Дууны үгийг орчуулж чадсангүй</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Дууны үгийг орчуулж чадсангүй: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Романизаци хийгдсэн</string>
   <string name="morphe_romanize_language_DEFAULT">Автомат</string>
   <string name="morphe_music_lyrics_romanizing">Романизаци хийж байна…</string>
@@ -1030,6 +1045,7 @@ SponsorBlock хэсгийг бүртгэхийн тулд доорх хэсэг�
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Нэр болон утгуудыг хашилт дотор бичнэ, жишээ нь: {\"temperature\": 0.3}. / эсвэл : тэмдэгт агуулсан хашилтгүй утгыг хүлээж авнагүй. Модель болон зурвасуудыг энд тохируулах боломжгүй.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Тунгаан бодох хүчин чармайлт</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Үндсэн</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Маш өндөр</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Баталгаажуулалтын түлхүүр (Free эсвэл Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI энэ трекийн хэсгүүдийг тодорхойлж чадсангүй</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Тодорхойлж байна</string>
@@ -1134,9 +1150,8 @@ Crossfade-ийг идэвхжүүлснээр эдгээр тохиргоог а
   <string name="morphe_music_smart_loudness_auto_limit_summary">Нэмэгдлийг +2 дБ-ээр хязгаарлана. Үүнийгүйгээр илүү их нэмэгдэл хийхэд баталгаашалт шаардлагатай</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Нам дууны трекүүдийг +%s dB хүртэл нэмэх үү? Чанга хэсгүүдийг шахаж, Crossfade нь давхцсан трекүүдийг хязгаарлах боловч аудиог хатуулах болон гажууруулах эрсдэл хэвээр байна.</string>
   <string name="morphe_music_smart_loudness_song_boost">Дууны хэмжээг нэмэх</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Бүх дууны хэмжээг амплитудын хорвойг (+6 dB) хүртэл нэмнэ. Чанга хэсгүүдийг шахаж тохируулна</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Бүх дууны хэмжээг %s%%-иар нэмэх үү? Чанга хэсгүүдийг шахах боловч аудио гажуурах магадлалтай. Хэт чанга дуу нь таны сонсгол, чанга яригч болон чихэвчигд хор учруулж болзошгүй.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Нам дууны трекүүдийг +%1$s дБ хүртэл нэмэх үү? Чанга хэсгүүдийг шахаж, Crossfade нь давхцсан трекүүдийг хязгаарлах боловч аудиог дээрдүүлж, гажууруулах магадлалтай.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Дохионы амплитудыг хоёр дахин хүртэл нэмэгдүүлнэ (+6 dB). Өндөр өсгөлт нь ялангуяа чанга трекүүд дээр дохио таслалт үүсгэж болзошгүй.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Бүх дууг %s%%-иар нэмэх үү? Өндөр өсгөлт нь дохио таслалт болон дольгоо үүсгэж болзошгүй. Хэт их дуу нь таны сонсгол, чанга яригч болон чихэвчиг гэмтээж болзошгүй.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Ухаалаг татаж авах</string>
   <string name="morphe_music_smart_downloads_screen_summary">Түгээмэл сонсдог дуунуудаа автоматаар татаж авна уу</string>

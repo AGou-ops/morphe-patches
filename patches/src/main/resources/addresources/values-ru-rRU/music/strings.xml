@@ -562,17 +562,22 @@ Second \"item\" text"</string>
 База данных лицензирована в соответствии с ODC Open Database License (ODbL). Записи из Soul Over AI от xoundbyte лицензированы по CC BY 4.0. Не аффилировано и не одобрено SoundProof или Soul Over AI."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Анимированная обложка</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Показывать анимированные обложки Spotify и Apple Music в плеере</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Показывать анимированные обложки Spotify, Apple Music и Яндекс Музыки в плеере</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Показывает Spotify Canvas песни в качестве фона плеера, если он есть. Требуется токен Spotify. Название песни и исполнитель отправляются в Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">Показывает Spotify Canvas песни в качестве фона плеера, если он есть у песни. Требуется токен Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Токен Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Cookie-файл sp_dc от Spotify. Тексты песен Spotify используют тот же токен</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify больше не принимает этот токен. Нажмите, чтобы вставить новый cookie-файл sp_dc</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Видеокадры Яндекс Музыки</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Показывает видеокадр Яндекс Музыки в качестве фона плеера, если он есть у песни. Доступно не во всех странах</string>
+  <string name="morphe_music_artwork_background_brightness_title">Яркость фонового видео</string>
   <string name="morphe_music_apple_music_artwork_title">Анимированные обложки Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">Отображает анимированную обложку альбома Apple Music в проигрывателе, если она доступна для этого альбома. Название песни, исполнитель и альбом каждой композиции отправляются в Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">Показывает анимированную обложку альбома Apple Music в плеере, если она есть у альбома</string>
   <string name="morphe_music_animated_artwork_priority_title">Приоритетная обложка</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Яндекс Музыка</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Отображает зацикленное видео Canvas в качестве фона плеера. Использует ваш токен Spotify, так же как и тексты песен Spotify.&lt;br&gt;&lt;br&gt;&lt;b&gt;Обложка Apple Music&lt;/b&gt;&lt;br&gt;Отображает анимированную обложку альбома поверх обложки плеера.&lt;br&gt;&lt;br&gt;&lt;b&gt;Видеокадры Яндекс Музыки&lt;/b&gt;&lt;br&gt;Отображает зацикленный видеокадр в качестве фона плеера. Аккаунт не требуется, но Яндекс Музыка доступна не во всех странах.&lt;br&gt;&lt;br&gt;&lt;b&gt;Приоритетная обложка&lt;/b&gt;&lt;br&gt;Если включено несколько вариантов, используется приоритетная обложка, если она есть у песни. Анимированная обложка не отображается, когда плеер показывает видео.&lt;br&gt;&lt;br&gt;&lt;b&gt;Отказ от ответственности&lt;/b&gt;&lt;br&gt;Spotify Canvas использует неофициальный API Spotify с вашим аккаунтом Spotify. Используйте с осторожностью.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Тексты песен недоступны для этого файла устройства.</string>
   <string name="morphe_music_lyrics_enabled_title">Использовать текст песни из сторонних источников</string>
@@ -656,6 +661,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_cache_offsets_cleared">Временные смещения очищены</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Удалить весь кэш данных о текстах песен на этом устройстве: %1$s МБ (элементов: %2$s)?</string>
   <string name="morphe_music_token_dialog_get_token">Получить токен</string>
+  <string name="morphe_music_token_dialog_log_in">Войти</string>
+  <string name="morphe_music_cookie_login_continue">Продолжить</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView недоступен. Установите или включите его, чтобы войти в систему</string>
   <string name="morphe_music_apple_music_token_title">Apple Music Media-user-token</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Вставьте cookie media-user-token с сайта music.apple.com
 
@@ -667,12 +675,18 @@ Second \"item\" text"</string>
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token очищен</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: неверный media-user-token - пожалуйста, проверьте и попробуйте ещё раз</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Вставьте файл cookie sp_dc из Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Нажмите \"Войти\", чтобы войти в Spotify, или вставьте файл cookie sp_dc из Spotify.
 
-Шаги:
+Шаги по вставке cookie:
 1. Войдите на open.spotify.com
-2. Откройте DevTools → Приложение → Файлы cookie → open.spotify.com
+2. Откройте DevTools → Application → Cookies → open.spotify.com
 3. Скопируйте значение \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Войти в Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"Страница входа в Spotify открывается в этом приложении, и после вашего входа сохраняется куки sp_dc.
+
+Использование учетной записи Spotify таким образом не поддерживается условиями использования Spotify, и Spotify может заблокировать или отключить учетную запись.
+
+Войдите с помощью электронной почты и пароля или кода входа. Вход через Google, Facebook или Apple здесь может не сработать."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc сохранен</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc очищен</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc больше не работает. Вставьте новый в настройках</string>
@@ -948,6 +962,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Язык романизации или транслитерации:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Не удалось перевести текст песни</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Не удалось перевести текст песни: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Романизация</string>
   <string name="morphe_romanize_language_DEFAULT">Автоматически</string>
   <string name="morphe_music_lyrics_romanizing">Романизация…</string>
@@ -1030,6 +1045,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Заключайте имена и значения в кавычки, например {\"temperature\": 0.3}. Значение без кавычек, содержащее / или :, отклоняется. Здесь нельзя задать модель и сообщения.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Уровень рассуждений</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">По умолчанию</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Очень высокий</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Ключ аутентификации (Free или Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">ИИ не удалось определить разделы для этого трека</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Определение</string>
@@ -1134,9 +1150,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_smart_loudness_auto_limit_summary">Ограничивает усиление до +2 дБ. Более высокое усиление без этой опции потребует подтверждения</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Усилить тихие треки до +%s дБ? Громкие фрагменты сжимаются, а наложение треков при плавном переходе ограничивается, но звук всё равно может клиппировать и искажаться.</string>
   <string name="morphe_music_smart_loudness_song_boost">Усиление громкости песен</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Увеличивает громкость всех песен, до двухкратной амплитуды (+6 дБ). Громкие части сжимаются</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Усилить все песни на %s%%? Громкие части сжимаются, но звук все равно может исказиться. Высокая громкость может повредить ваш слух, динамики и наушники.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Усилить тихие треки до +%1$s дБ? Громкие фрагменты сжимаются, а наложение треков при плавном переходе ограничивается, но звук всё равно может клиппировать и искажаться.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Увеличивает амплитуду сигнала до двух раз (+6 дБ). Слишком высокий уровень усиления может привести к клиппингу, особенно в громких треках.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Увеличить громкость всех песен на %s%%? Слишком высокий уровень усиления может привести к клиппингу и искажениям. Высокая громкость может повредить ваш слух, динамики и наушники.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Умные загрузки</string>
   <string name="morphe_music_smart_downloads_screen_summary">Автоматически загружайте песни, которые вы часто слушаете</string>

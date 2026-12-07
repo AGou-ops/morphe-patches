@@ -245,6 +245,7 @@ Second \"item\" text"</string>
   <!-- misc.links.openLinksExternallyPatch -->
   <!-- misc.links.openSharedLinksPatch -->
   <!-- misc.playercontrols.legacyPlayerControlsPatch -->
+  <!-- misc.privacy.disablePostHistoryPatch -->
   <!-- misc.privacy.ghostplay.ghostPlayPatch -->
   <string name="morphe_ghost_play_channels_added_badge">ઉમેરાયેલ છે</string>
   <!-- misc.settings.settingsPatch -->

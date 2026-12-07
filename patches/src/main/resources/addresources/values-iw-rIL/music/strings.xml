@@ -562,17 +562,22 @@ Second \"item\" text"</string>
 מסד הנתונים מוגן תחת רישיון ODC Open Database License (ODbL). רשומות מ-Soul Over AI מאת xoundbyte מוגנות תחת רישיון CC BY 4.0. לא קשור ל-SoundProof או ל-Soul Over AI ולא נתמך על ידיהם."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">עטיפה מונפשת</string>
-  <string name="morphe_music_animated_artwork_screen_summary">הצגת העטיפה המונפשת של Spotify ו-Apple Music בנגן</string>
+  <string name="morphe_music_animated_artwork_screen_summary">הצגת עטיפות אנימציה של Spotify, Apple Music ו-Yandex Music בנגן</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">מציג את ה-Spotify Canvas של השיר כרקע של הנגן, אם קיים כזה. דורש אסימון Spotify. שם השיר והאמן נשלחים ל-Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">מציג את ה-Spotify Canvas של השיר כרקע של הנגן, אם קיים כזה. דורש אסימון Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">אסימון Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">עוגיית ה-sp_dc של Spotify. מילות השירים של Spotify משתמשות באותו אסימון</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify כבר לא מקבלת אסימון זה. הקש כדי להדביק עוגיית sp_dc חדשה</string>
+  <string name="morphe_music_yandex_music_video_shot_title">סרטוני וידאו של Yandex Music</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">מציג את סרטון הווידאו של Yandex Music כרקע של הנגן, אם קיים כזה. אינו זמין בכל המדינות</string>
+  <string name="morphe_music_artwork_background_brightness_title">בהירות וידאו רקע</string>
   <string name="morphe_music_apple_music_artwork_title">עטיפה מונפשת של Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">מציג בנגן את עטיפת האלבום המונפשת של Apple Music, אם קיימת כזו לאלבום. שם השיר, האמן והאלבום של כל שיר נשלחים ל-Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">מציג את עטיפת האלבום המונפשת של Apple Music בנגן, אם קיימת כזו</string>
   <string name="morphe_music_animated_artwork_priority_title">עטיפה מועדפת</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;מציג את סרטון ה-Canvas הלולאיתי כרקע של הנגן. משתמש באסימון ה-Spotify שלך, בדומה למילות השירים של Spotify.&lt;br&gt;&lt;br&gt;&lt;b&gt;עטיפת Apple Music&lt;/b&gt;&lt;br&gt;מציג את עטיפת האלבום המונפשת מעל עטיפת הנגן.&lt;br&gt;&lt;br&gt;&lt;b&gt;סרטוני וידאו של Yandex Music&lt;/b&gt;&lt;br&gt;מציג את סרטון הווידאו הלולאיתי כרקע של הנגן. לא נדרש חשבון, אך Yandex Music אינו זמין בכל המדינות.&lt;br&gt;&lt;br&gt;&lt;b&gt;עטיפה מועדפת&lt;/b&gt;&lt;br&gt;אם יותר מאפשרות אחת מופעלת, העטיפה המועדפת תשמש כאשר לשיר יש כזו. עטיפה מונפשת אינה מוצגת כאשר הנגן מציג סרטון.&lt;br&gt;&lt;br&gt;&lt;b&gt;הסרת אחריות&lt;/b&gt;&lt;br&gt;Spotify Canvas משתמש ב-API לא רשמי של Spotify עם חשבון ה-Spotify שלך. השתמש בכך בזהירות.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">מילים אינן זמינות עבור קובץ מכשיר זה.</string>
   <string name="morphe_music_lyrics_enabled_title">השתמש במילות שירים של צד שלישי</string>
@@ -656,6 +661,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_cache_offsets_cleared">ההיסטים הזמניים נוקו</string>
   <string name="morphe_music_lyrics_cache_confirm_all">למחוק %1$s MB (%2$s פריטים) של כל נתוני המילים השמורים במכשיר זה?</string>
   <string name="morphe_music_token_dialog_get_token">קבל טוקן</string>
+  <string name="morphe_music_token_dialog_log_in">התחברות</string>
+  <string name="morphe_music_cookie_login_continue">המשך</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView אינו זמין. התקן או הפעל אותו כדי להתחבר</string>
   <string name="morphe_music_apple_music_token_title">אסימון משתמש מדיה של Apple Music</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"הדבק את עוגיית ה-media-user-token מאתר music.apple.com
 
@@ -667,12 +675,18 @@ Second \"item\" text"</string>
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token נוקה</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: אסימון משתמש-מידע לא תקין - אנא בדוק ונסה שוב</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"הדבק את עוגיית sp_dc מ-Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"הקש על התחבר כדי להתחבר ל-Spotify, או הדבק את עוגיית ה-sp_dc מ-Spotify.
 
-שלבים:
-1. היכנס באתר open.spotify.com
-2. פתח את DevTools → Application → Cookies → open.spotify.com
+שלבים להדבקת העוגייה:
+1. התחבר בכתובת open.spotify.com
+2. פתח את DevTools ← Application ← Cookies ← open.spotify.com
 3. העתק את הערך של \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">התחבר ל-Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"דף ההתחברות של Spotify נפתח באפליקציה זו, ועוגיית ה-sp_dc נשמרת לאחר ההתחברות.
+
+שימוש בחשבון Spotify בדרך זו אינו נתמך על ידי תנאי השימוש של Spotify, ו-Spotify עלולה לחסום או להשבית את החשבון.
+
+התחבר עם דוא\"ל וסיסמה או קוד התחברות. התחברות באמצעות Google, Facebook או Apple עשויה שלא לעבוד כאן."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc נשמר</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc נוקה</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc כבר לא עובד. הדבק אסימון חדש בהגדרות</string>
@@ -948,6 +962,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"שפת יעד לרומניזציה או האברה:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">לא ניתן לתרגם את המילים</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">לא ניתן היה לתרגם את המילים: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">רומניזציה</string>
   <string name="morphe_romanize_language_DEFAULT">אוטומטי</string>
   <string name="morphe_music_lyrics_romanizing">מבצע רומניזציה…</string>
@@ -1030,6 +1045,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">הקף שמות וערכים בגרשיים, למשל {\"temperature\": 0.3}. ערך לא מוקף המכיל / או : יידחה. מודל והודעות לא יכולים להיות מוגדרים כאן.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">מאמץ הסקה</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">ברירת מחדל</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">גבוה מאוד</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">מפתח אימות (חינמי או Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">ה-AI לא הצליח לזהות מקטעים עבור רצועה זו</string>
   <string name="morphe_music_lyrics_ai_section_detecting">מזהה</string>
@@ -1134,9 +1150,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_smart_loudness_auto_limit_summary">מגבילה את ההגברה ל-+2 dB. הגברה גבוהה יותר ללא אפשרות זו דורשת אישור</string>
   <string name="morphe_music_smart_loudness_confirm_gain">הגבר רצועות שקטות עד +%s dB? חלקים רועשים נדחסים ו-Crossfade מגביל רצועות חופפות, אך האודיו עדיין עלול להגיע לקליפינג ולעוות.</string>
   <string name="morphe_music_smart_loudness_song_boost">הגברת עוצמת השיר</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">מעלה את עוצמת השמע של כל השירים, עד פי שניים מהאמפליטודה (+6 dB). חלקים רועשים נדחסים</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">הגבר את כל השירים ב-%s%%? חלקים רועשים נדחסים, אך האודיו עדיין עלול לעוות. עוצמת שמע גבוהה עלולה לפגוע בשמיעה שלך, ברמקולים ובאוזניות.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">להגביר רצועות שקטות עד +%1$s dB? חלקים רעשים נדחסים ו-Crossfade מגביל רצועות חופפות, אך הסאונד עדיין עלול להיחתך ולהישמע מעוות.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">מגביר עד פי שניים את אמפליטודת האות (+6 dB). הגברה גבוהה יותר עלולה לגרום לקליפינג, במיוחד ברצועות רמות.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">להגביר את כל השירים ב-%s%? הגברה גבוהה יותר עלולה לגרום לקליפינג ולעיוות. עוצמת קול גבוהה עלולה להזיק לשמיעה שלך, לרמקולים ולאוזניות.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">הורדות חכמות</string>
   <string name="morphe_music_smart_downloads_screen_summary">הורד באופן אוטומטי את השירים שאתה משמיע לעיתים קרובות</string>

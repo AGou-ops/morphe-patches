@@ -562,17 +562,22 @@ Lai nodrošinātu, ka scrobbling tiek sinhronizēts fona atskaņošanas laikā, 
 Datubāze ir licencēta saskaņā ar ODC Open Database License (ODbL). Soul Over AI (autors xoundbyte) ieraksti ir licencēti saskaņā ar CC BY 4.0. Nav saistīts ar SoundProof vai Soul Over AI un nav to apstiprināts."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Animētais mākslas darbs</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Rādīt Spotify un Apple Music animētos mākslas darbus atskaņotājā</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Rādīt Spotify, Apple Music un Yandex Music animētos mākslas darbus atskaits programmā</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Rāda dziesmas Spotify Canvas kā atskaņotāja fonu, ja dziesmai tas ir pieejams. Nepieciešams Spotify tokens. Katras dziesmas nosaukums un izpildītājs tiek nosūtīti Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">Rāda dziesmas Spotify Canvas kā atskaits programma fona attēlu, ja dziesmai tas ir pieejams. Nepieciešams Spotify marķeris</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotify tokens</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Spotify sp_dc failu parazīts (cookie). Spotify dziesmu tekstiem tiek izmantots tas pats tokens</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify vairs nepieņem šo tokenu. Pieskarieties, lai ievietotu jaunu sp_dc failu parazītu</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Yandex Music video fragmenti</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Rāda Yandex Music video fragmentu kā atskaits programma fona attēlu, ja dziesmai tas ir pieejams. Nav pieejams visās valstīs</string>
+  <string name="morphe_music_artwork_background_brightness_title">Fona video spidrums</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music animētais mākslas darbs</string>
-  <string name="morphe_music_apple_music_artwork_summary">Atskaņāšanas ierīcē rāda Apple Music animēto albuma mākslas darbu, ja albumam tāds ir. Katras dziesmas nosaukums, izpildītājs un albums tiek nosūtīti Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">Rāda Apple Music animēto albuma mākslas darbu atskaits programmā, ja albumam tas ir pieejams</string>
   <string name="morphe_music_animated_artwork_priority_title">Preferred mākslas darbs</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Rāda atkārtoti loopējošu Canvas video kā atskaidulatora fonu. Izmanto jūsu Spotify tokenu, tāpat kā Spotify dziesmu teksti.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music albuma vāršanums&lt;/b&gt;&lt;br&gt;Rāda animēto albuma vāršanumu pāri atskaidulatora vāršanumam.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music video fragmenti&lt;/b&gt;&lt;br&gt;Rāda atkārtoti loopējošu video fragmentu kā atskaidulatora fonu. Konts nav nepieciešams, taču Yandex Music nav pieejams visās valstīs.&lt;br&gt;&lt;br&gt;&lt;b&gt;Preferētais vāršanums&lt;/b&gt;&lt;br&gt;Ja iespējoti vairāki varianti, tiek izmantots preferētais vāršanums, ja dziesmai tas ir pieejams. Animētais vāršanums netiek rādīts, kamēr atskaidulators rāda video.&lt;br&gt;&lt;br&gt;&lt;b&gt;Atbildības ierobežojums&lt;/b&gt;&lt;br&gt;Spotify Canvas izmanto neoficiālu Spotify API ar jūsu Spotify kontu. Izmantojiet to uzmanīgi.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Dziesmu teksti šai ierīces failam nav pieejami.</string>
   <string name="morphe_music_lyrics_enabled_title">Izmantot trešo pušu dziesmu tekstus</string>
@@ -656,6 +661,9 @@ Pirmā kolonna ir vārds, otrā - tā izruna; papildu kolonnas un rindas bez tab
   <string name="morphe_music_lyrics_cache_offsets_cleared">Pagaidāmie novēlumi notīrīti</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Dzēst %1$s MB (%2$s elementiem) visu kešēto dziesmu tekstu datu, kas saglabāti šajā ierīcē?</string>
   <string name="morphe_music_token_dialog_get_token">Iegūt marķieri</string>
+  <string name="morphe_music_token_dialog_log_in">Pieteikties</string>
+  <string name="morphe_music_cookie_login_continue">Turpināt</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView nav pieejams. Lai pieslēgtos, instalējiet vai iespējojiet to</string>
   <string name="morphe_music_apple_music_token_title">Apple Music mediju lietotāja marķeris</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Ielīmēt \"media-user-token\" sīkfailu no music.apple.com
 
@@ -667,12 +675,18 @@ Soļi:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token dzēsts</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: nederīgs media-user-token - lūdzu, pārbaudiet un mēģiniet vēlreiz</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Ielīmējiet sp_dc sīkfailu no Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Kadzikiet \"Pieslēgties\", lai pieslēgtos Spotify, vai ielīmējiet sp_dc sīkfailu no Spotify.
 
-Soļi:
+Soļi, kā ielīmēt sīkfailu:
 1. Pieslēdzieties vietnē open.spotify.com
 2. Atveriet DevTools → Application → Cookies → open.spotify.com
 3. Kopējiet \"sp_dc\" vērtību"</string>
+  <string name="morphe_music_spotify_login_title">Pieslēgties Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"Spotify pieslēgšanās lapa atveras šajā lietotnē, un sp_dc sīkfails tiek saglabāts, tiklīdz esat pieslēdzies.
+
+Spotify lietošanas noteikumi neatbalsta Spotify konta izmantošanu šajā veidā, un Spotify var bloķēt vai deaktivēt kontu.
+
+Pieslēdzieties ar e-pastu un paroli vai pieslēgšanās kodu. Pieslēgšanās ar Google, Facebook vai Apple šeit var nedarboties."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc saglabāts</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc dzēsts</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc vairs nedarbojas. Ielīmējiet jaunu iestatījumos</string>
@@ -948,6 +962,7 @@ Kārtīgi pieskarieties zemāk divreiz, lai ierakstītu SponsorBlock segmentu"</
   <string name="morphe_music_lyrics_romanization_target_language">"Romanizācijas vai transliterācijas mērķvaloda:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Neizdevās iztulkot dziesmu tekstu</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Neizdevās iztulkot dziesmas tekstu: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Romanizēts</string>
   <string name="morphe_romanize_language_DEFAULT">Automātiski</string>
   <string name="morphe_music_lyrics_romanizing">Romanizēšana…</string>
@@ -1030,6 +1045,7 @@ Dziesmu teksti nāk no trešo pušu pakalpojumiem, kas nav saistīti ar Morphe, 
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Ietveriet nosaukumus un vērtības pēdiņās, piemēram, {\"temperature\": 0.3}. Vērtība bez pēdiņām, kas satur / vai :, tiks noraidīta. Modelis un ziņojumi šeit nav jānorāda.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Spēkumu pielades līmenis</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Noklusējuma</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Ļoti augsts</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Autentifikācijas atslēga (Free vai Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI nevarēja noteikt sadaļas šim trekam</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Sadaļu noteikšana</string>
@@ -1134,9 +1150,8 @@ Lai tas turpinātu darboties fona atskaņošanas laikā, YouTube Music akumulato
   <string name="morphe_music_smart_loudness_auto_limit_summary">Ierobežo pastärkumu līdz +2 dB. Augstākam pastärkumam bez šīs funkcijas nepieciešams apstiprinājums</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Pastiprināt klusākus trekus līdz +%s dB? Skaļās daļas tiek komprimētas un Crossfade ierobežo pārklājेशाus trekus, taču audio joprojām var kropļoties.</string>
   <string name="morphe_music_smart_loudness_song_boost">Dziesmas skaļuma pastiprinājums</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Paaugstina visu dziesmu skaļumu līdz divkārtīgai amplitūdai (+6 dB). Skaļās daļas tiek komprimētas</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Pastiprināt visas dziesmas par %s%%? Skaļās daļas tiek komprimētas, taču audio joprojām var kropļoties. Liels skaļums var kaitēt dzirdībai, skaļruņajiem un austiņām.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Pacelt kluso treku skaļumu līdz +%1$s dB? Skaļās daļas tiek komprimētas un Crossfade ierobežo pārklāj thoſe trekus, taču audio joprojām var klipšot un kropļoties.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Palielina signāla amplitūdu līdz divkārtnei (+6 dB). Augstāks pastärkums var izraisīt signāla sagriešanu, īpaši skaļos trekos.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Vai jāpalielina visu dziesmu skaļums par %s%%? Augstāks pastärkums var izraisīt signāla sagriešanu un kropļojumu. Liels skaļums var bojāt dzirdes, skaļruņajus un austiņas.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Viedrās lejupielādes</string>
   <string name="morphe_music_smart_downloads_screen_summary">Automātiski lejupielādēt dziesmas, kuras bieži atskaņojat</string>

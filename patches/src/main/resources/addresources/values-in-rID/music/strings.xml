@@ -24,7 +24,7 @@ Second \"item\" text"</string>
 <resources>
   <!-- misc.androidauto.androidAutoPatch -->
   <string name="morphe_music_android_auto_last_played">Terakhir diputar</string>
-  <string name="morphe_music_android_auto_subscriptions">Berlangganan</string>
+  <string name="morphe_music_android_auto_subscriptions">Subscription</string>
   <string name="morphe_music_android_auto_other_results">Hasil lainnya</string>
   <string name="morphe_music_android_auto_uploaded_songs">Lagu yang diunggah</string>
   <string name="morphe_music_android_auto_uploaded_albums">Album yang diunggah</string>
@@ -562,17 +562,22 @@ Untuk memastikan scrobbling disinkronkan selama pemutaran latar belakang, pastik
 Basis data ini dilisensikan di bawah ODC Open Database License (ODbL). Entri dari Soul Over AI oleh xoundbyte dilisensikan di bawah CC BY 4.0. Tidak terafiliasi dengan atau didukung oleh SoundProof atau Soul Over AI."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Karya seni animasi</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Tampilkan karya seni animasi dari Spotify dan Apple Music di pemutar</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Tampilkan artwork animasi dari Spotify, Apple Music, dan Yandex Music di pemutar</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Menampilkan Spotify Canvas dari lagu sebagai latar belakang pemutar, jika lagu tersebut memilikinya. Membutuhkan token Spotify. Judul dan artis dari setiap lagu dikirim ke Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">Menampilkan Spotify Canvas dari lagu sebagai latar belakang pemutar, jika lagu tersebut memilikinya. Memerlukan token Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Token Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Cookie sp_dc dari Spotify. Lirik Spotify menggunakan token yang sama</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify tidak lagi menerima token ini. Ketuk untuk menempelkan cookie sp_dc baru</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Cuplikan video Yandex Music</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Menampilkan cuplikan video Yandex Music sebagai latar belakang pemutar, jika lagu tersebut memilikinya. Tidak tersedia di semua negara</string>
+  <string name="morphe_music_artwork_background_brightness_title">Kecerahan video latar belakang</string>
   <string name="morphe_music_apple_music_artwork_title">Karya seni animasi Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">Menampilkan karya seni album animasi dari Apple Music di pemutar, jika album tersebut memilikinya. Judul, artis, dan album dari setiap lagu dikirim ke Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">Menampilkan artwork album animasi dari Apple Music di pemutar, jika album tersebut memilikinya</string>
   <string name="morphe_music_animated_artwork_priority_title">Karya seni pilihan</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Menampilkan video Canvas yang berulang sebagai latar belakang pemutar. Menggunakan token Spotify Anda, sama seperti lirik Spotify.&lt;br&gt;&lt;br&gt;&lt;b&gt;Artwork Apple Music&lt;/b&gt;&lt;br&gt;Menampilkan artwork album animasi di atas artwork pemutar.&lt;br&gt;&lt;br&gt;&lt;b&gt;Cuplikan video Yandex Music&lt;/b&gt;&lt;br&gt;Menampilkan cuplikan video yang berulang sebagai latar belakang pemutar. Tidak diperlukan akun, tetapi Yandex Music tidak tersedia di semua negara.&lt;br&gt;&lt;br&gt;&lt;b&gt;Artwork pilihan&lt;/b&gt;&lt;br&gt;Jika lebih dari satu diaktifkan, artwork pilihan akan digunakan saat lagu memilikinya. Artwork animasi tidak ditampilkan saat pemutar menampilkan video.&lt;br&gt;&lt;br&gt;&lt;b&gt;Penafian&lt;/b&gt;&lt;br&gt;Spotify Canvas menggunakan API Spotify tidak resmi dengan akun Spotify Anda. Gunakan dengan hati-hati.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Lirik tidak tersedia untuk file perangkat ini.</string>
   <string name="morphe_music_lyrics_enabled_title">Gunakan lirik pihak ketiga</string>
@@ -656,6 +661,9 @@ Kolom pertama adalah kata, kolom kedua adalah bacanya; kolom ekstra dan baris ta
   <string name="morphe_music_lyrics_cache_offsets_cleared">Offset sementara dihapus</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Hapus %1$s MB (%2$s item) dari semua data lirik cache yang tersimpan di perangkat ini?</string>
   <string name="morphe_music_token_dialog_get_token">Dapatkan token</string>
+  <string name="morphe_music_token_dialog_log_in">Masuk</string>
+  <string name="morphe_music_cookie_login_continue">Lanjutkan</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView tidak tersedia. Instal atau aktifkan untuk masuk</string>
   <string name="morphe_music_apple_music_token_title">Token Pengguna Media Apple Music</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Tempel cookie media-user-token dari music.apple.com
 
@@ -667,12 +675,18 @@ Langkah-langkah:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token dihapus</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: token media-user tidak valid - silakan periksa dan coba lagi</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Tempel cookie sp_dc dari Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Ketuk Masuk untuk masuk ke Spotify, atau tempel cookie sp_dc dari Spotify.
 
-Langkah-langkah:
-1. Masuk ke open.spotify.com
-2. Buka DevTools → Application → Cookies → open.spotify.com
+Langkah-langkah untuk menempel cookie:
+1. Masuk di open.spotify.com
+2. Buka DevTools $\rightarrow$ Application $\rightarrow$ Cookies $\rightarrow$ open.spotify.com
 3. Salin nilai \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Masuk ke Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"Halaman masuk Spotify terbuka di aplikasi ini, dan cookie sp_dc akan disimpan setelah Anda masuk.
+
+Menggunakan akun Spotify dengan cara ini tidak didukung oleh ketentuan penggunaan Spotify, dan Spotify dapat memblokir atau menonaktifkan akun tersebut.
+
+Masuk dengan email dan kata sandi atau kode masuk. Masuk dengan Google, Facebook atau Apple mungkin tidak berhasil di sini."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc disimpan</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc dihapus</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc tidak lagi berfungsi. Tempelkan yang baru di pengaturan</string>
@@ -948,6 +962,7 @@ Ketuk dua kali di bawah untuk merekam segmen SponsorBlock"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Bahasa tujuan romanisasi atau transliterasi:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Tidak dapat menerjemahkan lirik</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Tidak dapat menerjemahkan lirik: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Diromanisasi</string>
   <string name="morphe_romanize_language_DEFAULT">Otomatis</string>
   <string name="morphe_music_lyrics_romanizing">Meromanisasi…</string>
@@ -1030,6 +1045,7 @@ Lirik berasal dari layanan pihak ketiga yang tidak berafiliasi, disponsori, atau
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Beri nama dan nilai tanda kutip, mis. {\"temperature\": 0.3}. Nilai tanpa tanda kutip yang mengandung / atau : ditolak. Model dan pesan tidak dapat diatur di sini.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Upaya penalaran</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Bawaan</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Ekstra tinggi</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Kunci autentikasi (Gratis atau Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI tidak dapat mendeteksi bagian untuk trek ini</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Mendeteksi</string>
@@ -1134,9 +1150,8 @@ Agar tetap berfungsi selama pemutaran latar belakang, atur penggunaan baterai Yo
   <string name="morphe_music_smart_loudness_auto_limit_summary">Membatasi boost hingga +2 dB. Boost yang lebih tinggi tanpa fitur ini perlu dikonfirmasi</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Tingkatkan trek yang pelan hingga +%s dB? Bagian yang keras akan dikompresi dan Crossfade membatasi trek yang tumpang tindih, tetapi audio masih bisa kliping dan terdistorsi.</string>
   <string name="morphe_music_smart_loudness_song_boost">Peningkatan volume lagu</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Meningkatkan volume semua lagu, hingga dua kali amplitudonya (+6 dB). Bagian yang keras akan dikompresi</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Tingkatkan semua lagu sebesar %s%%? Bagian yang keras akan dikompresi, tetapi audio masih bisa terdistorsi. Volume tinggi dapat merusak pendengaran, speaker, dan headphone Anda.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Tingkatkan trek yang pelan hingga +%1$s dB? Bagian yang keras akan dikompresi dan Crossfade membatasi trek yang tumpang tindih, tetapi audio masih bisa mengalami clipping dan distorsi.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Meningkatkan amplitudo sinyal hingga dua kali lipat (+6 dB). Gain yang lebih tinggi dapat menyebabkan clipping, terutama pada trek yang keras.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Tingkatkan semua lagu sebesar %s%%? Gain yang lebih tinggi dapat menyebabkan clipping dan distorsi. Volume tinggi dapat merusak pendengaran, speaker, dan headphone Anda.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Unduhan pintar</string>
   <string name="morphe_music_smart_downloads_screen_summary">Unduh lagu yang sering Anda putar secara otomatis</string>

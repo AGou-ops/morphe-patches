@@ -562,17 +562,22 @@ Para garantizar que la sincronización se realice durante la reproducción en se
 La base de datos está bajo licencia ODC Open Database License (ODbL). Las entradas de Soul Over AI de xoundbyte están bajo licencia CC BY 4.0. No está afiliado ni respaldado por SoundProof ni por Soul Over AI."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Arte animado</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Muestra el arte animado de Spotify y Apple Music en el reproductor</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Mostrar el arte animado de Spotify, Apple Music y Yandex Music en el reproductor</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Muestra el Spotify Canvas de la canción como fondo del reproductor, si la canción tiene uno. Requiere un token de Spotify. El título y el artista de cada canción se envían a Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">Muestra el Spotify Canvas de la canción como fondo del reproductor, si la canción tiene uno. Requiere un token de Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Token de Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">La cookie sp_dc de Spotify. Las letras de Spotify utilizan el mismo token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify ya no acepta este token. Toca para pegar una nueva cookie sp_dc</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Tomas de vídeo de Yandex Music</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Muestra la toma de vídeo de Yandex Music como fondo del reproductor, si la canción tiene una. No disponible en todos los países</string>
+  <string name="morphe_music_artwork_background_brightness_title">Brillo del vídeo de fondo</string>
   <string name="morphe_music_apple_music_artwork_title">Portada animada de Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">Muestra la portada animada del álbum de Apple Music en el reproductor, si el álbum tiene una. El título, el artista y el álbum de cada canción se envían a Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">Muestra el arte del álbum animado de Apple Music en el reproductor, si el álbum tiene uno</string>
   <string name="morphe_music_animated_artwork_priority_title">Arte preferido</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Muestra el vídeo Canvas en bucle como fondo del reproductor. Utiliza tu token de Spotify, el mismo que las letras de Spotify.&lt;br&gt;&lt;br&gt;&lt;b&gt;Portada de Apple Music&lt;/b&gt;&lt;br&gt;Muestra la portada del álbum animada sobre la portada del reproductor.&lt;br&gt;&lt;br&gt;&lt;b&gt;Tomas de vídeo de Yandex Music&lt;/b&gt;&lt;br&gt;Muestra la toma de vídeo en bucle como fondo del reproductor. No se necesita cuenta, pero Yandex Music no está disponible en todos los países.&lt;br&gt;&lt;br&gt;&lt;b&gt;Portada preferida&lt;/b&gt;&lt;br&gt;Si hay más de una activada, se utiliza la portada preferida cuando la canción la tenga. La portada animada no se muestra mientras el reproductor muestra un vídeo.&lt;br&gt;&lt;br&gt;&lt;b&gt;Descargo de responsabilidad&lt;/b&gt;&lt;br&gt;Spotify Canvas utiliza una API de Spotify no oficial con tu cuenta de Spotify. Úsalo con precaución.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Las letras no están disponibles para este archivo del dispositivo.</string>
   <string name="morphe_music_lyrics_enabled_title">Usar letras de terceros</string>
@@ -656,6 +661,9 @@ La primera columna es la palabra, la segunda su lectura; se ignoran columnas adi
   <string name="morphe_music_lyrics_cache_offsets_cleared">Desplazamientos temporales borrados</string>
   <string name="morphe_music_lyrics_cache_confirm_all">¿Eliminar %1$s MB (%2$s elementos) de todos los datos de letras almacenados en caché en este dispositivo?</string>
   <string name="morphe_music_token_dialog_get_token">Obtener token</string>
+  <string name="morphe_music_token_dialog_log_in">Iniciar sesión</string>
+  <string name="morphe_music_cookie_login_continue">Continuar</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView no está disponible. Instálalo o actívalo para iniciar sesión</string>
   <string name="morphe_music_apple_music_token_title">Media-user-token de Apple Music</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Pega la cookie media-user-token de music.apple.com
 
@@ -667,12 +675,18 @@ Pasos:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token borrado</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: media-user-token no válido. Compruébalo e inténtalo de nuevo</string>
   <string name="morphe_music_spotify_token_title">SpDc de Spotify</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Pega la cookie sp_dc de Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Toca Iniciar sesión para entrar en Spotify, o pega la cookie sp_dc de Spotify.
 
-Pasos:
+Pasos para pegar la cookie:
 1. Inicia sesión en open.spotify.com
 2. Abre DevTools → Aplicación → Cookies → open.spotify.com
 3. Copia el valor de \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Iniciar sesión en Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"La página de inicio de sesión de Spotify se abre en esta aplicación y la cookie sp_dc se guarda una vez que hayas iniciado sesión.
+
+El uso de una cuenta de Spotify de esta manera no está avalado por los términos de uso de Spotify, y Spotify podría bloquear o desactivar la cuenta.
+
+Inicia sesión con un correo electrónico y contraseña o con un código de inicio de sesión. Es posible que el inicio de sesión con Google, Facebook o Apple no funcione aquí."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc guardado</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc borrado</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc ya no funciona. Pega uno nuevo en los ajustes</string>
@@ -948,6 +962,7 @@ Toca dos veces abajo para grabar un segmento de SponsorBlock"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Idioma objetivo de romanización o transliteración:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">No se pudieron traducir las letras</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">No se ha podido traducir la letra: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Romanizado</string>
   <string name="morphe_romanize_language_DEFAULT">Automático</string>
   <string name="morphe_music_lyrics_romanizing">Romanizando…</string>
@@ -1030,6 +1045,7 @@ Las letras provienen de servicios de terceros que no están afiliados, patrocina
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Pon nombres y valores entre comillas, por ej. {\"temperature\": 0.3}. Se rechaza un valor sin comillas que contenga / o :. El modelo y los mensajes no se pueden configurar aquí.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Esfuerzo de razonamiento</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Predeterminada</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Muy alto</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Clave de autenticación (Gratuita o Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">La IA no pudo detectar las secciones para esta pista</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Detectando</string>
@@ -1134,9 +1150,8 @@ Para que siga funcionando durante la reproducción en segundo plano, establece e
   <string name="morphe_music_smart_loudness_auto_limit_summary">Limita el aumento a +2 dB. Un aumento mayor sin esta opción debe ser confirmado</string>
   <string name="morphe_music_smart_loudness_confirm_gain">¿Aumentar las pistas silenciosas hasta +%s dB? Las partes fuertes se comprimen y el Crossfade limita las pistas superpuestas, pero el audio aún puede saturarse y distorsionar.</string>
   <string name="morphe_music_smart_loudness_song_boost">Aumento de volumen de la canción</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Aumenta el volumen de todas las canciones, hasta el doble de la amplitud (+6 dB). Las partes fuertes se comprimen</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">¿Aumentar todas las canciones en un %s%%? Las partes fuertes se comprimen, pero el audio aún puede distorsionar. El volumen alto puede dañar su audición, altavoces y auriculares.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">¿Aumentar las pistas silenciosas hasta +%1$s dB? Las partes fuertes se comprimen y el fundido cruzado limita las pistas superpuestas, pero el audio aún puede saturarse y distorsionarse.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Aumenta hasta el doble la amplitud de la señal (+6 dB). Una ganancia mayor puede causar saturación, especialmente en pistas fuertes.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">¿Aumentar todas las canciones en un %s%%? Una ganancia mayor puede causar saturación y distorsión. El volumen alto puede dañar su audición, los altavoces y los auriculares.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Descargas inteligentes</string>
   <string name="morphe_music_smart_downloads_screen_summary">Descarga automáticamente las canciones que reproduces a menudo</string>

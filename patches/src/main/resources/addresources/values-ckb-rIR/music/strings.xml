@@ -562,17 +562,22 @@ Second \"item\" text"</string>
 بنکەی زانیارییەکە بە مۆڵەتی ODC Open Database License (ODbL) لیسەنسی کراوە. تۆمارەکانی Soul Over AI لەلایەن xoundbyte بە مۆڵەتی CC BY 4.0 لیسەنسی کراون. پەیوەندی بە SoundProof یان Soul Over AI یان پشتگیرییان نەکراوە."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">وێنەی جوڵاو</string>
-  <string name="morphe_music_animated_artwork_screen_summary">پیشاندانی وێنەی جوڵاوی Spotify و Apple Music لەناو پلەیەردا</string>
+  <string name="morphe_music_animated_artwork_screen_summary">پیشاندەی جوڵاوەی Spotify و Apple Music و Yandex Music لە پلەیەرەکەدا پیشان بدە</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Spotify Canvasـی گۆرانییەکە وەک پاشبنەمای پلەیەر پیشان دەدات، ئەگەر گۆرانییەکە هەبێت. پێویستی بە تۆکنی Spotify هەیە. ناونیشان و ئەستادی هەر گۆرانییەک بۆ Spotify دەنێردرێت</string>
+  <string name="morphe_music_spotify_canvas_summary">Spotify Canvas-ی گۆرانییەکە وەک پاشبنەمای پلەیەرەکە پیشان دەدات، ئەگەر گۆرانییەکە هەبێت. پێویستی بە تۆکەنی Spotify هەیە</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">تۆکنی Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">کووکی sp_dcـی Spotify. تێکستی گۆرانییەکانی Spotify هەمان تۆکن بەکاردەهێنن</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify ئیتر ئەم تۆکنە قبوڵ ناکات. کلیک بکە بۆ لکاندنی کووکی sp_dcـێکی نوێ</string>
+  <string name="morphe_music_yandex_music_video_shot_title">وێنەی ڤیدیۆیی Yandex Music</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">وێنەی ڤیدیۆیی Yandex Music وەک پاشبنەمای پلەیەرەکە پیشان دەدات، ئەگەر گۆرانییەکە هەبێت. لە هەموو وڵاتاندا بەردەست نییە</string>
+  <string name="morphe_music_artwork_background_brightness_title">ڕۆشنایی ڤیدیۆی پاشبنەما</string>
   <string name="morphe_music_apple_music_artwork_title">وێنەی جوڵاوەری Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">وێنەی جوڵاوەری ئەلبومی Apple Music لەناو پلەیەرەکەدا پیشان دەدات، ئەگەر ئەلبومەکە هەبێت. ناوی گۆرانی، هونەرمەند و ئەلبومی هەر گۆرانییەک دەنێردرێت بۆ Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">پیشاندانی پیشاندەی جوڵاوەی ئەلبوومی Apple Music لە پلەیەرەکەدا، ئەگەر ئەلبوومەکە هەبێت</string>
   <string name="morphe_music_animated_artwork_priority_title">وێنەی دڵخواز</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;ڤیدیۆی Canvas کە دووبارە دەبێتەوە وەک پاشبنەمای پلەیەر پیشان دەدات. تۆکەنی Spotifyت بەکاردەهێنێت، هەمان تۆکەنی تێکستی گۆرانییەکانی Spotify.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music artwork&lt;/b&gt;&lt;br&gt;وێنەی ئەلبومی ئەنیمەیشن لەسەر وێنەی پلەیەر پیشان دەدات.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music video shots&lt;/b&gt;&lt;br&gt;دیمەنی ڤیدیۆیی کە دووبارە دەبێتەوە وەک پاشبنەمای پلەیەر پیشان دەدات. هیچ ئەکاونتێک پێویست نییە، بەڵام Yandex Music لە هەموو وڵاتاندا بەردەست نییە.&lt;br&gt;&lt;br&gt;&lt;b&gt;Preferred artwork&lt;/b&gt;&lt;br&gt;ئەگەر زیاتر لە یەک چالاک کرابێت، وێنەی پێشنیارکراو بەکاردێت کاتێک گۆرانییەکە هەبێت. وێنەی ئەنیمەیشن پیشان نادرێت کاتێک پلەیەر ڤیدیۆ پیشان دەدات.&lt;br&gt;&lt;br&gt;&lt;b&gt;Disclaimer&lt;/b&gt;&lt;br&gt;Spotify Canvas APIیەکی نائۆفیشیاڵی Spotify بەکاردەهێنێت لەگەڵ ئەکاونتی Spotifyت. بە وریایی بەکاری بهێنە.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">تێکستەکان بۆ ئەم فایلەی ئامێرە بەردەست نین.</string>
   <string name="morphe_music_lyrics_enabled_title">بەکارهێنانی تێکستی گۆرانی لەلایەن لایەنی سێیەمەوە</string>
@@ -656,6 +661,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_cache_offsets_cleared">ئۆفسێتە کاتییەکان پاککرانەوە</string>
   <string name="morphe_music_lyrics_cache_confirm_all">سڕینەوەی %1$s MB (%2$s بابەت)ی هەموو داتاکانی لیریکی کاشکراو کە لەم ئامێرەدا هەڵگیراوە؟</string>
   <string name="morphe_music_token_dialog_get_token">وەرگرتنی تۆکن</string>
+  <string name="morphe_music_token_dialog_log_in">چوونە ژوورەوە</string>
+  <string name="morphe_music_cookie_login_continue">بەردەوامبوون</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView بەردەست نییە. بۆ چوونەژوورەوە دایبنێ یان چالاکی بکە</string>
   <string name="morphe_music_apple_music_token_title">تۆکنی بەکارهێنەری میدیای Apple Music</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"کووکی media-user-token لە music.apple.com لێرە دابنێ
 
@@ -667,12 +675,18 @@ Second \"item\" text"</string>
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token پاککراوە</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: media-user-token نادروستە - تکایە پشکنینی بکە و دووبارە هەوڵ بدەرەوە</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"کووکی sp_dc لە Spotify لێرە دابنێ.
+  <string name="morphe_music_spotify_token_dialog_instruction">"سەر Log in دابگرە بۆ چوونەژوورەوە لە Spotify، یان کوکی sp_dc لە Spotify کۆپی بکە و لێرە دایبنێ.
 
-هەنگاوەکان:
-١. بچۆوە ناو open.spotify.com و داخڵبە
-٢. DevTools → Application → Cookies → open.spotify.com بکەرەوە
-٣. بەهای \"sp_dc\" کۆپی بکە"</string>
+هەنگاوەکانی دانانی کوکییەکە:
+1. لە open.spotify.com بچۆ ژوورەوە
+2. بکەرەوە DevTools ← Application ← Cookies ← open.spotify.com
+3. بەهای \"sp_dc\" کۆپی بکە"</string>
+  <string name="morphe_music_spotify_login_title">چوونەژوورەوە لە Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"لاپەڕەی چوونەژوورەوەی Spotify لەم ئەپەدا دەکرێتەوە، و کوکی sp_dc دەپاشکەوتێت کە تۆ چوویتە ژوورەوە.
+
+بەکارهێنانی ئەکاونتی Spotify بەم شێوەیە لەلایەن مەرجەکانی بەکارهێنانی Spotifyوە پشتگیر ناکرێت، و ڕەنگە Spotify ئەکاونتەکە بلۆک بکات یان ڕایبگرێت.
+
+بە ئیمەیڵ و وشەی تێپەڕ یان کۆدی چوونەژوورەوە بچۆ ژوورەوە. ڕەنگە چوونەژوورەوە بە Google، Facebook یان Apple لێرەدا کار نەکات."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc پاشکەوت کرا</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc پاککراوە</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc ئیتر کار ناکات. یەکێکی نوێ لە ڕێکخستنەکان دابنێ</string>
@@ -948,6 +962,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"زمانی ئامانجی ڕۆمانیزەیشن یان گواستنەوەی نووسین:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">نەتوانرا وەرگێڕانی تێکستەکەی گۆرانییەکە بکرێت</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">نەتوانرا تێکستەکانی گۆرانییەکە وەربگێڕدرێن: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">ڕۆمانیزەکراو</string>
   <string name="morphe_romanize_language_DEFAULT">خۆکار</string>
   <string name="morphe_music_lyrics_romanizing">ڕۆمانیزە دەکرێت…</string>
@@ -1030,6 +1045,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">ناو و بەهاکان بخەرە نێو quotes، بۆ نموونە {\"temperature\": 0.3}. بەهایەک کە quote نەبێت و / یان : ی تێدا بێت ڕەت دەکرێتەوە. مۆدێل و نامەکان لێرە نایانرێت.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">هەوڵی لۆجیکی</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">بنەڕەتی</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">زۆر بەرز</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">کۆدی سەلماندنی ناسنامە (بێبەرامبەر یان پرۆ)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI نەیتوانی بەشەکانی ئەم تِرێکە بدۆزێتەوە</string>
   <string name="morphe_music_lyrics_ai_section_detecting">دۆزینەوە</string>
@@ -1134,9 +1150,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_smart_loudness_auto_limit_summary">بەرزکردنەوەکە تەنیا بۆ +2 dB سنووردار دەکات. هەر بەرزکردنەوەیەکی زیاتر لەم بڕە پێویستی بە جێگیرکردن هەیە</string>
   <string name="morphe_music_smart_loudness_confirm_gain">تراکە بێدەنگەکان تا +%s dB بەرز بکرێنەوە؟ بەشە بەرزەکان پەست دەکرێنەوە و Crossfade ڕێگری لە تێکهەڵاوانی تراکەکان دەکات، بەڵام هەر ئێشتا دەکرێت دەنگەکە شێواندرێت و تێکبچێت.</string>
   <string name="morphe_music_smart_loudness_song_boost">بەرزکردنەوەی دەنگی گۆرانی</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">دەنگی هەموو گۆرانییەکان بەرز دەکاتەوە، تا دوو هێندەی ئەمپلیتود (+6 dB). بەشە بەرزەکان پەست دەکرێنەوە</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">هەموو گۆرانییەکان بە ڕێژەی %s%% بەرز بکرێنەوە؟ بەشە بەرزەکان پەست دەکرێنەوە، بەڵام دەکرێت دەنگەکە شێواندرێت. دەنگی بەرز دەکرێت زیان بە گوێکانت، سپیکەر و 헤دفۆنەکانت بگەیەنێت.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">بەرزکردنەوەی تراکە بێدەنگەکان تا +%1$s dB؟ بەشە بەرزەکان پەستانیان لێ دەدرێت و Crossfade ڕێگری لە تێکەڵبوونی تراکەکان دەکات، بەڵام دەنگەکە هێشتا ڕەنگە تێکبچێت و شێوەی بگۆڕێت.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">داوای تا دوو هێندەی amplitudeـی ئاماژەکە دەکات (+6 dB). gainـی بەرزتر دەبێتە هۆی clipping، بەتایبەت لە گۆرانییە بەدەنگەکاندا.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">هەموو گۆرانییەکان بە ڕێژەی %s%% زیاد بکرێن؟ زیادبوونی زیاتری دەنگ دەبێتە هۆی شێواندن و تێکچوونی کوالیتی دەنگ. دەنگی بەرز دەکرێت زیان بە بیستنی تۆ، سپیکەر و 헤دفۆنەکانت بگەیەنێت.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">دابەزاندنی زیرەک</string>
   <string name="morphe_music_smart_downloads_screen_summary">ئەو گۆرانیانەی زۆر لێیان دەبیسیت بە شێوەیەکی ئۆتۆماتیکی دابەزێنە</string>

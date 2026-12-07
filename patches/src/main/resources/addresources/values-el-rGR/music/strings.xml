@@ -562,17 +562,22 @@ Second \"item\" text"</string>
 Η βάση δεδομένων είναι αδειοδοτημένη υπό την Άδεια Ανοικτής Βάσης Δεδομένων ODC (ODbL). Οι εγγραφές από το Soul Over AI του xoundbyte είναι αδειοδοτημένες υπό την CC BY 4.0. Δεν συνδέεται με το SoundProof ή το Soul Over AI ούτε υποστηρίζεται από αυτά."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Κινούμενο έργο τέχνης</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Εμφάνιση του κινούμενου έργου τέχνης του Spotify και του Apple Music στον αναπαράγοντας</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Εμφάνιση του κινητοποιημένου εξωφύλλου του Spotify, του Apple Music και του Yandex Music στον πρόγραμμα αναπαραγωγής</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Εμφανίζει το Spotify Canvas του τραγουδιού ως φόντο του αναπαράγοντα, εάν το τραγούδι διαθέτει κάποιο. Απαιτείται token Spotify. Ο τίτλος και ο καλλιτέχνης κάθε τραγουδιού αποστέλλονται στο Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">Εμφανίζει το Spotify Canvas του τραγουδιού ως φόντο του προγράμματος αναπαραγωγής, εάν το τραγούδι διαθέτει τέτοιο. Απαιτείται token Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Token Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Το cookie sp_dc του Spotify. Οι στίχοι του Spotify χρησιμοποιούν το ίδιο token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Το Spotify δεν δέχεται πλέον αυτό το token. Πατήστε για να επικολλήσετε ένα νέο cookie sp_dc</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Βίντεο στιγμιότυπα του Yandex Music</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Εμφανίζει το βίντεο στιγμιότυπο του Yandex Music ως φόντο του προγράμματος αναπαραγωγής, εάν το τραγούδι διαθέτει τέτοιο. Δεν είναι διαθέσιμο σε όλες τις χώρες</string>
+  <string name="morphe_music_artwork_background_brightness_title">Φωτεινότητα βίντεο φόντου</string>
   <string name="morphe_music_apple_music_artwork_title">Κινούμενο εξώφυλλο Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">Εμφανίζει το κινούμενο εξώφυλλο άλμπουμ του Apple Music στον παίκτη, εάν το άλμπουμ διαθέτει ένα τέτοιο. Ο τίτλος, ο καλλιτέχνης και το άλμπουμ κάθε τραγουδιού αποστέλλονται στο Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">Εμφανίζει το κινητοποιημένο εξωφύλλο άλμπουμ του Apple Music στον πρόγραμμα αναπαραγωγής, εάν το άλμπουμ διαθέτει τέτοιο</string>
   <string name="morphe_music_animated_artwork_priority_title">Προτιμώμενο έργο τέχνης</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Εμφανίζει το βίντεο Canvas σε κύκλο ως φόντο του παίκτη. Χρησιμοποιεί το διακριτικό (token) του Spotify, όπως και οι στίχοι του Spotify.&lt;br&gt;&lt;br&gt;&lt;b&gt;Εξώφυλλο Apple Music&lt;/b&gt;&lt;br&gt;Εμφανίζει το κινουμένο εξώφυλλο του άλμπουμ πάνω από το εξώφυλλο του παίκτη.&lt;br&gt;&lt;br&gt;&lt;b&gt;Video shots του Yandex Music&lt;/b&gt;&lt;br&gt;Εμφανίζει το βίντεο shot σε κύκλο ως φόντο του παίκτη. Δεν απαιτείται λογαριασμός, αλλά το Yandex Music δεν είναι διαθέσιμο σε όλες τις χώρες.&lt;br&gt;&lt;br&gt;&lt;b&gt;Προτιμώμενο εξώφυλλο&lt;/b&gt;&lt;br&gt;Εάν είναι ενεργοποιημένα περισσότερα από ένα, χρησιμοποιείται το προτιμώμενο εξώφυλλο όταν το τραγούδι το διαθέτει. Το κινουμένο εξώφυλλο δεν εμφανίζεται όταν ο παίκτης προβάλλει βίντεο.&lt;br&gt;&lt;br&gt;&lt;b&gt;Αποποίηση ευθύνης&lt;/b&gt;&lt;br&gt;Το Spotify Canvas χρησιμοποιεί ένα ανεπίσημο API του Spotify με τον λογαριασμό σας στο Spotify. Χρησιμοποιήστε το με προσοχή.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Οι στίχοι δεν είναι διαθέσιμοι για το αρχείο αυτής της συσκευής.</string>
   <string name="morphe_music_lyrics_enabled_title">Χρήση στίχων από τρίτους</string>
@@ -656,6 +661,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_cache_offsets_cleared">Οι προσωρινές μετατοπίσεις καθαρίστηκαν</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Διαγραφή %1$s MB (%2$s στοιχεία) όλων των αποθηκευμένων δεδομένων στίχων σε αυτή τη συσκευή;</string>
   <string name="morphe_music_token_dialog_get_token">Λήψη token</string>
+  <string name="morphe_music_token_dialog_log_in">Σύνδεση</string>
+  <string name="morphe_music_cookie_login_continue">Συνέχεια</string>
+  <string name="morphe_music_cookie_login_no_webview">Το Android System WebView δεν είναι διαθέσιμο. Εγκαταστήστε το ή ενεργοποιήστε το για να συνδεθείτε</string>
   <string name="morphe_music_apple_music_token_title">Apple Music διακριτικό χρήστη πολυμέσων</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Επικολλήστε το cookie media-user-token από το music.apple.com
 
@@ -667,12 +675,18 @@ Second \"item\" text"</string>
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: το media-user-token διαγράφηκε</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: μη έγκυρο media-user-token - ελέγξτε το και δοκιμάστε ξανά</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Επικολλήστε το cookie sp_dc από το Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Πατήστε Σύνδεση για να συνδεθείτε στο Spotify ή επικολλήστε το cookie sp_dc από το Spotify.
 
-Βήματα:
+Βήματα για την επικόλληση του cookie:
 1. Συνδεθείτε στο open.spotify.com
-2. Ανοίξτε DevTools → Application → Cookies → open.spotify.com
+2. Ανοίξτε τα DevTools → Application → Cookies → open.spotify.com
 3. Αντιγράψτε την τιμή του \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Σύνδεση στο Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"Η σελίδα σύνδεσης του Spotify ανοίγει σε αυτήν την εφαρμογή και το cookie sp_dc αποθηκεύεται μόλις συνδεθείτε.
+
+Η χρήση λογαριασμού Spotify με αυτόν τον τρόπο δεν εγκρίνεται από τους όρους χρήσης του Spotify και το Spotify ενδέχεται να αποκλείσει ή να απενεργοποιήσει τον λογαριασμό.
+
+Συνδεθείτε με email και κωδικό πρόσβασης ή με κωδικό σύνδεσης. Η σύνδεση μέσω Google, Facebook ή Apple ενδέχεται να μην λειτουργεί εδώ."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: το sp_dc αποθηκεύτηκε</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: το sp_dc διαγράφηκε</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: το sp_dc δεν λειτουργεί πλέον. Επικολλήστε ένα νέο στις ρυθμίσεις</string>
@@ -948,6 +962,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Γλώσσα στόχου ρωμαϊκής γραφής ή μεταγραφής:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Δεν ήταν δυνατή η μετάφραση των στίχων</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Δεν ήταν δυνατή η μετάφραση των στίχων: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Μεταγεγραμμένο</string>
   <string name="morphe_romanize_language_DEFAULT">Αυτόματο</string>
   <string name="morphe_music_lyrics_romanizing">Μεταγραφή…</string>
@@ -1030,6 +1045,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Παράθεση ονομάτων και τιμών, π.χ. {\"temperature\": 0.3}. Μια μη παρατιθέμενη τιμή που περιέχει / ή : απορρίπτεται. Δεν μπορούν να οριστούν εδώ το Model και τα messages.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Προσπάθεια συλλογισμού</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Προεπιλογή</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Πολύ υψηλή</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Κλειδί αυθεντικοποίησης (Free ή Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">Το AI δεν μπόρεσε να ανιχνεύσει ενότητες για αυτό το κομμάτι</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Ανίχνευση</string>
@@ -1134,9 +1150,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_smart_loudness_auto_limit_summary">Περιορίζει την ενίσχυση στα +2 dB. Μια υψηλότερη ενίσχυση χωρίς αυτή τη ρύθμιση απαιτεί επιβεβαίωση</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Ενίσχυση ήσυχων κομματιών έως και +%s dB; Τα δυνατά τμήματα συμπιέζονται και το Crossfade περιορίζει τα κομμάτια που επικαλύπτονται, αλλά ο ήχος μπορεί ακόμα να παρουσιάσει clipping και παραμόρφωση.</string>
   <string name="morphe_music_smart_loudness_song_boost">Ενίσχυση έντασης τραγουδιού</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Αυξάνει την ένταση όλων των τραγουδιών, έως και το διπλάσιο του πλάτους (+6 dB). Τα δυνατά τμήματα συμπιέζονται</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Ενίσχυση όλων των τραγουδιών κατά %s%%; Τα δυνατά τμήματα συμπιέζονται, αλλά ο ήχος μπορεί ακόμα να παρουσιάσει παραμόρφωση. Η υψηλή ένταση μπορεί να βλάψει την ακοή σας, τα ηχεία και τα ακουστικά σας.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Ενίσχυση ήσυχων κομματιών έως +%1$s dB; Τα δυνατά τμήματα συμπιέζονται και το Crossfade περιορίζει τα κομμάτια που επικαλύπτονται, αλλά ο ήχος μπορεί ακόμα να παρουσιάσει clipping και παραμόρφωση.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Αυξάνει το πλάτος του σήματος έως και δύο φορές (+6 dB). Η υψηλότερη ενίσχυση μπορεί να προκαλέσει clipping, ειδικά σε δυνατά κομμάτια.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Ενίσχυση όλων των τραγουδιών κατά %s%%; Η υψηλότερη ενίσχυση μπορεί να προκαλέσει clipping και παραμόρφωση. Η υψηλή ένταση μπορεί να βλάψει την ακοή σας, τα ηχεία και τα ακουστικά σας.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Έξυπνες λήψεις</string>
   <string name="morphe_music_smart_downloads_screen_summary">Λήψη αυτόματη των τραγουδιών που αναπαράγετε συχνά</string>

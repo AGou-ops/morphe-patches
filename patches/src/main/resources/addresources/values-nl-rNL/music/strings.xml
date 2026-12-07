@@ -562,17 +562,22 @@ Om ervoor te zorgen dat scrobbling tijdens het afspelen op de achtergrond wordt 
 De database is gelicentieerd onder de ODC Open Database License (ODbL). Vermeldingen van Soul Over AI door xoundbyte zijn gelicentieerd onder CC BY 4.0. Niet gelieerd aan of onderschreven door SoundProof of Soul Over AI."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Geanimeerde artwork</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Toon de geanimeerde artwork van Spotify en Apple Music in de speler</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Toon de geanimeerde artwork van Spotify, Apple Music en Yandex Music in de speler</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Toont de Spotify Canvas van het nummer als achtergrond van de speler, indien het nummer deze heeft. Vereist een Spotify-token. De titel en artiest van elk nummer worden naar Spotify verzonden</string>
+  <string name="morphe_music_spotify_canvas_summary">Toont de Spotify Canvas van het nummer als achtergrond van de speler, indien het nummer deze heeft. Vereist een Spotify-token</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotify-token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">De sp_dc-cookie van Spotify. Spotify-songteksten gebruiken hetzelfde token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify accepteert dit token niet meer. Tik om een nieuwe sp_dc-cookie te plakken</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Yandex Music video-shots</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Toont het video-shot van Yandex Music als achtergrond van de speler, indien het nummer deze heeft. Niet beschikbaar in alle landen</string>
+  <string name="morphe_music_artwork_background_brightness_title">Helderheid achtergrondvideo</string>
   <string name="morphe_music_apple_music_artwork_title">Geanimeerde artwork van Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">Toont de geanimeerde albumartwork van Apple Music in de speler, indien het album deze heeft. De titel, artiest en het album van elk nummer worden naar Apple Music verzonden</string>
+  <string name="morphe_music_apple_music_artwork_summary">Toont de geanimeerde albumartwork van Apple Music in de speler, indien het album deze heeft</string>
   <string name="morphe_music_animated_artwork_priority_title">Voorkeursartwork</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Toont de loopende Canvas-video als achtergrond van de speler. Gebruikt je Spotify-token, net als Spotify-songteksten.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music-artwork&lt;/b&gt;&lt;br&gt;Toont het geanimeerde albumartwork over het artwork van de speler.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music videobeelden&lt;/b&gt;&lt;br&gt;Toont het loopende videobeeld als achtergrond van de speler. Er is geen account nodig, maar Yandex Music is niet in alle landen beschikbaar.&lt;br&gt;&lt;br&gt;&lt;b&gt;Voorkeursartwork&lt;/b&gt;&lt;br&gt;Als er meer dan één is ingeschakeld, wordt het voorkeursartwork gebruikt wanneer het nummer dit heeft. Geanimeerd artwork wordt niet getoond terwijl de speler een video afspeelt.&lt;br&gt;&lt;br&gt;&lt;b&gt;Disclaimer&lt;/b&gt;&lt;br&gt;Spotify Canvas maakt gebruik van een onofficiële Spotify API met je Spotify-account. Gebruik dit met voorzichtigheid.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Songteksten zijn niet beschikbaar voor dit apparaatbestand.</string>
   <string name="morphe_music_lyrics_enabled_title">Gebruik songteksten van derden</string>
@@ -656,6 +661,9 @@ De eerste kolom is het woord, de tweede de uitspraak; extra kolommen en regels z
   <string name="morphe_music_lyrics_cache_offsets_cleared">Tijdelijke offsets gewist</string>
   <string name="morphe_music_lyrics_cache_confirm_all">%1$s MB (%2$s items) aan alle gecachte songtekstgegevens op dit apparaat verwijderen?</string>
   <string name="morphe_music_token_dialog_get_token">Token ophalen</string>
+  <string name="morphe_music_token_dialog_log_in">Inloggen</string>
+  <string name="morphe_music_cookie_login_continue">Doorgaan</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView is niet beschikbaar. Installeer of schakel het in om in te loggen</string>
   <string name="morphe_music_apple_music_token_title">Apple Music Media-gebruikerstoken</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Plak de media-user-token-cookie van music.apple.com.
 
@@ -667,12 +675,18 @@ Stappen:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token gewist</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: ongeldig media-user-token - controleer en probeer opnieuw</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Plak de sp_dc-cookie van Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Tik op Inloggen om in te loggen bij Spotify, of plak de sp_dc-cookie van Spotify.
 
-Stappen:
+Stappen om de cookie te plakken:
 1. Log in op open.spotify.com
-2. Open DevTools → Application → Cookies → open.spotify.com
+2. Open DevTools $\rightarrow$ Application $\rightarrow$ Cookies $\rightarrow$ open.spotify.com
 3. Kopieer de waarde van \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Log in bij Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"De Spotify-inlogpagina wordt in deze app geopend en de sp_dc-cookie wordt opgeslagen zodra u bent ingelogd.
+
+Het op deze manier gebruiken van een Spotify-account wordt niet ondersteund door de gebruiksvoorwaarden van Spotify, en Spotify kan het account blokkeren of uitschakelen.
+
+Log in met een e-mailadres en wachtwoord of een inlogcode. Inloggen via Google, Facebook of Apple werkt hier mogelijk niet."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc opgeslagen</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc gewist</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc werkt niet meer. Plak een nieuwe in de instellingen</string>
@@ -948,6 +962,7 @@ Tik twee keer hieronder om een SponsorBlock-segment op te nemen"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Doeltaal voor romanisering of transliteratie:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Kon de songtekst niet vertalen</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">De songtekst kon niet worden vertaald: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Geromaniseerd</string>
   <string name="morphe_romanize_language_DEFAULT">Automatisch</string>
   <string name="morphe_music_lyrics_romanizing">Romaniseren…</string>
@@ -1030,6 +1045,7 @@ Songteksten komen van derde-dienstverleners die niet gelieerd zijn aan, gesponso
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Citeer namen en waarden, bijv. {\"temperature\": 0.3}. Een niet-geciteerde waarde die / of : bevat, wordt afgewezen. Model en berichten kunnen hier niet worden ingesteld.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Redeneerinspanning</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Standaard</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Extra hoog</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Authenticatiesleutel (Gratis of Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI kon geen secties detecteren voor dit nummer</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Detecteren</string>
@@ -1134,9 +1150,8 @@ Om dit tijdens het afspelen op de achtergrond te laten werken, moet het batterij
   <string name="morphe_music_smart_loudness_auto_limit_summary">Beperkt de boost tot +2 dB. Een hogere boost zonder deze optie moet worden bevestigd</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Stille tracks boosten tot +%s dB? Harde delen worden gecomprimeerd en Crossfade beperkt overlappende tracks, maar de audio kan nog steeds clippen en vervormen.</string>
   <string name="morphe_music_smart_loudness_song_boost">Volumeboost voor nummers</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Verhoogt het volume van alle nummers, tot twee keer de amplitude (+6 dB). Harde delen worden gecomprimeerd</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Alle nummers boosten met %s%%? Harde delen worden gecomprimeerd, maar de audio kan nog steeds vervormen. Een hoog volume kan uw gehoor, luidsprekers en hoofdtelefoons beschadigen.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Stille tracks versterken tot +%1$s dB? Harde gedeelten worden gecomprimeerd en Crossfade beperkt overlappende tracks, maar de audio kan nog steeds clippen en vervormen.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Verhoogt de signaalamplitude tot twee keer zoveel (+6 dB). Een hogere gain kan clipping veroorzaken, vooral bij luide tracks.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Alle nummers met %s%% versterken? Een hogere gain kan clipping en vervorming veroorzaken. Een hoog volume kan uw gehoor, luidsprekers en koptelefoons beschadigen.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Slimme downloads</string>
   <string name="morphe_music_smart_downloads_screen_summary">Download automatisch de nummers die je vaak afspeelt</string>

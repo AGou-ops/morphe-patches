@@ -562,17 +562,22 @@ Na zabezpečenie synchronizácie scrobblingu počas prehrievania na pozadí sa u
 Databáza je licencovaná podľa ODC Open Database License (ODbL). Zápisy zo Soul Over AI od xoundbyte sú licencované podľa CC BY 4.0. Nie je pridružená k SoundProof ani Soul Over AI a nimi nie je podporovaná."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Animované albumové grafiky</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Zobrazovať animované albumové grafiky zo Spotify a Apple Music v prehrávači</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Zobrazovať animovaný obeydný obraz Spotify, Apple Music a Yandex Music v prehrávači</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Zobrazuje Spotify Canvas skladby ako pozadie prehrávača, ak ho skladba má. Vyžaduje token Spotify. Názov a interpret každej skladby sa posielajú do Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">Zobrazuje Spotify Canvas skladby ako pozadie prehrávača, ak ho skladba má. Vyžaduje token Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Token Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Cookie sp_dc zo Spotify. Texty piesní Spotify používajú rovnaký token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify už tento token neakceptuje. Klepnutím vložte novú cookie sp_dc</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Videoklipy Yandex Music</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Zobrazuje videoklip Yandex Music ako pozadie prehrávača, ak ho skladba má. Nie je dostupné vo všetkých krajinách</string>
+  <string name="morphe_music_artwork_background_brightness_title">Jas pozadia videa</string>
   <string name="morphe_music_apple_music_artwork_title">Animovaný obal Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">V prehrávači zobrazuje animovaný obal albumu z Apple Music, ak ho album obsahuje. Názov, interpret a album každej skladby sa posielajú do služby Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">Zobrazuje animovaný obal albumu Apple Music v prehrávači, ak ho album má</string>
   <string name="morphe_music_animated_artwork_priority_title">Preferovaná grafika</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Zobrazuje slučkované video Canvas ako pozadie prehrávača. Používa váš token Spotify, rovnako ako texty skladieb Spotify.&lt;br&gt;&lt;br&gt;&lt;b&gt;Obal Apple Music&lt;/b&gt;&lt;br&gt;Zobrazuje animovaný obal albumu nad obalom prehrávača.&lt;br&gt;&lt;br&gt;&lt;b&gt;Videoklipy Yandex Music&lt;/b&gt;&lt;br&gt;Zobrazuje slučkovaný videoklip ako pozadie prehrávača. Účet nie je potrebný, ale Yandex Music nie je dostupný vo všetkých krajinách.&lt;br&gt;&lt;br&gt;&lt;b&gt;Preferovaný obal&lt;/b&gt;&lt;br&gt;Ak je povolených viacero možností, pri dostupnosti skladby sa použije preferovaný obal. Animovaný obal sa nezobrazuje, kým prehrávač zobrazuje video.&lt;br&gt;&lt;br&gt;&lt;b&gt;Vyhlásenie&lt;/b&gt;&lt;br&gt;Spotify Canvas používa neoficiálne API Spotify s vaším účtom Spotify. Používajte s opatrnosťou.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Pre súbor zariadenia nie sú k dispozícii texty piesní.</string>
   <string name="morphe_music_lyrics_enabled_title">Použiť texty od tretej strany</string>
@@ -656,6 +661,9 @@ Prvý stĺpec je slovo, druhý jeho výslovnosť; extra stĺpce a riadky bez tab
   <string name="morphe_music_lyrics_cache_offsets_cleared">Dočasné posuny boli vymazané</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Vymazať %1$s MB (%2$s položiek) všetkých vycacheovaných textov piesní uložených v tomto zariadení?</string>
   <string name="morphe_music_token_dialog_get_token">Získať token</string>
+  <string name="morphe_music_token_dialog_log_in">Prihlásiť sa</string>
+  <string name="morphe_music_cookie_login_continue">Pokračovať</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView nie je k dispozícii. Ak sa chcete prihlásiť, nainštalujte ho alebo zapnite</string>
   <string name="morphe_music_apple_music_token_title">Apple Music token mediálneho používateľa</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Vložte cookie media-user-token z music.apple.com
 
@@ -667,12 +675,18 @@ Postup:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token bol vymazaný</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: neplatný token používateľa média – skontrolujte a skúste to znova</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Vložte cookie sp_dc zo Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Ťuknite na Prihlásiť, aby ste sa prihlásili do Spotify, alebo vložte cookie sp_dc zo Spotify.
 
-Postup:
+Kroky na vloženie cookie:
 1. Prihláste sa na open.spotify.com
-2. Otvorte DevTools → Application → Cookies → open.spotify.com
+2. Otvorte DevTools $\rightarrow$ Application $\rightarrow$ Cookies $\rightarrow$ open.spotify.com
 3. Skopírujte hodnotu \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Prihlásiť sa do Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"Stránka prihlásenia do Spotify sa otvorí v tejto aplikácii a cookie sp_dc sa uloží po prihlásení.
+
+Používanie účtu Spotify týmto spôsobom nie je schválené podmienkami používania Spotify a Spotify môže účet zablokovať alebo deaktivovať.
+
+Prihláste sa pomocou e-mailu a hesla alebo prihlasovacieho kódu. Prihlásenie cez Google, Facebook alebo Apple tu nemusí fungovať."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc uložené.</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc bol vymazaný</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc už nefunguje. Vložte nový do nastavení</string>
@@ -948,6 +962,7 @@ Kliknite nižšie dvakrát na zaznamenanie segmentu SponsorBlock"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Cieľový jazyk romanizácie alebo transkripcie:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Text piesne sa nepodarilo preložiť</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Nepodarilo sa preložiť text piesne: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Romanizované</string>
   <string name="morphe_romanize_language_DEFAULT">Automaticky</string>
   <string name="morphe_music_lyrics_romanizing">Romanizuje sa…</string>
@@ -1030,6 +1045,7 @@ Texty piesní pochádzajú zo služieb tretích strán, ktoré nie sú spojené,
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Uveďte názvy a hodnoty v úvodzovkách, napr. {\"temperature\": 0.3}. Hodnota bez úvodzoviek obsahujúca / alebo : je zamietnutá. Model a správy sa tu nemôžu nastaviť.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Úsilie pri uvažovaní</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Predvolený</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Veľmi vysoká</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Kľúč na autentifikáciu (Free alebo Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI nedokázala detekovať sekcie pre túto skladbu</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Detekovanie</string>
@@ -1134,9 +1150,8 @@ Aby funkcia fungovala aj pri prehrávaní na pozadí, nastavte používanie bat�
   <string name="morphe_music_smart_loudness_auto_limit_summary">Obmedzuje zosilnenie na +2 dB. Vyššie zosilnenie bez tejto možnosti vyžaduje potvrdenie</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Zosilniť tiché skladby až o +%s dB? Hlasné časti sú komprimované a Crossfade obmedzuje prekrývajúce sa skladby, ale audio môže stále klipovať a skresľovať.</string>
   <string name="morphe_music_smart_loudness_song_boost">Zosilnenie hlasitosti skladby</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Zvyšuje hlasitosť všetkých skladieb až na dvojnásobnú amplitudu (+6 dB). Hlasné časti sú komprimované</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Zosilniť všetky skladby o %s%%? Hlasné časti sú komprimované, ale audio môže stále skresľovať. Vysoká hlasitosť môže poškodiť váš sluch, reproduktory a slúchadlá.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Zvýšiť tiché stopy až o +%1$s dB? Hlasné časti sú komprimované a Crossfade obmedzuje prekrývajúce sa stopy, ale audio môže stále klipovať a distordovať.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Zvyšuje amplitudu signálu až na dvojnásobok (+6 dB). Vyšší zisk môže spôsobiť zastrehanie, najmä pri hlasných skladbách.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Zvýšiť všetky skladby o %s%%? Vyšší zisk môže spôsobiť zastrehanie a skreslenie. Vysoká hlasnosť môže poškodiť váš sluch, reproduktory a slúchadlá.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Inteligentné sťahovanie</string>
   <string name="morphe_music_smart_downloads_screen_summary">Automaticky sťahujte skladby, ktoré často prehrávate</string>

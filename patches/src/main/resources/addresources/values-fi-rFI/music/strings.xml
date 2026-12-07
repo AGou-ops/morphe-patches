@@ -562,17 +562,22 @@ Varmistaaksesi, että scrobbling synkronoidaan taustatoiston aikana, varmista, e
 Tietokanta on lisensoitu ODC Open Database License (ODbL) -lisenssillä. xoundbyten Soul Over AI -merkinnät on lisensoitu CC BY 4.0 -lisenssillä. Ei liity SoundProofiin tai Soul Over AI:hin, eikä niillä ole tämän tukea."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Animoidet taideteokset</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Näytä Spotifyn ja Apple Musicin animoidut taideteokset soittimessa</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Näytä Spotifyn, Apple Musicin ja Yandex Musicin animoidut kansikuvat soittimessa</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Näyttää kappaleen Spotify Canvasin soittimen taustana, jos kappaleella on sellainen. Vaatii Spotify-tokenin. Jokaisen kappaleen nimi ja artisti lähetetään Spotifyyn</string>
+  <string name="morphe_music_spotify_canvas_summary">Näyttää kappaleen Spotify Canvasin soittimen taustana, jos kappaleella on sellainen. Vaatii Spotify-tunnuksen</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotify-token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Spotifyn sp_dc-eväste. Spotify-lyriikat käyttävät samaa tokenia</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify ei enää hyväksy tätä tokenia. Napauta liittääksesi uuden sp_dc-evästeen</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Yandex Musicin videopätkät</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Näyttää Yandex Musicin videopätkän soittimen taustana, jos kappaleella on sellainen. Ei saatavilla kaikissa maissa</string>
+  <string name="morphe_music_artwork_background_brightness_title">Taustavideon kirkkaus</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Musicin animoitu kansikuva</string>
-  <string name="morphe_music_apple_music_artwork_summary">Näyttää Apple Musicin animoidun albuminkansikuvan soittimessa, jos albumilla on sellainen. Jokaisen kappaleen nimi, artisti ja albumi lähetetään Apple Musicille</string>
+  <string name="morphe_music_apple_music_artwork_summary">Näyttää Apple Musicin animoidun albuminkansikuvan soittimessa, jos albumilla on sellainen</string>
   <string name="morphe_music_animated_artwork_priority_title">Ensisijainen taideteos</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Näyttää silmukassa pyörivän Canvas-videon soittimen taustana. Käyttää Spotify-tokeniasi, samoin kuin Spotifyn sanoitukset.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music -kansikuva&lt;/b&gt;&lt;br&gt;Näyttää animoidun albumikannen soittimen kansikuvan päällä.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music -videopätkät&lt;/b&gt;&lt;br&gt;Näyttää silmukassa pyörivän videopätkän soittimen taustana. Tiliä ei tarvita, mutta Yandex Music ei ole saatavilla kaikissa maissa.&lt;br&gt;&lt;br&gt;&lt;b&gt;Ensisijainen kansikuva&lt;/b&gt;&lt;br&gt;Jos useampi on käytössä, ensisijaista kansikuvaa käytetään, kun kappaleella on sellainen. Animoitua kansikuvaa ei näytetä, kun soitin näyttää videota.&lt;br&gt;&lt;br&gt;&lt;b&gt;Vastuuvapauslauseke&lt;/b&gt;&lt;br&gt;Spotify Canvas käyttää epävirallista Spotify-rajapintaa Spotify-tililläsi. Käytä sitä varovaisuudella.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Sanoituksia ei ole saatavilla tämän laitetyypin tiedostolle.</string>
   <string name="morphe_music_lyrics_enabled_title">Käytä kolmannen osapuolen lyriikoita</string>
@@ -656,6 +661,9 @@ Ensimmäinen sarake on sana, toinen sen ääntäminen; ylimääräiset sarakkeet
   <string name="morphe_music_lyrics_cache_offsets_cleared">Väliaikaiset siirtymät tyhjennetty</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Poistetaanko %1$s MB (%2$s kohdetta) kaikkia tämän laitteen välimuistiin tallennettuja sanoitustietoja?</string>
   <string name="morphe_music_token_dialog_get_token">Hae tunnus</string>
+  <string name="morphe_music_token_dialog_log_in">Kirjaudu sisään</string>
+  <string name="morphe_music_cookie_login_continue">Jatka</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView ei ole käytettävissä. Asenna tai ota se käyttöön kirjautuaksesi sisään</string>
   <string name="morphe_music_apple_music_token_title">Apple Music -median käyttäjätunnus</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Liitä media-user-token-eväste music.apple.comista.
 
@@ -667,12 +675,18 @@ Vaiheet:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token tyhjennetty</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: virheellinen media-user-token - tarkista ja yritä uudelleen</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Liitä sp_dc-eväste Spotifysta.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Napauta Kirjaudu sisään kirjautuaksesi Spotifyyn tai liitä sp_dc-eväste Spotifysta.
 
-Vaiheet:
+Ohjeet evästeen liittämiseen:
 1. Kirjaudu sisään osoitteessa open.spotify.com
-2. Avaa DevTools → Sovellus → Evästeet → open.spotify.com
-3. Kopioi \"sp_dc\":n arvo"</string>
+2. Avaa DevTools → Application → Cookies → open.spotify.com
+3. Kopioi \"sp_dc\"-arvo"</string>
+  <string name="morphe_music_spotify_login_title">Kirjaudu Spotifyyn</string>
+  <string name="morphe_music_spotify_login_confirm">"Spotifyn kirjautumissivu avautuu tässä sovelluksessa, ja sp_dc-eväste tallennetaan, kun olet kirjautunut sisään.
+
+Spotify-tilin käyttö tällä tavoin ei ole Spotifyn käyttöehtojen mukaista, ja Spotify voi estää tai poistaa tilin käytöstä.
+
+Kirjaudu sisään sähköpostilla ja salasanalla tai kirjautumiskoodilla. Kirjautuminen Googlen, Facebookin tai Applen kautta ei välttämättä toimi tässä."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc tallennettu</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc tyhjennetty</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc ei enää toimi. Liitä uusi asetuksiin</string>
@@ -948,6 +962,7 @@ Napauta alapuolelle kahdesti tallentaaksesi SponsorBlock-segmentin"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Romanisoinnin tai transkription kohdekieli:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Sanoituksia ei voitu kääntää</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Sanoitusten kääntäminen epäonnistui: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Romanisoitu</string>
   <string name="morphe_romanize_language_DEFAULT">Automaattinen</string>
   <string name="morphe_music_lyrics_romanizing">Romanisoidaan…</string>
@@ -1030,6 +1045,7 @@ Laulutekstit tulevat kolmannen osapuolen palveluista, jotka eivät ole Morphen a
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Laita nimet ja arvot lainausmerkkeihin, esim. {\"temperature\": 0.3}. Lainausmerkittömät arvot, joissa on / tai :, hylätään. Mallia ja viestejä ei voi asettaa tässä.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Päättelyn vaivannäkö</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Oletus</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Erittäin korkea</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Autentikointiavain (Free tai Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">Tekoäly ei pystynyt tunnistamaan osioita tälle kappaleelle</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Tunnistetaan</string>
@@ -1134,9 +1150,8 @@ Jotta toiminto pysyy käytössä taustatoiston aikana, aseta YouTube Musicin aku
   <string name="morphe_music_smart_loudness_auto_limit_summary">Rajoittaa vahvistuksen +2 dB:iin. Suurempi vahvistus ilman tätä asetusta on vahvistettava</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Vahvistetaanko hiljaiset kappaleet jopa +%s dB:hen? Kovat kohdat kompressoidaan ja Crossfade rajoittaa päällekkäisiä kappaleita, mutta audio voi silti leikata ja säröytyä.</string>
   <string name="morphe_music_smart_loudness_song_boost">Kappaleen voimakkuuden vahvistus</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Nostaa kaikkien kappaleiden voimakkuutta jopa kaksinkertaiseksi (+6 dB). Kovat kohdat kompressoidaan</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Vahvistetaanko kaikki kappaleet %s%%? Kovat kohdat kompressoidaan, mutta audio voi silti säröytyä. Suuri voimakkuus voi vahingoittaa kuuloasi, kaiuttimia ja kuulokkeita.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Vahvistetaanko hiljaisten kappaleiden voimakkuus jopa +%1$s dB? Kovat kohdat kompressoidaan ja Crossfade rajoittaa päällekkäisiä kappaleita, mutta ääni voi silti säröytyä.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Vahvistaa signaalin amplitudia jopa kaksinkertaisesti (+6 dB). Suurempi vahvistus voi aiheuttaa leikkausta, erityisesti kovissa raidoissa.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Vahvistetaanko kaikkia kappaleita %s%%? Suurempi vahvistus voi aiheuttaa leikkausta ja säröä. Korkea äänenvoimakkuus voi vahingoittaa kuuloasi, kaiuttimia ja kuulokkeita.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Älykkäät lataukset</string>
   <string name="morphe_music_smart_downloads_screen_summary">Lataa automaattisesti usein soittamasi kappaleet</string>

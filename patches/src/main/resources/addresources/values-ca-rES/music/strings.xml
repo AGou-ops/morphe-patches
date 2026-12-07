@@ -562,17 +562,22 @@ Per assegurar que el scrobbling es sincronitzi durant la reproducció en segon p
 La base de dades està llicenciada sota la llicència ODC Open Database License (ODbL). Les entrades de Soul Over AI de xoundbyte estan llicenciades sota CC BY 4.0. No està afiliat ni recolzat per SoundProof o Soul Over AI."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Obra artística animada</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Mostra l\'obra artística animada de Spotify i Apple Music al reproductor</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Mostra l\'art animat de Spotify, Apple Music i Yandex Music al reproductor</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Mostra el Spotify Canvas de la cançó com a fons del reproductor, si la cançó en té un. Requereix un token de Spotify. El títol i l\'artista de cada cançó s\'envien a Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">Mostra el Spotify Canvas de la cançó com a fons del reproductor, si la cançó en té un. Requereix un token de Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Token de Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">La cookie sp_dc de Spotify. Les lletres de Spotify utilitzen el mateix token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify ja no accepta aquest token. Toqueu per enganxar una nova cookie sp_dc</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Plans de vídeo de Yandex Music</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Mostra el pla de vídeo de Yandex Music com a fons del reproductor, si la cançó en té un. No està disponible a tots els països</string>
+  <string name="morphe_music_artwork_background_brightness_title">Bril·lança del vídeo de fons</string>
   <string name="morphe_music_apple_music_artwork_title">Portada animada d\'Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">Mostra la portada animada de l\'àlbum d\'Apple Music al reproductor, si l\'àlbum en té una. El títol, l\'artista i l\'àlbum de cada cançó s\'envien a Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">Mostra l\'art animat de l\'àlbum d\'Apple Music al reproductor, si l\'àlbum en té un</string>
   <string name="morphe_music_animated_artwork_priority_title">Obra artística preferida</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Mostra el vídeo Canvas en bucle com a fons del reproductor. Utilitza el teu token de Spotify, el mateix que per a les lletres de Spotify.&lt;br&gt;&lt;br&gt;&lt;b&gt;Artwork d\'Apple Music&lt;/b&gt;&lt;br&gt;Mostra l\'artwork animat de l\'àlbum sobre l\'artwork del reproductor.&lt;br&gt;&lt;br&gt;&lt;b&gt;Video shots de Yandex Music&lt;/b&gt;&lt;br&gt;Mostra el vídeo curt en bucle com a fons del reproductor. No cal compte, però Yandex Music no està disponible a tots els països.&lt;br&gt;&lt;br&gt;&lt;b&gt;Artwork preferit&lt;/b&gt;&lt;br&gt;Si n\'hi ha més d\'un activat, s\'utilitza l\'artwork preferit quan la cançó en tingui. L\'artwork animat no es mostra mentre el reproductor mostra un vídeo.&lt;br&gt;&lt;br&gt;&lt;b&gt;Avís legal&lt;/b&gt;&lt;br&gt;Spotify Canvas utilitza una API de Spotify no oficial amb el teu compte de Spotify. Utilitza\'l amb precaució.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">La lletra no està disponible per a aquest arxiu del dispositiu.</string>
   <string name="morphe_music_lyrics_enabled_title">Utilitzar lletres de tercers</string>
@@ -656,6 +661,9 @@ La primera columna és la paraula i la segona la seva lectura; les columnes addi
   <string name="morphe_music_lyrics_cache_offsets_cleared">Desplaçaments temporals netejats</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Esborrar %1$s MB (%2$s elements) de totes les dades de lets emmagatzemades en aquest dispositiu?</string>
   <string name="morphe_music_token_dialog_get_token">Obté el token</string>
+  <string name="morphe_music_token_dialog_log_in">Inicia sessió</string>
+  <string name="morphe_music_cookie_login_continue">Continuar</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView no està disponible. Instal·la\'l o activa\'l per iniciar sessió</string>
   <string name="morphe_music_apple_music_token_title">Token d\'usuari de mitjans d\'Apple Music</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Enganxa la cookie media-user-token de music.apple.com
 
@@ -667,12 +675,18 @@ Passos:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token esborrat</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: media-user-token no vàlid; si us plau, comprova-ho i torna-ho a intentar</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Enganxa la cookie sp_dc de Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Toca Iniciar sessió per entrar a Spotify, o enganxa la cookie sp_dc de Spotify.
 
-Passos:
+Passos per enganxar la cookie:
 1. Inicia sessió a open.spotify.com
-2. Obre DevTools → Application → Cookies → open.spotify.com
+2. Obre DevTools $\rightarrow$ Application $\rightarrow$ Cookies $\rightarrow$ open.spotify.com
 3. Copia el valor de \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Inicia sessió a Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"La pàgina d'inici de sessió de Spotify s'obre en aquesta aplicació, i la cookie sp_dc s'enregistra un cop hagis iniciat la sessió.
+
+L'ús d'un compte de Spotify d'aquesta manera no està recolzat per els termes d'ús de Spotify, i Spotify podria bloquejar o desactivar el compte.
+
+Inicia sessió amb un correu electrònic i contrasenya o un codi d'accés. L'inici de sessió amb Google, Facebook o Apple potser no funcioni aquí."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc desat</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc eliminat</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc ja no funciona. Engaltieu-ne un de nou a la configuració</string>
@@ -948,6 +962,7 @@ Toca dues vegades a sota per gravar un segment de SponsorBlock"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Idioma de destí de la romanització o transliteració:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">No s\'han pogut traduir les lletres</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">No s\'han pogut traduir les lletres: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Romanitzat</string>
   <string name="morphe_romanize_language_DEFAULT">Automàtic</string>
   <string name="morphe_music_lyrics_romanizing">Romanitzant…</string>
@@ -1030,6 +1045,7 @@ Les lletres provenen de serveis de tercers que no estan afiliats, patrocinats ni
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Posa cometes als noms i valors, per exemple {\"temperature\": 0.3}. Es rebutja qualsevol valor sense cometes que contingui / o :. El model i els missatges no es poden configurar aquí.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Esforç de raonament</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Per defecte</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Extra alt</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Clau d\'autenticació (Gratuïta o Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">La IA no ha pogut detectar seccions per a aquesta cançó</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Detectant</string>
@@ -1134,9 +1150,8 @@ Perquè continuï funcionant durant la reproducció en segon pla, configura l'ú
   <string name="morphe_music_smart_loudness_auto_limit_summary">Limita el reforç a +2 dB. Un reforç més alt sense aquesta opció ha de ser confirmat</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Augmentar les pistes silencioses fins a +%s dB? Les parts fortes es comprimen i el Crossfade limita les pistes que es solapen, però l\'àudio encara pot saturar i distorsionar.</string>
   <string name="morphe_music_smart_loudness_song_boost">Augment del volum de la cançó</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Puja el volum de totes les cançons, fins al doble de l\'amplitud (+6 dB). Les parts fortes es comprimen</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Augmentar totes les cançons un %s%%? Les parts fortes es comprimen, però l\'àudio encara pot distorsionar. Un volum elevat pot danyar l\'audició, els altaveus i els auriculars.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Augmentar les pistes silencioses fins a +%1$s dB? Les parts fortes es comprimen i el Crossfade limita les pistes que es solapen, però l\'àudio encara pot saturar i distorsionar.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Sol·licita fins al doble de l\'amplitud del senyal (+6 dB). Una amplificació més alta pot causar talls, especialment en pistes sorolls.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Augmentar totes les cançons un %s%%? Una amplificació més alta pot causar talls i distorsió. Un volum elevat pot danyar l\'audició, els altaveus i els auriculars.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Descàrregues intel·ligents</string>
   <string name="morphe_music_smart_downloads_screen_summary">Descarrega automàticament les cançons que reproduis sovint</string>

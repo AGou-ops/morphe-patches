@@ -562,17 +562,22 @@ crossfade-ის შეჩერებამ მუსიკალური ვ�
 მონაცემთა ბაზა ლიცენზირებულია ODC Open Database License (ODbL)-ით. Soul Over AI-ის (xoundbyte) ჩანაწერები ლიცენზირებულია CC BY 4.0-ით. არ არის დაკავშირებული და არ არის დამტკიცებული SoundProof-ის ან Soul Over AI-ს მიერ."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">ანიმირებული გრაფიკა</string>
-  <string name="morphe_music_animated_artwork_screen_summary">აჩვენეთ Spotify-ისა და Apple Music-ის ანიმირებული გრაფიკა ప్ლეიერში</string>
+  <string name="morphe_music_animated_artwork_screen_summary">აჩვენეთ Spotify-ის, Apple Music-ისა და Yandex Music-ის ანიმირებული გრაფიკა პლეერში</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">აჩვენებს სიმღერის Spotify Canvas-ს ప్ლეიერის ფონად, თუ სიმღერას აქვს იგი. საჭიროებს Spotify-ის ტოკენს. თითოეული სიმღერის სათაური და შემსრულებელი იგზავნება Spotify-ზე</string>
+  <string name="morphe_music_spotify_canvas_summary">აჩვენებს სიმღერის Spotify Canvas-ს პლეერის ფონად, თუ სიმღერას აქვს იგი. საჭიროებს Spotify-ის ტოკენს</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotify-ის ტოკენი</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Spotify-ის sp_dc ქუქი. Spotify-ის ტექსტები იყენებს იმავე ტოკენს</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify აღარ ይቀበლს ამ ტოკენს. დააჭირეთ ახალი sp_dc ქუქის ჩასასმელად</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Yandex Music-ის ვიდეო კადრები</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">აჩვენებს Yandex Music-ის ვიდეო კადრს პლეერის ფონად, თუ სიმღერას აქვს იგი. ხელმისაწვდომი არ არის ყველა ქვეყანაში</string>
+  <string name="morphe_music_artwork_background_brightness_title">ფონური ვიდეოს სიკაშკაშე</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music-ის ანიმირებული გრაფიკა一项</string>
-  <string name="morphe_music_apple_music_artwork_summary">აჩვენებს Apple Music-ის ალბომის ანიმირებულ გრაფიკას პლეიერში, თუ ალბომს აქვს ასეთი. თითოეული სიმღერის სათაური, შემსრულებელი და ალბომი იგზავნება Apple Music-ში</string>
+  <string name="morphe_music_apple_music_artwork_summary">აჩვენებს Apple Music-ის ალბომის ანიმირებულ გრაფიკას პლეერში, თუ ალბომს აქვს იგი</string>
   <string name="morphe_music_animated_artwork_priority_title">გირჩეული გრაფიკა</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;აჩვენებს განმეორებად Canvas ვიდეოს პლეერის ფონად. იყენებს თქვენს Spotify ტოკენს, ისევე როგორც Spotify-ის ტექსტები.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music-ის გრაფიკა&lt;/b&gt;&lt;br&gt;აჩვენებს ალბომის ანიმირებულ გრაფიკას პლეერის გრაფიკის ზემოთ.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music-ის ვიდეო კადრები&lt;/b&gt;&lt;br&gt;აჩვენებს განმეორებად ვიდეო კადრს პლეერის ფონად. ანგარიში არ არის საჭირო, თუმცა Yandex Music ხელმისაწვდომი არ არის ყველა ქვეყანაში.&lt;br&gt;&lt;br&gt;&lt;b&gt;გირჩეული გრაფიკა&lt;/b&gt;&lt;br&gt;თუ რამდენიმეა ჩართული, გამოიყენება გირჩეული გრაფიკა, როდესაც სიმღერას ის გააჩნია. ანიმირებული გრაფიკა არ ჩანს, როდესაც პლეერი აჩვენებს ვიდეოს.&lt;br&gt;&lt;br&gt;&lt;b&gt;გაფრთხილება&lt;/b&gt;&lt;br&gt;Spotify Canvas იყენებს არაოფიციალურ Spotify API-ს თქვენი Spotify ანგარიშით. გამოიყენეთ სიფრთხილით.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">ტექსტი ამ მოწყობილობის ფაილისთვის недоступებელია.</string>
   <string name="morphe_music_lyrics_enabled_title">მესამე მხარის ტექსტების გამოყენება</string>
@@ -656,6 +661,9 @@ crossfade-ის შეჩერებამ მუსიკალური ვ�
   <string name="morphe_music_lyrics_cache_offsets_cleared">დროებითი ოფსეტები გასუფთავებულია</string>
   <string name="morphe_music_lyrics_cache_confirm_all">წაშალოთ ამ მოწყობილობაზე შენახული მთელი ქეშირებული ლირიკის მონაცემები %1$s მბ (%2$s ელემენტი)?</string>
   <string name="morphe_music_token_dialog_get_token">ტოკენის მიღება</string>
+  <string name="morphe_music_token_dialog_log_in">ავტორიზაცია</string>
+  <string name="morphe_music_cookie_login_continue">გაგრძელება</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView nedostupedur. ავტორიზაციისთვის დააინსტალირეთ ან ჩართეთ იგი</string>
   <string name="morphe_music_apple_music_token_title">Apple Music Media-user-token</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"ჩასვით media-user-token ქუქი music.apple.com-იდან
 
@@ -667,12 +675,18 @@ crossfade-ის შეჩერებამ მუსიკალური ვ�
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token წაშლილია</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: არასწორი media-user-token - გთხოვთ შეამოწმოთ და სცადოთ ხელახლა</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"ჩასვით sp_dc ქუქი Spotify-დან.
+  <string name="morphe_music_spotify_token_dialog_instruction">"დააჭირეთ ავტორიზაციას Spotify-ზე შესასვლელად, ან ჩასვით sp_dc ქუქი Spotify-დან.
 
-ნაბიჯები:
+ნაბიჯები ქუქის ჩასასმელად:
 1. გაიარეთ ავტორიზაცია open.spotify.com-ზე
 2. გახსენით DevTools → Application → Cookies → open.spotify.com
 3. დააკოპირეთ \"sp_dc\"-ის მნიშვნელობა"</string>
+  <string name="morphe_music_spotify_login_title">ავტორიზაცია Spotify-ზე</string>
+  <string name="morphe_music_spotify_login_confirm">"Spotify-ის ავტორიზაციის გვერდი იხსნება ამ აპლიკაციაში და sp_dc ქუქი ინახება თქვენი ავტორიზაციის შემდეგ.
+
+Spotify-ის ანგარიშის ამგვარი გამოყენება არ არის დაშვებული Spotify-ის გამოყენების პირობებით და Spotify-მ შესაძლოა დაბლოკოს ან გათიშოს ანგარიში.
+
+გაიარეთ ავტორიზაცია ელ-ფოსტისა და პაროლის ან ავტორიზაციის კოდის გამოყენებით. Google-ით, Facebook-ით ან Apple-ით ავტორიზაციამ შესაძლოა აქ არ იმუშაოს."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc შენახულია</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc წაშლილია</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc აღარ მუშაობს. ჩასვით ახალი პარამეტრებში</string>
@@ -948,6 +962,7 @@ crossfade-ის შეჩერებამ მუსიკალური ვ�
   <string name="morphe_music_lyrics_romanization_target_language">"რომანიზაციის ან ტრანსლიტერაციის სამიზნე ენა:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">ტექსტის თარგმნა ვერ მოხერხდა</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">ტექსტის თარგმნა ვერ მოხერხდა: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">რომანიზებულია</string>
   <string name="morphe_romanize_language_DEFAULT">ავტომატური</string>
   <string name="morphe_music_lyrics_romanizing">რომანიზება...</string>
@@ -1030,6 +1045,7 @@ crossfade-ის შეჩერებამ მუსიკალური ვ�
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">სახელები და მნიშვნელობები ჩასვით ბრჭყალებში, მაგ. {\"temperature\": 0.3}. მნიშვნელობა ბრჭყალების გარეშე, რომელიც შეიცავს / ან :, იქნება უარყოფილი. მოდელისა და შეტყობინებების განსაზღვრა აქ შეუძლებელია.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">მაკვსირების ძალისხმევა</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">ნაგულისხმები</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">ზედმეტად მაღალი</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">ავთენტიფიკაციის გასაღები (Free ან Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI-მა ვერ აღმოაჩინა სექციები ამ ტრეკისთვის</string>
   <string name="morphe_music_lyrics_ai_section_detecting">აღმოჩენით</string>
@@ -1134,9 +1150,8 @@ Crossfade-ის ჩართვა თქვენთვის შეცვლ�
   <string name="morphe_music_smart_loudness_auto_limit_summary">ზღუდავს გაძლიერებას +2 დბ-მდე. ამის გარეშე უფრო მაღალი გაძლიერება საჭიროებს დადასტურებას</string>
   <string name="morphe_music_smart_loudness_confirm_gain">გაძლიერდეს ჩუმად ჩაწერილი ტრეკები +%s დბ-მდე? ხმამაღალი ნაწილები კომპრესირდება, ხოლო Crossfade ზღუდავს გადაფარულ ტრეკებს, თუმცა აუდიოს შესაძლოა მაინც ჰქონდეს კლიპინგი და დამახინჯება.</string>
   <string name="morphe_music_smart_loudness_song_boost">სიმღერების ხმის გაძლიერება</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">ზრდის ყველა სიმღერის ხმას, ამპლიტუდის ორჯერ გაზრდამდე (+6 დბ). ხმამაღალი ნაწილები კომპრესირდება</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">გაძლიერდეს ყველა სიმღერა %s%%-ით? ხმამაღალი ნაწილები კომპრესირდება, თუმცა აუდიოს შესაძლოა მაინც ჰქონდეს დამახინჯება. მაღალმა ხმამ შესაძლოა დააზიანოს თქვენი სმენა, დინამიკები და ყურსასმენები.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">გაზარდდეს ჩუმის ტრეკების ხმა +%1$s დბ-მდე? ხმამაღალი ნაწილები იკუმშება, ხოლო Crossfade ზღუდავს გადამკვეთ ტრეკებს, თუმცა აუდიო მაინც შეიძლება დამაგინჯდეს და დამახინჯდეს.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">ზრდის სიგნალის ამპლიტუდას ორჯერამდე (+6 დბ). მაღალმა გაძლიერებამ შესაძლოა გამოიწვიოს კლიპინგი, განსაკუთრებით ხმამაღალ ტრეკებზე.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">გაზარდოთ ყველა სიმღერის ხმა %s%%-ით? მაღალმა გაძლიერებამ შესაძლოა გამოიწვიოს კლიპინგი და დისტორსია. მაღალმა ხმამ შესაძლოა დააზიანოს თქვენი სმენის and დინამიკები და ყურსასმენები.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">სმარტ ჩამოტვირთვები</string>
   <string name="morphe_music_smart_downloads_screen_summary">ავტომატურად ჩამოტვირთეთ სიმღერები, რომლებსაც ხშირად უსმენთ</string>

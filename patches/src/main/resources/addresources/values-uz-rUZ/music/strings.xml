@@ -562,17 +562,22 @@ Foydalanish ma'lumotlari fon tartibda ham sinxronlashini ta'minlash uchun, YouTu
 Ma'lumotlar bazasi ODC Open Database License (ODbL) litsenziyasi ostida taqdim etilgan. xoundbyte tomonidan yaratilgan Soul Over AI yozuvlari CC BY 4.0 litsenziyasi ostida taqdim etilgan. SoundProof yoki Soul Over AI bilan bog'liq emas va ular tomonidan tasdiqlanmagan."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Animatsiyali san\'at asari</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Pleyerda Spotify va Apple Music animatsiyali san\'at asarlarini ko\'rsatish</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Pleyerda Spotify, Apple Music va Yandex Music\'ning animatsiyali muqovalarini ko\'rsatish</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Agar qo\'shiqda bo\'lsa, uning Spotify Canvas\'ini pleyer foni sifatida ko\'rsatadi. Spotify tokeni talab qilinadi. Har bir qo\'shiqning nomi va ijrochisi Spotify\'ga yuboriladi</string>
+  <string name="morphe_music_spotify_canvas_summary">Agar qo\'shiqda bo\'lsa, pleyer foni sifatida qo\'shiqning Spotify Canvas\'sini ko\'rsatadi. Spotify tokeni talab qilinadi</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotify tokeni</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Spotify\'ning sp_dc kukisi. Spotify matnlari ham shu tokendan foydalanadi</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify endi ushbu tokenni qabul qilmaydi. Yangi sp_dc kukisini joylashtirish uchun bosing</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Yandex Music video lavhalari</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Agar qo\'shiqda bo\'lsa, pleyer foni sifatida Yandex Music video lavhasini ko\'rsatadi. Barcha mamlakatlarda mavjud emas</string>
+  <string name="morphe_music_artwork_background_brightness_title">Fon videosining yorqinligi</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music animatsiyali muqovasi</string>
-  <string name="morphe_music_apple_music_artwork_summary">Agar albomda mavjud bo\'lsa, pleyerda Apple Music\'ning animatsiyali albom muqovasini ko\'rsatadi. Har bir qo\'shiqning nomi, ijrochisi va albomi Apple Music\'ga yuboriladi</string>
+  <string name="morphe_music_apple_music_artwork_summary">Agar albomda bo\'lsa, pleyerda Apple Music\'ning animatsiyali albom muqovasini ko\'rsatadi</string>
   <string name="morphe_music_animated_artwork_priority_title">Afzal ko\'rilgan san\'at asari</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Pleyer fonida takrorlanuvchi Canvas videosini ko\'rsatadi. Spotify matnlari kabi, sizning Spotify tokeningizdan foydalanadi.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music artwork&lt;/b&gt;&lt;br&gt;Pleyer tasviri ustida animatsiyali albom muqovasini ko\'rsatadi.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music video shots&lt;/b&gt;&lt;br&gt;Pleyer fonida takrorlanuvchi video lavhani ko\'rsatadi. Hisob kerak emas, ammo Yandex Music barcha mamlakatlarda mavjud emas.&lt;br&gt;&lt;br&gt;&lt;b&gt;Afzal ko\'rilgan muqova&lt;/b&gt;&lt;br&gt;Agar bir nechta variant yoqilgan bo\'lsa, qo\'shiqda mavjud bo\'lganda afzal ko\'rilgan muqovadan foydalaniladi. Pleyer video ko\'rsatayotganda animatsiyali muqova ko\'rsatilmaydi.&lt;br&gt;&lt;br&gt;&lt;b&gt;Rad etish&lt;/b&gt;&lt;br&gt;Spotify Canvas sizning Spotify hisobingiz bilan norasmiy Spotify API\'dan foydalanadi. Undan ehtiyotkorlik bilan foydalaning.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Ushbu qurilma fayli uchun matnlar mavjud emas.</string>
   <string name="morphe_music_lyrics_enabled_title">Uchinchi tomon matnlaridan foydalanish</string>
@@ -656,6 +661,9 @@ Birinchi ustun so'z, ikkinchisi uning o'qilishi; qo'shimcha ustunlar va tab belg
   <string name="morphe_music_lyrics_cache_offsets_cleared">Vaqtinchalik siljishlar tozalandi</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Ushbu qurilmada saqlangan barcha keshdagi lirik ma\'lumotlarni (%1$s MB, %2$s ta element) o\'chirish?</string>
   <string name="morphe_music_token_dialog_get_token">Tokenni olish</string>
+  <string name="morphe_music_token_dialog_log_in">Tizimga kirish</string>
+  <string name="morphe_music_cookie_login_continue">Davom etish</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView mavjud emas. Tizimga kirish uchun uni o\'rnating yoki yoqing</string>
   <string name="morphe_music_apple_music_token_title">Apple Music Media-user-token</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"music.apple.com saytidan \"media-user-token\" cookie-sini joylashtiring
 
@@ -667,12 +675,18 @@ Qadamlar:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token tozalandi</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: noto\'g\'ri media-user-token - iltimos, tekshiring va qayta urinib ko\'ring</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Spotify saytidan sp_dc cookie-sini joylang.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Spotify-ga kirish uchun \"Kirish\" tugmasini bosing yoki Spotify-dan sp_dc cookie-sini joylang.
 
-Qadamlar:
+Cookie-ni joylash qadamlari:
 1. open.spotify.com saytida tizimga kiring
 2. DevTools → Application → Cookies → open.spotify.com bo'limini oching
 3. \"sp_dc\" qiymatini nusxalang"</string>
+  <string name="morphe_music_spotify_login_title">Spotify-ga kirish</string>
+  <string name="morphe_music_spotify_login_confirm">"Spotify kirish sahifasi ushbu ilovada ochiladi va tizimga kirganingizdan so'ng sp_dc cookie-si saqlanadi.
+
+Spotify hisobidan ushbu usulda foydalanish Spotify foydalanish shartlari bilan tasdiqlanmagan va Spotify hisobni bloklashi yoki o'chirib qo'yishi mumkin.
+
+Elektron pochta va parol yoki kirish kodi bilan tizimga kiring. Google, Facebook yoki Apple orqali kirish bu yerda ishlamasligi mumkin."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc saqlandi</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc tozalandi</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc endi ishlamaydi. Sozlamalarga yangisini joylang</string>
@@ -948,6 +962,7 @@ SponsorBlock segmentini yozish uchun pastga ikki marta bosing"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Romanizatsiya yoki transliteratsiya maqsadli tili:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Lirikalarni tarjima qilib bo‘lmadi</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Matnni tarjima qilib bo\"lmadi: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Romanizatsiya qilindi</string>
   <string name="morphe_romanize_language_DEFAULT">Avtomatik</string>
   <string name="morphe_music_lyrics_romanizing">Romanizatsiya qilinmoqda…</string>
@@ -1030,6 +1045,7 @@ Matnlar Morphe bilan bog'liq bo'lmagan, u tomonidan homiylik qilinmagan yoki tas
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Nomlar va qiymatlarni qo\'shtirnoqqa oling, masalan: {\"temperature\": 0.3}. / yoki : belgilarini o\'z ichiga olgan qo\'shtirnoqsiz qiymat rad etiladi. Model va xabarlar bu yerda o\'rnatilishi mumkin emas.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Mulohira qilish harakati</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Standart</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Juda yuqori</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Autentifikatsiya kaliti (Bepul yoki Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI ushbu trek uchun bo\"limlarni aniqlay olmadi</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Aniqlanmoqda</string>
@@ -1134,9 +1150,8 @@ Fon rejimida ijro etilayotgan vaqtda ishlashini ta'minlash uchun YouTube Music'n
   <string name="morphe_music_smart_loudness_auto_limit_summary">Kuchaytirishni +2 dB bilan cheklaydi. Busiz yuqori kuchaytirishni tasdiqlash kerak</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Past ovozli treklar +%s dB gacha kuchaytirilsinmi? Baland qismlar siqiladi va Crossfade ustma-ust tushgan treklarni cheklaydi, ammo audio baribir qirqilishi va buzilishi mumkin.</string>
   <string name="morphe_music_smart_loudness_song_boost">Qo\"shiq ovozini kuchaytirish</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Barcha qo\"shiqlarning ovozini amplitudaning ikki baravarigacha (+6 dB) oshiradi. Baland qismlar siqiladi</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Barcha qo\"shiqlarni %s%% ga kuchaytirishmi? Baland qismlar siqiladi, ammo audio baribir buzilishi mumkin. Yuqori ovoz eshitish qobiliyatingizga, karnaylar va quloqchinlarga zarar yetkazishi mumkin.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Past ovozli treklarni +%1$s dB gacha ko\'tarish? Baland qismlar siqiladi va Crossfade ustma-ust tushgan treklarni cheklaydi, ammo audio baribir qirqilishi va buzilishi mumkin.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Signal amplitudasi ikki baravargacha oshiriladi (+6 dB). Yuqori kuchaytirish, ayniqsa baland treklarida, clippingga olib kelishi mumkin.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Barcha qo\'shiqlarni %s%% ga kuchaytirish? Yuqori kuchaytirish clipping va distorsiyaga olib kelishi mumkin. Baland tovush eshitish qobiliyatingizga, karnaylar va quloqchinlarga zarar yetkazishi mumkin.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Aqlli yuklamalar</string>
   <string name="morphe_music_smart_downloads_screen_summary">Siz tez-tez tinglaydigan qo\'shiqlarni avtomatik ravishda yuklab oling</string>

@@ -562,17 +562,22 @@ Second \"item\" text"</string>
 データベースはODC Open Database License (ODbL)の下でライセンスされています。xoundbyteによるSoul Over AIからのエントリはCC BY 4.0の下でライセンスされています。SoundProofまたはSoul Over AIとの提携や承認を受けているものではありません。"</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">アニメーション・アートワーク</string>
-  <string name="morphe_music_animated_artwork_screen_summary">プレイヤーにSpotifyとApple Musicのアニメーション・アートワークを表示します</string>
+  <string name="morphe_music_animated_artwork_screen_summary">プレイヤーにSpotify、Apple Music、Yandex Musicのアニメーション付きアートワークを表示します</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">曲にSpotify Canvasがある場合、それをプレイヤーの背景として表示します。Spotifyトークンが必要です。各曲のタイトルとアーティスト名がSpotifyに送信されます</string>
+  <string name="morphe_music_spotify_canvas_summary">曲にSpotify Canvasがある場合、それをプレイヤーの背景として表示します。Spotifyトークンが必要です</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotifyトークン</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Spotifyのsp_dcクッキーです。Spotifyの歌詞機能でも同じトークンを使用します</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotifyはこのトークンを認めていません。タップして新しいsp_dcクッキーを貼り付けてください</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Yandex Musicビデオショット</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">曲にYandex Musicのビデオショットがある場合、それをプレイヤーの背景として表示します。すべての国で利用できるわけではありません</string>
+  <string name="morphe_music_artwork_background_brightness_title">背景ビデオの明るさ</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music アニメーションアートワーク</string>
-  <string name="morphe_music_apple_music_artwork_summary">アルバムにアニメーションアートワークがある場合、プレーヤーに Apple Music のアニメーションアルバムアートワークを表示します。各曲のタイトル、アーティスト、アルバムが Apple Music に送信されます</string>
+  <string name="morphe_music_apple_music_artwork_summary">アルバムにアニメーション付きアルバムアートワークがある場合、Apple Musicのそれをプレイヤーに表示します</string>
   <string name="morphe_music_animated_artwork_priority_title">優先的に使用するアートワーク</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;ループするCanvasビデオをプレイヤーの背景として表示します。Spotifyの歌詞と同様に、Spotifyトークンを使用します。&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music artwork&lt;/b&gt;&lt;br&gt;プレイヤーのアートワークの上にアニメーション付きアルバムアートワークを表示します。&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music video shots&lt;/b&gt;&lt;br&gt;ループするビデオショットをプレイヤーの背景として表示します。アカウントは不要ですが、Yandex Musicはすべての国で利用できるわけではありません。&lt;br&gt;&lt;br&gt;&lt;b&gt;優先アートワーク&lt;/b&gt;&lt;br&gt;複数が有効な場合、曲に設定があるときは優先アートワークが使用されます。プレイヤーがビデオを表示している間は、アニメーション付きアートワークは表示されません。&lt;br&gt;&lt;br&gt;&lt;b&gt;免責事項&lt;/b&gt;&lt;br&gt;Spotify Canvasは、お客様のSpotifyアカウントを使用して非公式のSpotify APIを利用します。ご注意してご利用ください。</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">このデバイスファイルでは歌詞を利用できません。</string>
   <string name="morphe_music_lyrics_enabled_title">外部サービスの歌詞を使用</string>
@@ -656,6 +661,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_cache_offsets_cleared">一時的なオフセットをクリアしました</string>
   <string name="morphe_music_lyrics_cache_confirm_all">このデバイスに保存されているすべてのキャッシュされた歌詞データ %1$s MB (%2$s 件) を削除しますか？</string>
   <string name="morphe_music_token_dialog_get_token">トークンを取得</string>
+  <string name="morphe_music_token_dialog_log_in">ログイン</string>
+  <string name="morphe_music_cookie_login_continue">続行</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView が利用できません。ログインするにはインストールまたは有効にしてください</string>
   <string name="morphe_music_apple_music_token_title">Apple Music media-user-token</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"music.apple.com の media-user-token Cookie を貼り付けてください。
 
@@ -667,12 +675,18 @@ Second \"item\" text"</string>
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token を消去しました</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: 無効なmedia-user-tokenです - 確認してもう一度お試しください</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Spotify の sp_dc Cookie を貼り付けてください。
+  <string name="morphe_music_spotify_token_dialog_instruction">"[ログイン] をタップして Spotify にログインするか、Spotify の sp_dc Cookie を貼り付けてください。
 
-手順:
-1. open.spotify.com にサインインします
-2. DevTools → Application → Cookies → open.spotify.com を開きます
-3. 「sp_dc」の値をコピーします"</string>
+Cookie を貼り付ける手順:
+1. open.spotify.com でサインイン
+2. DevTools を開く → [Application] → [Cookies] → [open.spotify.com]
+3. \"sp_dc\" の値をコピー"</string>
+  <string name="morphe_music_spotify_login_title">Spotify にログイン</string>
+  <string name="morphe_music_spotify_login_confirm">"Spotify のログインページがこのアプリ内で開き、ログインすると sp_dc Cookie が保存されます。
+
+この方法で Spotify アカウントを使用することは Spotify の利用規約で推奨されておらず、Spotify によってアカウントがブロックまたは無効化される可能性があります。
+
+メールアドレスとパスワード、またはログインコードでログインしてください。Google、Facebook、Apple でのログインはここでは機能しない場合があります。"</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc を保存しました</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc 削除済み</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dcが機能しなくなりました。設定で新しいものを貼り付けてください</string>
@@ -948,6 +962,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"ローマ字表記または発音表記への変換元となる言語:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">歌詞を翻訳できませんでした</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">歌詞を翻訳できませんでした: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">ローマ字化済み</string>
   <string name="morphe_romanize_language_DEFAULT">自動</string>
   <string name="morphe_music_lyrics_romanizing">ローマ字化中…</string>
@@ -1031,6 +1046,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">名前と値を引用符で囲んでください。例：{\"temperature\": 0.3}。引用符のない / または : を含む値は拒否されます。モデルとメッセージはここで設定できません。</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">推論への注力</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">デフォルト</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">最高</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">認証キー（FreeまたはPro）</string>
   <string name="morphe_music_lyrics_ai_section_failed">AIはこのトラックのセクションを検出できませんでした</string>
   <string name="morphe_music_lyrics_ai_section_detecting">検出中</string>
@@ -1135,9 +1151,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_smart_loudness_auto_limit_summary">ブーストを+2 dBに制限します。この設定なしにさらに高いブーストを行う場合は確認が必要です</string>
   <string name="morphe_music_smart_loudness_confirm_gain">静かなトラックを最大 +%s dB までブーストしますか？大きな部分は圧縮され、クロスフェードによってトラックの重なりが制限されますが、オーディオがクリッピングしたり歪んだりする可能性があります。</string>
   <string name="morphe_music_smart_loudness_song_boost">曲の音量ブースト</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">すべての曲の音量を上げます（最大で振幅の2倍、+6 dBまで）。大きな部分は圧縮されます</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">すべての曲を %s%% ブーストしますか？大きな部分は圧縮されますが、オーディオが歪む可能性があります。大音量は、聴覚、スピーカー、ヘッドフォンに悪影響を及ぼす恐れがあります。</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">静かなトラックを最大 +%1$s dB まで増幅しますか？大きな部分は圧縮され、クロスフェードによってトラックの重複が制限されますが、オーディオがクリッピングしたり歪んだりする可能性があります。</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">信号振幅を最大2倍（+6 dB）まで上げます。ゲインを高く設定しすぎると、特に音量の大きいトラックでクリッピングが発生することがあります。</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">すべての曲を %s%% ブーストしますか？ゲインを高く設定しすぎると、クリッピングや歪みが発生することがあります。大音量での使用は、聴覚やスピーカー、ヘッドフォンに影響を与える可能性があります。</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">スマートダウンロード</string>
   <string name="morphe_music_smart_downloads_screen_summary">よく再生する曲を自動的にダウンロードします</string>

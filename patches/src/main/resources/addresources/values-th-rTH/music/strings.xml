@@ -562,17 +562,22 @@ Second \"item\" text"</string>
 ฐานข้อมูลนี้ได้รับอนุญาตภายใต้ ODC Open Database License (ODbL) รายการจาก Soul Over AI โดย xoundbyte ได้รับอนุญาตภายใต้ CC BY 4.0 ไม่มีความเกี่ยวข้องหรือได้รับการรับรองโดย SoundProof หรือ Soul Over AI"</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">ภาพอาร์ตเวิร์กแบบเคลื่อนไหว</string>
-  <string name="morphe_music_animated_artwork_screen_summary">แสดงภาพอาร์ตเวิร์กแบบเคลื่อนไหวของ Spotify และ Apple Music ในเครื่องเล่น</string>
+  <string name="morphe_music_animated_artwork_screen_summary">แสดงอาร์ตเวิร์กแบบเคลื่อนไหวของ Spotify, Apple Music และ Yandex Music ในเครื่องเล่น</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">แสดง Spotify Canvas ของเพลงเป็นพื้นหลังของเครื่องเล่น หากเพลงนั้นมี Canvas โดยต้องใช้ Spotify token และชื่อเพลงกับชื่อศิลปินของแต่ละเพลงจะถูกส่งไปยัง Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">แสดง Spotify Canvas ของเพลงเป็นพื้นหลังของเครื่องเล่น หากเพลงนั้นมีข้อมูลดังกล่าว จำเป็นต้องมีโทเค็น Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">โทเคน Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">คุกกี้ sp_dc ของ Spotify ซึ่งเนื้อเพลงของ Spotify ใช้โทเค็นเดียวกันนี้</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify ไม่ยอมรับโทเค็นนี้แล้ว แตะเพื่อวางคุกกี้ sp_dc ใหม่</string>
+  <string name="morphe_music_yandex_music_video_shot_title">วิดีโอช็อตของ Yandex Music</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">แสดงวิดีโอช็อตของ Yandex Music เป็นพื้นหลังของเครื่องเล่น หากเพลงนั้นมีข้อมูลดังกล่าว ไม่สามารถใช้งานได้ในบางประเทศ</string>
+  <string name="morphe_music_artwork_background_brightness_title">ความสว่างของวิดีโอพื้นหลัง</string>
   <string name="morphe_music_apple_music_artwork_title">ภาพอาร์ตเวิร์กแบบเคลื่อนไหวของ Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">แสดงภาพอาร์ตเวิร์กของอัลบั้มแบบเคลื่อนไหวของ Apple Music ในเครื่องเล่น หากอัลบั้มนั้นมีภาพดังกล่าว โดยชื่อเพลง ศิลปิน และอัลบั้มของแต่ละเพลงจะถูกส่งไปยัง Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">แสดงอาร์ตเวิร์กอัลบั้มแบบเคลื่อนไหวของ Apple Music ในเครื่องเล่น หากอัลบั้มนั้นมีข้อมูลดังกล่าว</string>
   <string name="morphe_music_animated_artwork_priority_title">อาร์ตเวิร์กที่ต้องการ</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;แสดงวิดีโอ Canvas แบบวนลูปเป็นพื้นหลังของเครื่องเล่น ใช้โทเค็น Spotify ของคุณ เช่นเดียวกับเนื้อเพลงของ Spotify&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music artwork&lt;/b&gt;&lt;br&gt;แสดงภาพหน้าปกอัลบั้มแบบเคลื่อนไหวทับบนภาพหน้าปกของเครื่องเล่น&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music video shots&lt;/b&gt;&lt;br&gt;แสดงวิดีโอช็อตแบบวนลูปเป็นพื้นหลังของเครื่องเล่น ไม่จำเป็นต้องมีบัญชี แต่ Yandex Music ไม่พร้อมใช้งานในทุกประเทศ&lt;br&gt;&lt;br&gt;&lt;b&gt;Preferred artwork&lt;/b&gt;&lt;br&gt;หากเปิดใช้งานมากกว่าหนึ่งรายการ จะใช้ภาพหน้าปกที่ต้องการเมื่อเพลงนั้นมีภาพหน้าปกดังกล่าว จะไม่แสดงภาพหน้าปกแบบเคลื่อนไหวในขณะที่เครื่องเล่นกำลังแสดงวิดีโอ&lt;br&gt;&lt;br&gt;&lt;b&gt;ข้อสงวนสิทธิ์&lt;/b&gt;&lt;br&gt;Spotify Canvas ใช้ Spotify API ที่ไม่เป็นทางการด้วยบัญชี Spotify ของคุณ โปรดใช้งานด้วยความระมัดระวัง</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">ไม่มีเนื้อเพลงสำหรับไฟล์ในอุปกรณ์นี้</string>
   <string name="morphe_music_lyrics_enabled_title">ใช้เนื้อเพลงของบุคคลที่สาม</string>
@@ -656,6 +661,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_cache_offsets_cleared">ล้างออฟเซ็ตชั่วคราวแล้ว</string>
   <string name="morphe_music_lyrics_cache_confirm_all">ลบข้อมูลเนื้อเพลงที่แคชไว้ทั้งหมดในอุปกรณ์นี้ %1$s MB (%2$s รายการ) หรือไม่?</string>
   <string name="morphe_music_token_dialog_get_token">รับโทเค็น</string>
+  <string name="morphe_music_token_dialog_log_in">เข้าสู่ระบบ</string>
+  <string name="morphe_music_cookie_login_continue">ดำเนินการต่อ</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView ไม่พร้อมใช้งาน โปรดติดตั้งหรือเปิดใช้งานเพื่อเข้าสู่ระบบ</string>
   <string name="morphe_music_apple_music_token_title">โทเค็นผู้ใช้สื่อ Apple Music</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"วางคุกกี้ media-user-token จาก music.apple.com
 
@@ -667,12 +675,18 @@ Second \"item\" text"</string>
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: ล้าง media-user-token แล้ว</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: media-user-token ไม่ถูกต้อง โปรดตรวจสอบและลองอีกครั้ง</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"วางคุกกี้ sp_dc จาก Spotify
+  <string name="morphe_music_spotify_token_dialog_instruction">"แตะ เข้าสู่ระบบ เพื่อเข้าสู่ระบบ Spotify หรือวางคุกกี้ sp_dc จาก Spotify
 
-ขั้นตอน:
-1. ลงชื่อเข้าใช้ที่ https://open.spotify.com
-2. เปิด DevTools → Application → Cookies → https://open.spotify.com
+ขั้นตอนการวางคุกกี้:
+1. ลงชื่อเข้าใช้ที่ open.spotify.com
+2. เปิด DevTools $\rightarrow$ Application $\rightarrow$ Cookies $\rightarrow$ open.spotify.com
 3. คัดลอกค่าของ \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">เข้าสู่ระบบ Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"หน้าเข้าสู่ระบบ Spotify จะเปิดในแอปนี้ และคุกกี้ sp_dc จะถูกบันทึกเมื่อคุณเข้าสู่ระบบแล้ว
+
+การใช้บัญชี Spotify ในลักษณะนี้ไม่ได้รับการรับรองโดยข้อกำหนดการใช้งานของ Spotify และ Spotify อาจระงับหรือปิดใช้งานบัญชีดังกล่าว
+
+เข้าสู่ระบบด้วยอีเมลและรหัสผ่าน หรือรหัสเข้าสู่ระบบ การเข้าสู่ระบบด้วย Google, Facebook หรือ Apple อาจใช้งานไม่ได้ในส่วนนี้"</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: บันทึก sp_dc แล้ว</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: ล้าง sp_dc แล้ว</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc ไม่สามารถใช้งานได้อีกต่อไป โปรดวางค่าใหม่ในตั้งค่า</string>
@@ -948,6 +962,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"ภาษาเป้าหมายสำหรับการโรมันไนซ์หรือการทับศัพท์:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">ไม่สามารถแปลเนื้อเพลงได้</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">ไม่สามารถแปลเนื้อเพลงได้: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">โรมาไนซ์แล้ว</string>
   <string name="morphe_romanize_language_DEFAULT">อัตโนมัติ</string>
   <string name="morphe_music_lyrics_romanizing">กำลังโรมาไนซ์…</string>
@@ -1030,6 +1045,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">ใส่ชื่อและค่าในเครื่องหมายคำพูด เช่น {\"temperature\": 0.3}. ค่าที่ไม่มีเครื่องหมายคำพูดซึ่งมี / หรือ : ถูกปฏิเสธ Model และ messages ไม่สามารถตั้งค่าที่นี่ได้</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">ความพยายามในการให้เหตุผล</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">ค่าเริ่มต้น</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">สูงพิเศษ</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">คีย์การยืนยันตัวตน (Free หรือ Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI ไม่สามารถตรวจพบส่วนต่างๆ ของเพลงนี้ได้</string>
   <string name="morphe_music_lyrics_ai_section_detecting">กำลังตรวจหา</string>
@@ -1134,9 +1150,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_smart_loudness_auto_limit_summary">จำกัดระดับบูสต์ไว้ที่ +2 dB หากต้องการบูสต์ให้สูงกว่านี้โดยไม่มีตัวเลือกนี้ จำเป็นต้องได้รับการยืนยัน</string>
   <string name="morphe_music_smart_loudness_confirm_gain">เร่งเสียงแทร็กที่เบาขึ้นสูงสุด +%s dB หรือไม่? ส่วนที่ดังจะถูกบีบอัดและ Crossfade จะจำกัดแทร็กที่ซ้อนทับกัน แต่เสียงอาจยังคงคลิปและผิดเพี้ยนได้</string>
   <string name="morphe_music_smart_loudness_song_boost">การเร่งระดับเสียงเพลง</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">เพิ่มระดับเสียงของเพลงทั้งหมด สูงสุดสองเท่าของแอมพลิจูด (+6 dB) ส่วนที่ดังจะถูกบีบอัด</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">เร่งเสียงเพลงทั้งหมดขึ้น %s%% หรือไม่? ส่วนที่ดังจะถูกบีบอัด แต่เสียงอาจยังคงผิดเพี้ยนได้ ระดับเสียงที่ดังเกินไปอาจเป็นอันตรายต่อการได้ยิน ลำโพง และหูฟังของคุณ</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">เพิ่มระดับเสียงแทร็กที่เบาขึ้นสูงสุด +%1$s dB หรือไม่? ส่วนที่ดังจะถูกบีบอัด และ Crossfade จะจำกัดแทร็กที่ซ้อนทับกัน แต่เสียงอาจยังคงคลิปและผิดเพี้ยนได้</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">เพิ่มแอมพลิจูดของสัญญาณได้สูงสุดสองเท่า (+6 dB) การเพิ่มอัตราขยายที่สูงเกินไปอาจทำให้เกิดการคลิปปิ้ง โดยเฉพาะในแทร็กที่มีเสียงดัง</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">เพิ่มระดับเสียงของทุกเพลงขึ้น %s%% หรือไม่? การเพิ่มอัตราขยายที่สูงเกินไปอาจทำให้เกิดการคลิปปิ้งและเสียงผิดเพี้ยน ระดับเสียงที่ดังเกินไปอาจทำลายการได้ยิน ลำโพง และหูฟังของคุณได้</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">การดาวน์โหลดอัจฉริยะ</string>
   <string name="morphe_music_smart_downloads_screen_summary">ดาวน์โหลดเพลงที่คุณเล่นบ่อยโดยอัตโนมัติ</string>

@@ -562,17 +562,22 @@ Second \"item\" text"</string>
 ডেটাবেচটো ODC Open Database License (ODbL) ৰ অধীনত লাইচেন্সযুক্ত। xoundbyte-ৰ Soul Over AI ৰ এন্ট্ৰীসমূহ CC BY 4.0 ৰ অধীনত লাইচেন্সযুক্ত। SoundProof বা Soul Over AI ৰ সৈতে কোনো সম্পৰ্ক নাই বা তেওঁলোকৰ দ্বাৰা অনুমোদিত নহয়।"</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">এনিমেটেড আৰ্টৱৰ্ক</string>
-  <string name="morphe_music_animated_artwork_screen_summary">প্লেয়াৰত Spotify আৰু Apple Music-ৰ এনিমেটেড আৰ্টৱৰ্ক দেখুৱাওক</string>
+  <string name="morphe_music_animated_artwork_screen_summary">প্লেয়াৰত Spotify, Apple Music আৰু Yandex Music ৰ এনিমেটেড আৰ্টৱৰ্ক দেখুৱাওক</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">গীতটোৰ Spotify Canvas উপলব্ধ থাকিলে ইয়াক প্লেয়াৰৰ পটভূমি হিচাপে দেখুৱায়। ইয়াৰ বাবে এটা Spotify টকেনৰ প্ৰয়োজন। প্ৰতিটো গীতৰ শিৰোনাম আৰু শিল্পীৰ নাম Spotify-লৈ পঠোৱা হয়</string>
+  <string name="morphe_music_spotify_canvas_summary">যদি গানটোৰ এটা থাকে, তেন্তে গানটোৰ Spotify Canvas প্লেয়াৰৰ পৃষ্ঠভূমিত দেখুৱাব। ইয়াৰ বাবে Spotify টোকেনৰ প্ৰয়োজন</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotify টকেন</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Spotify-ৰ sp_dc কুকি। Spotify লৰিক্সৰ বাবে একেই টকেন ব্যৱহাৰ কৰা হয়</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify-য়ে এই টকেনটো আৰু গ্ৰহণ নকৰে। নতুন sp_dc কুকি পেষ্ট কৰিবলৈ টেপ কৰক</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Yandex Music ভিডিঅ’ শ্বটচ</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">যদি গানটোৰ এটা থাকে, তেন্তে Yandex Music ৰ ভিডিঅ’ শ্বট প্লেয়াৰৰ পৃষ্ঠভূমিত দেখুৱাব। সকলো দেশত উপলব্ধ নহয়</string>
+  <string name="morphe_music_artwork_background_brightness_title">পৃষ্ঠভূমি ভিডিঅ’ৰ উজ্জ্বলতা</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music এনিমেটেড আৰ্টৱৰ্ক</string>
-  <string name="morphe_music_apple_music_artwork_summary">যদি এলবামটোত থাকে, তেন্তে প্লেয়াৰত Apple Music ৰ এনিমেটেড এলবাম আৰ্টৱৰ্ক দেখুৱায়। প্ৰতিটো গানৰ শিৰোনাম, শিল্পী আৰু এলবাম Apple Music লৈ পঠোৱা হয়</string>
+  <string name="morphe_music_apple_music_artwork_summary">যদি এলবামটোৰ এটা থাকে, তেন্তে প্লেয়াৰত Apple Music ৰ এনিমেটেড এলবাম আৰ্টৱৰ্ক দেখুৱাব</string>
   <string name="morphe_music_animated_artwork_priority_title">পছন্দ কৰা আৰ্টৱৰ্ক</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;প্লেয়াৰৰ পটভূমি হিচাপে লুপিং Canvas ভিডিঅ\' দেখুৱায়। আপোনাৰ Spotify টোকেন ব্যৱহাৰ কৰে, যিটো Spotify লৰিক্সৰ দৰেই।&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music artwork&lt;/b&gt;&lt;br&gt;প্লেয়াৰৰ artwork ৰ ওপৰত এনিমেটেড এলবাম artwork দেখুৱায়।&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music video shots&lt;/b&gt;&lt;br&gt;প্লেয়াৰৰ পটভূমি হিচাপে লুপিং ভিডিঅ\' শ্বট দেখুৱায়। কোনো একাউণ্টৰ প্ৰয়োজন নাই, কিন্তু Yandex Music সকলো দেশত উপলব্ধ নহয়।&lt;br&gt;&lt;br&gt;&lt;b&gt;পছন্দ কৰা artwork&lt;/b&gt;&lt;br&gt;যদি এটকৈ অধিক সক্ৰিয় কৰা হয়, তেন্তে গানটোত থাকিলে পছন্দ কৰা artwork ব্যৱহাৰ কৰা হয়। প্লেয়াৰত ভিডিঅ\' চলি থাকোতে এনিমেটেড artwork দেখুওৱা নহয়।&lt;br&gt;&lt;br&gt;&lt;b&gt;দায়বদ্ধতাৰ ঘোষণা&lt;/b&gt;&lt;br&gt;Spotify Canvas আপোনাৰ Spotify একাউণ্টৰ সৈতে এটা অন অফিচিয়েল Spotify API ব্যৱহাৰ কৰে। সাৱধানে ব্যৱহাৰ কৰক।</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">এই ডিভাইচ ফাইলটোৰ বাবে গীতৰ কথা উপলব্ধ নহয়।</string>
   <string name="morphe_music_lyrics_enabled_title">তৃতীয়-পক্ষৰ গীতৰ কথা ব্যৱহাৰ কৰক</string>
@@ -656,6 +661,9 @@ Rime Wordlist এ পঢ়িবলগীয়া তালিকা কেই
   <string name="morphe_music_lyrics_cache_offsets_cleared">সাময়িক অফছেটসমূহ পৰিষ্কাৰ কৰা হৈছে</string>
   <string name="morphe_music_lyrics_cache_confirm_all">এই ডিভাইচত সংৰক্ষিত সকলো cached lyrics ডাটাৰ %1$s MB (%2$s টা আইটেম) মচি পেলাব নেকি?</string>
   <string name="morphe_music_token_dialog_get_token">টোকেন লাভ কৰক</string>
+  <string name="morphe_music_token_dialog_log_in">লগ ইন কৰক</string>
+  <string name="morphe_music_cookie_login_continue">আগবাঢ়ক</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView উপলব্ধ নহয়। লগ ইন কৰিবলৈ ইয়াক সংস্থাপন বা সক্ৰিয় কৰক</string>
   <string name="morphe_music_apple_music_token_title">Apple Music Media-user-token</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"music.apple.com ৰ পৰা media-user-token কুকিটো পেষ্ট কৰক
 
@@ -667,12 +675,18 @@ Rime Wordlist এ পঢ়িবলগীয়া তালিকা কেই
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token মচি পেলোৱা হ\'ল</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: অবৈধ media-user-token - অনুগ্ৰহ কৰি পৰীক্ষা কৰক আৰু পুনৰ চেষ্টা কৰক</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Spotify ৰ পৰা sp_dc কুকিটো পেষ্ট কৰক।
+  <string name="morphe_music_spotify_token_dialog_instruction">"Spotify-ত লগ ইন কৰিবলৈ Log inত টেপ কৰক, অথবা Spotifyৰ পৰা sp_dc কুকিটো পেষ্ট কৰক।
 
-পৰ্যায়সমূহ:
-১. open.spotify.com ত লগ-ইন কৰক
+কুকিটো পেষ্ট কৰাৰ পদক্ষেপসমূহ:
+১. open.spotify.com-ত চাইন ইন কৰক
 ২. DevTools → Application → Cookies → open.spotify.com খোলক
-৩. \"sp_dc\" ৰ মানটো কপি কৰক"</string>
+৩. \"sp_dc\"-ৰ মানটো কপি কৰক"</string>
+  <string name="morphe_music_spotify_login_title">Spotify-ত লগ ইন কৰক</string>
+  <string name="morphe_music_spotify_login_confirm">"Spotify লগ ইন পৃষ্ঠাখন এই এপটোত খোলক, আৰু আপুনি লগ ইন কৰাৰ পিছত sp_dc কুকিটো সংৰক্ষিত হয়।
+
+এইদৰে Spotify একাউণ্ট ব্যৱহাৰ কৰাটো Spotify-ৰ ব্যৱহাৰৰ চৰ্তৰ দ্বাৰা সমৰ্থিত নহয়, আৰু Spotify-য়ে একাউণ্টটো বাধা দিব পাৰে বা নিষ্ক্ৰিয় কৰিব পাৰে।
+
+ইমেইল আৰু পাছৱৰ্ড বা লগ ইন ক’ডৰ সৈতে লগ ইন কৰক। Google, Facebook বা Apple-ৰ সৈতে লগ ইন কৰাটো ইয়াত কাম নকৰিবও পাৰে।"</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc সংৰক্ষিত হৈছে</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc মুছা হৈছে</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc এতিয়া কাম নকৰে। ছেটিংছত এটা নতুন টোকেন পেষ্ট কৰক</string>
@@ -948,6 +962,7 @@ SponsorBlock ছেগমেণ্ট ৰেকৰ্ড কৰিবলৈ ত�
   <string name="morphe_music_lyrics_romanization_target_language">"ৰোমানাইজেশান বা লিপ্যন্তৰৰ লক্ষ্য ভাষা:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">গীতৰ কথাৰ অনুবাদ কৰিব নোৱাৰিল</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">লিরিক্স অনুবাদ কৰিব নোৱাৰিল: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">ৰোমানাইজ কৰা হৈছে</string>
   <string name="morphe_romanize_language_DEFAULT">স্বয়ংক্ৰিয়</string>
   <string name="morphe_music_lyrics_romanizing">ৰোমানাইজ কৰা হৈছে…</string>
@@ -1030,6 +1045,7 @@ SponsorBlock ছেগমেণ্ট ৰেকৰ্ড কৰিবলৈ ত�
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">নাম আৰু মানবোৰ উদ্ধৃত কৰক, উদাহৰণস্বৰূপে {\"temperature\": 0.3}। / বা : অন্তৰ্গত উদ্ধৃত নকৰা মানটো নাকচ কৰা হয়। মডেল আৰু বাৰ্তাসমূহ ইয়াত নিৰ্ধাৰণ কৰিব নোৱাৰি।</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">তৰ্কৰ প্ৰচেষ্টা</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">ডিফল্ট</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">অতি উচ্চ</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">প্ৰমাণীকৰণ কী (Free বা Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI-এ এই ট্ৰেকটোৰ বাবে বিভাগসমূহ ধৰনত পৰিছে</string>
   <string name="morphe_music_lyrics_ai_section_detecting">ধৰা হৈছে</string>
@@ -1134,9 +1150,8 @@ Crossfade অন কৰিলে এই ছেটিঙবোৰ আপোনা
   <string name="morphe_music_smart_loudness_auto_limit_summary">বুষ্টক +2 dB লৈ সীমিত কৰে। ইয়াৰ অবিহনে অধিক বুষ্টৰ বাবে নিশ্চিতকৰণৰ প্ৰয়োজন হ\'ব</string>
   <string name="morphe_music_smart_loudness_confirm_gain">শান্ত ট্ৰেকবোৰক +%s dB লৈ বুষ্ট কৰিবনে? উচ্চ শব্দৰ অংশবোৰ সংকুচিত কৰা হয় আৰু Crossfade-এ overlapping ট্ৰেকবোৰক সীমিত কৰে, তথাপিও অডিঅ\' ক্লিপ আৰু বিকৃত হ\'ব পাৰে।</string>
   <string name="morphe_music_smart_loudness_song_boost">গানৰ ভলিউম বুষ্ট</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">সকলো গানৰ ভলিউম বৃদ্ধি কৰে, এম্প্লিটিউডৰ দুগুণ (+6 dB) লৈকে। উচ্চ শব্দৰ অংশবোৰ সংকুচিত কৰা হয়</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">সকলো গান %s%% বুষ্ট কৰিবনে? উচ্চ শব্দৰ অংশবোৰ সংকুচিত কৰা হয়, কিন্তু অডিঅ\' তথাপিও বিকৃত হ\'ব পাৰে। উচ্চ ভলিউমে আপোনাৰ কাণ, স্পিকৰ আৰু হেডফোনৰ ক্ষতি কৰিব পাৰে।</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">শান্ত ট্ৰেকবোৰ +%1$s dB লৈ বৃদ্ধি কৰিব নেকি? প্ৰবল অংশবোৰ সংকুচিত কৰা হয় আৰু Crossfade-এ অধিকৰিক্ত ট্ৰেকবোৰ সীমিত কৰে, তথাপিও অডিঅ\'টো ক্লিপিং আৰু বিকৃত হ\'ব পাৰে।</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">সংকেতৰ বহুলতাৰ দুগুণলৈ অনুৰোধ কৰে (+6 dB)। অধিক গেইনৰ ফলত ক্লিপিং হ\'ব পাৰে, বিশেষকৈ ডাঙৰ গানবোৰৰ ক্ষেত্ৰত।</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">সকলো গান %s%% বৃদ্ধি কৰিবনে? অধিক গেইনৰ ফলত ক্লিপিং আৰু ডিস্টৰচন হ\'ব পাৰে। উচ্চ শব্দই আপোনাৰ শ্রবণশক্তি, স্পীকাৰ আৰু হেডফোনৰ ক্ষতি কৰিব পাৰে।</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">স্মাৰ্ট ডাউনলোডস</string>
   <string name="morphe_music_smart_downloads_screen_summary">আপুনি প্ৰায়ে শুনোৱা গানবোৰ স্বয়ংক্ৰিয়ভাৱে ডাউনলোড কৰক</string>

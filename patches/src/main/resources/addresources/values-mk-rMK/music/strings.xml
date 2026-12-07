@@ -562,17 +562,22 @@ Second \"item\" text"</string>
 Базата на податоци е лиценцирана според ODC Open Database License (ODbL). Вносите од Soul Over AI од xoundbyte се лиценцирани според CC BY 4.0. Не е поврзано со ниту одобрено од SoundProof или Soul Over AI."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Анимирано уметничко дело</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Прикажи ги анимираните уметнички дела од Spotify и Apple Music во плејерот</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Прикажи ја анимираната уметничка слика од Spotify, Apple Music и Yandex Music во плеерот</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Го прикажува Spotify Canvas на песната како позадина на плејерот, доколку песната има такво. Потребен е Spotify токен. Насловот и изведувачот на секоја песна се испраќаат до Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">Го прикажува Spotify Canvas на песната како позадина на плеерот, доколку песната има таква. Потребен е Spotify токен</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotify токен</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">sp_dc колачињата на Spotify. Текстовите на песните на Spotify го користат истиот токен</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify повеќе не го прифаќа овој токен. Допрете за да залепите нови sp_dc колачиња</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Видео снимки од Yandex Music</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Ја прикажува видео снимката од Yandex Music како позадина на плеерот, доколку песната има таква. Не е достапно во сите земји</string>
+  <string name="morphe_music_artwork_background_brightness_title">Осветленост на позадинското видео</string>
   <string name="morphe_music_apple_music_artwork_title">Анимирана уметничка слика од Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">Прикажува ја анимираната уметничка слика од албумот на Apple Music во плејото, доколку албумот има таква. Насловот, изведувачот и албумот на секоја песна се испраќаат до Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">Ја прикажува анимираната уметничка слика на албумот од Apple Music во плеерот, доколку албумот има таква</string>
   <string name="morphe_music_animated_artwork_priority_title">Препочитано уметничко дело</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Ја прикажува видеото Canvas во циклус како позадина на плеерот. Го користи вашиот Spotify токен, истиот како за текстот на Spotify.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music artwork&lt;/b&gt;&lt;br&gt;Ја прикажува анимираната слика од албумот над сликата на плеерот.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music video shots&lt;/b&gt;&lt;br&gt;Ја прикажува видео сnimката во циклус како позадина на плеерот. Не е потребна сметка, но Yandex Music не е достапно во сите земји.&lt;br&gt;&lt;br&gt;&lt;b&gt;Пожелна слика&lt;/b&gt;&lt;br&gt;Ако повеќе од една опција е овозможена, се користи пожелната слика кога песната ја поседува. Анимираната слика не се прикажува додека плеерот прикажува видео.&lt;br&gt;&lt;br&gt;&lt;b&gt;Одрекување на одговорност&lt;/b&gt;&lt;br&gt;Spotify Canvas користи неофицијален Spotify API со вашата Spotify сметка. Користете го со внимание.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Текстот не е достапен за оваа датотека на уредот.</string>
   <string name="morphe_music_lyrics_enabled_title">Користи текстови од трети страни</string>
@@ -656,6 +661,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_cache_offsets_cleared">Привремените офсети се исчистени</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Избриши %1$s MB (%2$s ставки) од сите кеширани податоци за текстови зачувани на овој уред?</string>
   <string name="morphe_music_token_dialog_get_token">Земи токен</string>
+  <string name="morphe_music_token_dialog_log_in">Најави се</string>
+  <string name="morphe_music_cookie_login_continue">Продолжи</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView не е достапен. Инсталирајте го или овозможете го за да се најавите</string>
   <string name="morphe_music_apple_music_token_title">Apple Music Media-user-token</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Залепете го media-user-token колачињато од music.apple.com
 
@@ -667,12 +675,18 @@ Second \"item\" text"</string>
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token избришано</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: невалиден media-user-token - ве молиме проверете и обидете се повторно</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Залепете ја sp_dc колачињата од Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Допрете Најави се за да се најавите во Spotify или залепете ја sp_dc колачињата од Spotify.
 
-Чекори:
+Чекори за лепење на колачињата:
 1. Најавете се на open.spotify.com
 2. Отворете DevTools → Application → Cookies → open.spotify.com
 3. Копирајте ја вредноста на \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Најавете се во Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"Страницата за најава на Spotify се отвора во оваа апликација, а sp_dc колачињата се зачувуваат штом ќе се најавите.
+
+Користењето Spotify сметка на овој начин не е одобрено од условите за користење на Spotify, и Spotify може да ја блокира или оневозможи сметката.
+
+Најавете се со е-пошта и лозинка или код за најава. Најавувањето преку Google, Facebook или Apple можеби нема да функционира овде."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc зачувано</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc е избришан</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc повеќе не работи. Залепете нов во поставките</string>
@@ -948,6 +962,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Целен јазик за романизација или транслитерација:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Не успеа да се преведат текстовите</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Не можеја да се преведат текстовите на песната: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Романизирано</string>
   <string name="morphe_romanize_language_DEFAULT">Автоматски</string>
   <string name="morphe_music_lyrics_romanizing">Романизирање…</string>
@@ -1030,6 +1045,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Ставете ги имињата и вредностите во наводници, на пр. {\"temperature\": 0.3}. Вредноста без наводници што содржи / или : ќе биде одбиена. Моделот и пораките не можат да се постават овде.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Напор на размислување</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Стандардно</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Екстра високо</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Клуч за автентикација (Бесплатен или Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI-то не можеше да ги открие деловите за оваа трака</string>
   <string name="morphe_music_lyrics_ai_section_detecting">С открива</string>
@@ -1134,9 +1150,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_smart_loudness_auto_limit_summary">Го ограничува засилувањето на +2 dB. Повисоко засилување без оваа опција мора да се потврди</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Да се засилат тивките песни до +%s dB? Гласните делови се компримираат, а Crossfade ги ограничува преклопувањата на песните, но аудиото сè уште може да клипира и да се изкриви.</string>
   <string name="morphe_music_smart_loudness_song_boost">Засилување на јачината на песната</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Ја зголемува јачината на сите песни, до двојна амплитуда (+6 dB). Гласните делови се компримираат</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Да се засилат сите песни за %s%%? Гласните делови се компримираат, но аудиото сè уште може да се изкриви. Високата јачина на звукот може да го оштети вашиот слух, звучниците и слушалките.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Засилување на тивките траки до +%1$s dB? Гласните делови се компримирани, а Crossfade ги ограничува преклопувањата на траките, но аудиото сè уште може да клипира и да дистортира.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Забарушува до двапати амплитудата на сигналот (+6 dB). Поголемото засилување може да предизвика клипирање, особено кај гласните песни.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Засилете ги сите песни за %s%%? Поголемото засилување може да предизвика клипирање и дисторзија. Високата јачина на звукот може да го оштети вашиот слух, звучниците и слушалките.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Паметно преземање</string>
   <string name="morphe_music_smart_downloads_screen_summary">Автоматски преземете ги песните што често ги пуштате</string>

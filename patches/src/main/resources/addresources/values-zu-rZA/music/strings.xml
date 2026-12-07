@@ -562,17 +562,22 @@ Ukuqinisekisa ukuthi i-scrobbling ihlanganiswa ngesikhathi sokudlala ngemuva, qi
 Idatha ibhaliswe ngaphansi kwe-ODC Open Database License (ODbL). Okubhalwe ku-Soul Over AI ngu-xoundbyte kubhaliswe ngaphansi kwe-CC BY 4.0. Ayihambisani noma ayisekelwa yi-SoundProof noma i-Soul Over AI."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Ubuciko obunyakazayo</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Khombisa ubuciko obunyakazayo be-Spotify ne-Apple Music kudlali</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Khombisa imidlalo yezithombe ehambayo yeSpotify, iApple Music kanye neYandex Music kudlali</string>
   <string name="morphe_music_spotify_canvas_title">I-Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Ikhombisa i-Spotify Canvas yengoma njengengemuva kudlali, Uma ingoma inayo. Kudingeka i-Spotify token. Isihloko nomculi wengoma ngayinye bathunyelwa ku-Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">Khombisa iSpotify Canvas yengoma njengengemuva kodlali, uma ingoma inayo. Kudingeka i-Spotify token</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">I-Spotify token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">I-sp_dc cookie ye-Spotify. Amazwi e-Spotify asebenzisa i-token efanayo</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">I-Spotify ayisayamukeli le token. Thinta ukuze unamathele i-sp_dc cookie entsha</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Izithombe zevidiyo zeYandex Music</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Khombisa isithombe sevidiyo seYandex Music njengengemuva kodlali, uma ingoma inayo. Akutholakali kuzo zonke izizwe</string>
+  <string name="morphe_music_artwork_background_brightness_title">Ukhanyiso lwevidiyo yengemuva</string>
   <string name="morphe_music_apple_music_artwork_title">Umsebenzi wobuciko ohambayo we-Apple Music</string>
-  <string name="morphe_music_apple_music_artwork_summary">Ikhombisa ubuciko be-album ohambayo lwe-Apple Music kudlali, uma i-album inalo. Isihloko, umculi ne-album yengoma ngayinye kuthunyelwa ku-Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">Khombisa imidlalo yezithombe ye-album ehambayo yeApple Music kudlali, uma i-album inayo</string>
   <string name="morphe_music_animated_artwork_priority_title">Ubuciko obukhethwe</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Ikhombisa i-Canvas video ephindaphindayo njengengemuva lomdlali. Isebenzisa i-Spotify token yakho, efana neyama-Spotify lyrics.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music artwork&lt;/b&gt;&lt;br&gt;Ikhombisa i-album artwork ehambayo phezu kwe-player artwork.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music video shots&lt;/b&gt;&lt;br&gt;Ikhombisa i-video shot ephindaphindayo njengengemuva lomdlali. Akudingeki i-akhawunti, kodwa i-Yandex Music ayitholakali kuzo zonke izizwe.&lt;br&gt;&lt;br&gt;&lt;b&gt;Artwork ekukhethiwe&lt;/b&gt;&lt;br&gt;Uma kungezinye eziningi ezivuliwe, i-artwork ekukhethiwe isetshenziswa lapho iculo linayo. I-artwork ehambayo ayikhonjiswa ngenkathi umdlali ekhombisa ividiyo.&lt;br&gt;&lt;br&gt;&lt;b&gt;Isixwayiso&lt;/b&gt;&lt;br&gt;I-Spotify Canvas isebenzisa i-Spotify API engasebenzi ngokusemthethweni ne-akhawunti yakho ye-Spotify. Isebenzise ngokucophelela.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Amazwi awatholakali kule fayela ledivayisi.</string>
   <string name="morphe_music_lyrics_enabled_title">Sebenzisa amazwi angaphandle</string>
@@ -656,6 +661,9 @@ Inxuba yokuqala igama, yesibili ukufundwa kwalo; izinkhumu ezengeziwe nemigqa en
   <string name="morphe_music_lyrics_cache_offsets_cleared">Ama-offset wesikhashana asulwe</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Susa ama-%1$s MB (%2$s izinto) wonke amazinga amazwi agcinwe kuleli device?</string>
   <string name="morphe_music_token_dialog_get_token">Thola itokeni</string>
+  <string name="morphe_music_token_dialog_log_in">Ngena</string>
+  <string name="morphe_music_cookie_login_continue">Qhubeka</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView ayitholakali. Ifake noma uyivule ukuze ungene</string>
   <string name="morphe_music_apple_music_token_title">I-Apple Music Media-user-token</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Namathisela i-cookie ye-media-user-token evela ku-music.apple.com
 
@@ -667,12 +675,18 @@ Izinyathelo:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: i-media-user-token isusiwe</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: i-media-user-token ayilungile - sicela uhlole futhi uzame futhi</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Namathisela i-cookie ye-sp_dc evela ku-Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Thinta Log in ukuze ungene ku-Spotify, noma unamathisele i-sp_dc cookie evela ku-Spotify.
 
-Izinyathelo:
+Izinyathelo zokunamathisela i-cookie:
 1. Ngena ku-open.spotify.com
 2. Vula i-DevTools → Application → Cookies → open.spotify.com
 3. Kopisha inani le-\"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Ngena ku-Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"Ikhasi lokungena lika-Spotify livuleka kulolu hlelo, futhi i-sp_dc cookie isindwa lapho usungene.
+
+Ukusebenzisa i-akhawunti ye-Spotify ngale ndlela akusekelwa imigomo yokusebenzisa ye-Spotify, futhi i-Spotify ingavimba noma ikhiphe i-akhawunti.
+
+Ngena nge-imeyili nephasiwedi noma ngekhodi lokungena. Ukungena nge-Google, Facebook noma Apple kungase kungasebenzi lapha."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: i-sp_dc igcinwe</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: i-sp_dc isusiwe</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: i-sp_dc ayisasebenzi. Namathisa elisha ezilungelweni</string>
@@ -948,6 +962,7 @@ Thinta phansi kabili ukuze urekode isigaba se-SponsorBlock"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Ulimi oluhloswe ukuba kube yindawo ye-Romanization noma i-transliteration:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Kukwazekile ukuhumusha amazwi engoma</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Akukwazanga ukuhumusha amagama engoma: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Hlelwe ngohlamvu lwe-Roman</string>
   <string name="morphe_romanize_language_DEFAULT">Ngokuzenzakalelayo</string>
   <string name="morphe_music_lyrics_romanizing">Kuhlelwa ngohlamvu lwe-Roman…</string>
@@ -1030,6 +1045,7 @@ Amazwi ingoma avela ezinkundleni zangaphandle ezingahlobene ne-Morphe, ezingaxha
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Faka amagama nezinkalo kuziquizimo, isib. {\"temperature\": 0.3}. Inani elingenawo iziquizimo elilokhu / noma : liyaleleka. I-Model nemiyalezo ngeke zilungiswe lapha.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Umzamo wokucabanga</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Okujwayelekile</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Kuphezulu kakhulu</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">I-key yokuqinisekisa (i-Free noma i-Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">I-AI ayikwazanga ukuthola izahluko zale thireki</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Kutholakwa</string>
@@ -1134,9 +1150,8 @@ Ukuze kuqhubeke nokusebenza ngesikhathi kokudlala ngemuva, beka ukusetshenziswa 
   <string name="morphe_music_smart_loudness_auto_limit_summary">Kunqanda ukuphakama ku +2 dB. Ukuphakama okukhulu kunalokhu ngaphandle kwalokhu kudinga ukuqinisekiswa</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Khulisa amaculo athule kuze kube +%s dB? Izingxenye ezikhulu ziyanciphiswa futhi iCrossfade ينقanda amaculo ahlanganayo, kodwa umsindo usengaba nokuphazamiseka nokungafanele.</string>
   <string name="morphe_music_smart_loudness_song_boost">Ukukhulisa ivolume yengoma</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Khulisa ivolume yawo wonke amaculo, kuze kube kabili kwamandla (+6 dB). Izingxenye ezikhulu ziyanciphiswa</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Khulisa wonke amaculo nge %s%%? Izingxenye ezikhulu ziyanciphiswa, kodwa umsindo usengaba nokuphazamiseka. Ivolume ephakeme ingalimaza ukuzwa kwakho, amasipika kanye namakhanda okulalela.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Khulisa amathreki athule kufike ku +%1$s dB? Izigaba ezikhulu zicindezelwa futhi i-Crossfade ivimbela amathreki aqhathanayo, kodwa umsindo usengaba nokungena kabi nokugila.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Icelela ukuvuselelwa kokuphakama kwesignali ukuya kwizikhathi ezimbili (+6 dB). Ukukhulisa kakhulu kungabangela ukucutshungiswa kwemisindo (clipping), ikakhulukazi emculweni omiselele.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Khulisa zonke izingoma ngo %s%%? Ukukhulisa kakhulu kungabangela ukucutshungiswa kwemisindo nokuguquka kwayo. Umzvala omkhulu ungalimaza ukuzwa kwakho, izikhulumi kanye neheadphones.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Ukulanda okuhlakaniphile</string>
   <string name="morphe_music_smart_downloads_screen_summary">Landa ngokuzenzakalelayo izingoma ozidlala njalo</string>

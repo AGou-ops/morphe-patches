@@ -562,17 +562,22 @@ Kako biste osigurali da se scrobbling sinhronizuje tokom reprodukcije u pozadini
 Baza podataka je licencirana pod ODC Open Database License (ODbL). Unosi iz Soul Over AI od xoundbyte-a licencirani su pod CC BY 4.0. Nema povezanosti niti odobrenja od strane SoundProof-a ili Soul Over AI."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Animirani omot</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Prikaži animirani omot Spotify-a i Apple Music-a u plejeru</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Prikaži animirani omot Spotify-a, Apple Music-a i Yandex Music-a u plejeru</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Prikazuje Spotify Canvas pjesme kao pozadinu plejera, ako pjesma ima Canvas. Zahtijeva Spotify token. Naslov i izvođač svake pjesme šalju se Spotify-u</string>
+  <string name="morphe_music_spotify_canvas_summary">Prikazuje Spotify Canvas pjesme kao pozadinu plejera, ako pjesma ima Canvas. Zahtijeva Spotify token</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotify token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Spotify sp_dc kolačić. Spotify tekstovi pjesama koriste isti token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify više ne prihvata ovaj token. Dodirnite da zalijepite novi sp_dc kolačić</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Yandex Music video snimci</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Prikazuje video snimak Yandex Music-a kao pozadinu plejera, ako pjesma ima snimak. Nije dostupno u svim zemljama</string>
+  <string name="morphe_music_artwork_background_brightness_title">Osvjetljenost pozadinskog videa</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music animirani omot</string>
-  <string name="morphe_music_apple_music_artwork_summary">Prikazuje animirani omot albuma sa Apple Music-a u plejeru, ako album ima takav. Naslov, izvođač i album svake pjesme šalju se Apple Music-u</string>
+  <string name="morphe_music_apple_music_artwork_summary">Prikazuje animirani omot albuma Apple Music-a u plejeru, ako album ima animirani omot</string>
   <string name="morphe_music_animated_artwork_priority_title">Preferirani omot</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Prikazuje Canvas video u petlji kao pozadinu plejera. Koristi vaš Spotify token, isto kao i Spotify tekstovi pjesama.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music omot&lt;/b&gt;&lt;br&gt;Prikazuje animirani omot albuma preko omota plejera.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music video snimci&lt;/b&gt;&lt;br&gt;Prikazuje video snimak u petlji kao pozadinu plejera. Nalog nije potreban, ali Yandex Music nije dostupan u svim zemljama.&lt;br&gt;&lt;br&gt;&lt;b&gt;Preferirani omot&lt;/b&gt;&lt;br&gt;Ako je omogućeno više opcija, preferirani omot se koristi kada pjesma posjeduje isti. Animirani omot se ne prikazuje dok plejer prikazuje video.&lt;br&gt;&lt;br&gt;&lt;b&gt;Odricanje od odgovornosti&lt;/b&gt;&lt;br&gt;Spotify Canvas koristi neoficijalni Spotify API s vašim Spotify nalogom. Koristite ga s oprezom.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Tekst pjesme nije dostupan za ovu datoteku uređaja.</string>
   <string name="morphe_music_lyrics_enabled_title">Koristi tekstove pjesama trećih strana</string>
@@ -656,6 +661,9 @@ Prva kolona je riječ, druga je njeno čitanje; dodatne kolone i linije bez tabu
   <string name="morphe_music_lyrics_cache_offsets_cleared">Privremeni pomaci očišćeni</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Obriši %1$s MB (%2$s stavki) svih keširanih podataka o tekstovima pjesama sačuvanih na ovom uređaju?</string>
   <string name="morphe_music_token_dialog_get_token">Nabavi token</string>
+  <string name="morphe_music_token_dialog_log_in">Prijavi se</string>
+  <string name="morphe_music_cookie_login_continue">Nastavi</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView nije dostupan. Instalirajte ga ili omogućite kako biste se prijavili</string>
   <string name="morphe_music_apple_music_token_title">Apple Music Media-user-token</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Zalijepite media-user-token kolačić sa music.apple.com
 
@@ -667,12 +675,18 @@ Koraci:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token je obrisan</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: nevažeći media-user-token - provjerite i pokušajte ponovo</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Zalijepite sp_dc kolačić sa Spotify-a.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Dodirnite Prijavi se kako biste se prijavili na Spotify, ili zalijepite sp_dc kolačić sa Spotify-a.
 
-Koraci:
+Koraci za lijepljenje kolačića:
 1. Prijavite se na open.spotify.com
 2. Otvorite DevTools → Application → Cookies → open.spotify.com
 3. Kopirajte vrijednost \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Prijavite se na Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"Spotify stranica za prijavu otvara se u ovoj aplikaciji, a sp_dc kolačić se sprema nakon što se prijavite.
+
+Korištenje Spotify računa na ovaj način nije podržano Spotify uslovima korištenja, i Spotify može blokirati ili onemogućiti račun.
+
+Prijavite se pomoću e-pošte i lozinke ili koda za prijavu. Prijava putem Google-a, Facebook-a ili Apple-a ovdje možda neće raditi."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc je sačuvan</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc je obrisan</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc više ne radi. Zalijepite novi u postavke</string>
@@ -947,6 +961,7 @@ Dodirnite ispod dva puta da snimite SponsorBlock segment"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Ciljni jezik romanizacije ili transliteracije:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Nije bilo moguće prevesti tekst pjesme</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Tekst pjesme nije moguće prevesti: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Romanizovano</string>
   <string name="morphe_romanize_language_DEFAULT">Automatski</string>
   <string name="morphe_music_lyrics_romanizing">Romanizacija…</string>
@@ -1029,6 +1044,7 @@ Tekstovi pjesama dolaze iz usluga trećih strana koje nisu povezane sa Morphe, s
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Navodnicima označite nazive i vrijednosti, npr. {\"temperature\": 0.3}. Vrijednost bez navodnika koja sadrži / ili : bit će odbijena. Model i poruke ovdje ne mogu biti postavljeni.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Napora razmišljanja</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Zadana</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Ekstra visoko</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Autentikacijski ključ (Besplatni ili Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI nije mogao detektovati sekcije za ovu pjesmu</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Detektovanje</string>
@@ -1133,9 +1149,8 @@ Da bi ovo radilo tokom reprodukcije u pozadini, postavite potrošnju baterije za
   <string name="morphe_music_smart_loudness_auto_limit_summary">Ograničava pojačanje na +2 dB. Veće pojačanje bez ove opcije zahtijeva potvrdu</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Pojačati tihe pjesme do +%s dB? Glasni dijelovi su komprimovani i Crossfade ograničava preklapanje pjesama, ali audio signal i dalje može doći do clippinga i distorzije.</string>
   <string name="morphe_music_smart_loudness_song_boost">Pojačanje glasnoće pjesme</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Povećava glasnoću svih pjesama, do dvostruke amplitude (+6 dB). Glasni dijelovi su komprimovani</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Pojačati sve pjesme za %s%%? Glasni dijelovi su komprimovani, ali audio signal i dalje može biti distorziran. Visoka glasnoća može oštetiti vaš sluh, zvučnike i slušalice.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Pojačaj tihe trake do +%1$s dB? Glasni dijelovi su kompresovani i Crossfade ograničava preklapanje traka, ali audio i dalje može doći do klipovanja i distorzije.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Zahtijeva do dvostruku amplitudu signala (+6 dB). Veći pojačaj može uzrokovati clipping, posebno kod glasnih traka.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Pojačati sve pjesme za %s%%? Veći pojačaj može uzrokovati clipping i distorziju. Visoka glasnoća može oštetiti vaš sluh, zvučnike i slušalice.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Pametne preuzimanja</string>
   <string name="morphe_music_smart_downloads_screen_summary">Automatski preuzmite pjesme koje često puštate</string>

@@ -562,17 +562,22 @@ Ili kuhakikisha scrobbling inasawazishwa wakati wa uchezaji wa nyuma, hakikisha 
 Hifadhidata hii ina leseni chini ya ODC Open Database License (ODbL). Maingizo kutoka Soul Over AI ya xoundbyte yana leseni chini ya CC BY 4.0. Haihusiani na au kuidhinishwa na SoundProof au Soul Over AI."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Sanaa ya uhuishaji</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Onyesha sanaa ya uhuishaji ya Spotify na Apple Music kwenye kicheza nyimbo</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Onyesha sanaa ya animated ya Spotify, Apple Music na Yandex Music kwenye kinawiri</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Inaonyesha Spotify Canvas ya wimbo kama mandhari ya kicheza nyimbo, ikiwa wimbo una moja. Inahitaji tokeni ya Spotify. Kichwa na msanii wa kila wimbo hutumwa kwa Spotify</string>
+  <string name="morphe_music_spotify_canvas_summary">Inaonyesha Spotify Canvas ya wimbo kama mandhari ya kinawiri, ikiwa wimbo huo unayo. Inahitaji token ya Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Tokeni ya Spotify</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Kuki ya sp_dc ya Spotify. Mashairi ya Spotify yanatumia tokeni hiyo hiyo</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify haikubali tena tokeni hii. Gusa ili ubandike kuki mpya ya sp_dc</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Vipande vya video vya Yandex Music</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Inaonyesha kipande cha video cha Yandex Music kama mandhari ya kinawiri, ikiwa wimbo huo unacho. Haipatikani katika nchi zote</string>
+  <string name="morphe_music_artwork_background_brightness_title">Mwangaza wa video ya mandhari</string>
   <string name="morphe_music_apple_music_artwork_title">Sanaa ya Apple Music inayocheza</string>
-  <string name="morphe_music_apple_music_artwork_summary">Inaonyesha sanaa ya albamu inayocheza ya Apple Music kwenye kicheza, ikiwa albamu ina sanaa hiyo. Kichwa, msanii na albamu ya kila wimbo hutumwa kwenda Apple Music</string>
+  <string name="morphe_music_apple_music_artwork_summary">Inaonyesha sanaa ya animated ya albamu ya Apple Music kwenye kinawiri, ikiwa albamu hiyo inayo</string>
   <string name="morphe_music_animated_artwork_priority_title">Sanaa inayopendelewa</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Inaonyesha video ya Canvas inayojirudia kama mandhario ya kidchezaji. Inatumia tokeni yako ya Spotify, sawa na mashairi ya Spotify.&lt;br&gt;&lt;br&gt;&lt;b&gt;Sanaa ya Apple Music&lt;/b&gt;&lt;br&gt;Inaonyesha sanaa ya albamu inayocheza juu ya sanaa ya kidchezaji.&lt;br&gt;&lt;br&gt;&lt;b&gt;Vipande vya video vya Yandex Music&lt;/b&gt;&lt;br&gt;Inaonyesha kipande cha video inayojirudia kama mandhario ya kidchezaji. Hakuna akaunti inayohitajika, lakini Yandex Music haipatikani katika nchi zote.&lt;br&gt;&lt;br&gt;&lt;b&gt;Sanaa inayopendelewa&lt;/b&gt;&lt;br&gt;Ikiwa zaidi ya moja imewashwa, sanaa inayopendelewa hutumiwa wakati wimbo unapokuwa nayo. Sanaa inayocheza haionyeshwi wakati kidchezaji kinapoonyesha video.&lt;br&gt;&lt;br&gt;&lt;b&gt;Kanusho&lt;/b&gt;&lt;br&gt;Spotify Canvas hutumia API isiyo rasmi ya Spotify ukiwa na akaunti yako ya Spotify. Itumie kwa tahadhari.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Mashairi hayapatikani kwa faili hili la kifaa.</string>
   <string name="morphe_music_lyrics_enabled_title">Tumia mashairi ya upande wa tatu</string>
@@ -656,6 +661,9 @@ Safu ya kwanza ni neno, ya pili ni usomaji wake; safu za ziada na mistari isiyo 
   <string name="morphe_music_lyrics_cache_offsets_cleared">Offset za muda zimefutwa</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Futa %1$s MB (%2$s vipengele) vya data zote za mashairi zilizohifadhiwa kwenye kifaa hiki?</string>
   <string name="morphe_music_token_dialog_get_token">Pata tokeni</string>
+  <string name="morphe_music_token_dialog_log_in">Ingia</string>
+  <string name="morphe_music_cookie_login_continue">Endelea</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView haipatikani. Isakinishe au iwashe ili uweze kuingia</string>
   <string name="morphe_music_apple_music_token_title">Token ya Mtumiaji wa Media ya Apple Music</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Bandika kuki ya media-user-token kutoka music.apple.com
 
@@ -667,12 +675,18 @@ Hatua:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token imefutwa</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: media-user-token si sahihi - tafadhali angalia na ujaribu tena</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Bandika cookie ya sp_dc kutoka Spotify.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Gusa Ingia ili uingie kwenye Spotify, au nakili cookie ya sp_dc kutoka Spotify.
 
-Hatua:
-1. Ingia kwenye open.spotify.com
+Hatua za kunakili cookie:
+1. Ingia kupitia open.spotify.com
 2. Fungua DevTools → Application → Cookies → open.spotify.com
 3. Nakili thamani ya \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Ingia kwenye Spotify</string>
+  <string name="morphe_music_spotify_login_confirm">"Ukurasa wa kuingia wa Spotify unafunguka katika programu hii, na cookie ya sp_dc huhifadhiwa mara tu unapokuwa umeingia.
+
+Kutumia akaunti ya Spotify kwa njia hii hakuidhinishwa na masharti ya matumizi ya Spotify, na Spotify inaweza kuzuia au kuzima akaunti hiyo.
+
+Ingia kwa kutumia barua pepe na nywila au msimbo wa kuingia. Kuingia kwa kutumia Google, Facebook au Apple kunaweza kisifanye kazi hapa."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc imehifadhiwa</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc imefutwa</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc haifanyi kazi tena. Bandika mpya kwenye mipangilio</string>
@@ -948,6 +962,7 @@ Gusa hapa chini mara mbili ili kurekodi sehemu ya SponsorBlock"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Lugha lengwa ya romanization au ubadilishaji wa maandishi:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Hakuweza kutafsiri mashairi</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Hakuweza kutafsiri mashairi: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Imeandikwa kwa herufi za Kilatini</string>
   <string name="morphe_romanize_language_DEFAULT">Kiotomatiki</string>
   <string name="morphe_music_lyrics_romanizing">Inaandikwa kwa herufi za Kilatini…</string>
@@ -1030,6 +1045,7 @@ Mashairi yanatoka kwa huduma za upande wa tatu ambazo hazihusiani, hazifadhiliwi
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Weka alama za nukuu kwenye majina na thamani, k.m. {\"temperature\": 0.3}. Thamani isiyo na alama za nukuu yenye / au : itakataliwa. Model na jumbe haziwezi kuwekwa hapa.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Juhudi za utoaji hoja</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Kawaida</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Juu sana</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Ufunguo wa uthibitishaji (Bure au Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI imeshindwa kugundua sehemu za wimbo huu</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Inagundua</string>
@@ -1134,9 +1150,8 @@ Ili kuendelea kufanya kazi wakati wa uchezaji wa nyuma, weka matumizi ya betri y
   <string name="morphe_music_smart_loudness_auto_limit_summary">Inazuia kuongeza hadi +2 dB. Kuongeza zaidi ya hapo bila hii kunahitaji kuthibitishwa</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Ongeza nyimbo tulivu hadi +%s dB? Sehemu zenye sauti kubwa hupunguzwa na Crossfade huzuia nyimbo zinazopingana, lakini sauti bado inaweza kukatika na kukwaruza.</string>
   <string name="morphe_music_smart_loudness_song_boost">Ongezeko la sauti ya wimbo</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Hupandisha sauti ya nyimbo zote, hadi mara mbili ya amplitude (+6 dB). Sehemu zenye sauti kubwa hupunguzwa</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Ongeza nyimbo zote kwa %s%%? Sehemu zenye sauti kubwa hupunguzwa, lakini sauti bado inaweza kukwaruza. Sauti ya juu inaweza kuharibu usikivu wako, spika na headphones.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Ongeza sauti ya nyimbo za chini hadi +%1$s dB? Sehemu zenye sauti kubwa zinashushwa na Crossfade inazuia nyimbo kuingiliana, lakini sauti bado inaweza kukatika na kupata mivurugiko.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Inaongeza hadi mara mbili ya ukubwa wa ishara (+6 dB). Gain ya juu inaweza kusababisha clipping, hasa kwenye nyimbo zenye sauti kubwa.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Ongeza nyimbo zote kwa %s%%? Gain ya juu inaweza kusababisha clipping na distortion. Sauti kubwa inaweza kuharibu usikivu wako, spika na headphones.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Vipakuliwa vyenye akili</string>
   <string name="morphe_music_smart_downloads_screen_summary">Pakua nyimbo unazocheza mara nyingi kiotomatiki</string>

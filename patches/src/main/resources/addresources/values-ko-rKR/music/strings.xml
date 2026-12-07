@@ -562,17 +562,22 @@ Second \"item\" text"</string>
 데이터베이스는 ODC Open Database License (ODbL)에 따라 라이선스가 부여됩니다. xoundbyte의 Soul Over AI 항목은 CC BY 4.0 라이선스를 따릅니다. SoundProof 또는 Soul Over AI와 제휴하거나 보증받지 않았습니다."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">애니메이션 아트워크</string>
-  <string name="morphe_music_animated_artwork_screen_summary">플레이어에 Spotify 및 Apple Music의 애니메이션 아트워크를 표시합니다</string>
+  <string name="morphe_music_animated_artwork_screen_summary">플레이어에 Spotify, Apple Music 및 Yandex Music의 애니메이션 아트워크를 표시합니다</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">곡에 Canvas가 있는 경우, 해당 Spotify Canvas를 플레이어의 배경으로 표시합니다. Spotify 토큰이 필요합니다. 각 곡의 제목과 아티스트 정보가 Spotify로 전송됩니다</string>
+  <string name="morphe_music_spotify_canvas_summary">곡에 Spotify Canvas가 있는 경우 이를 플레이어 배경으로 표시합니다. Spotify 토큰이 필요합니다</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotify 토큰</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Spotify의 sp_dc 쿠키입니다. Spotify 가사 기능에서도 동일한 토큰을 사용합니다</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify에서 더 이상 이 토큰을 허용하지 않습니다. 탭하여 새 sp_dc 쿠키를 붙여넣으세요</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Yandex Music 비디오 샷</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">곡에 Yandex Music 비디오 샷이 있는 경우 이를 플레이어 배경으로 표시합니다. 일부 국가에서는 사용할 수 없습니다</string>
+  <string name="morphe_music_artwork_background_brightness_title">배경 비디오 밝기</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music 애니메이션 아트워크</string>
-  <string name="morphe_music_apple_music_artwork_summary">앨범에 애니메이션 아트워크가 있는 경우, 플레이어에 Apple Music의 애니메이션 앨범 아트워크를 표시합니다. 각 곡의 제목, 아티스트 및 앨범 정보가 Apple Music으로 전송됩니다</string>
+  <string name="morphe_music_apple_music_artwork_summary">앨범에 Apple Music 애니메이션 앨범 아트워크가 있는 경우 플레이어에 표시합니다</string>
   <string name="morphe_music_animated_artwork_priority_title">선호하는 아트워크</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;루프 형태의 Canvas 비디오를 플레이어 배경으로 표시합니다. Spotify 가사와 마찬가지로 Spotify 토큰을 사용합니다.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music 아트워크&lt;/b&gt;&lt;br&gt;플레이어 아트워크 위에 애니메이션 앨범 아트워크를 표시합니다.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music 비디오 샷&lt;/b&gt;&lt;br&gt;루프 형태의 비디오 샷을 플레이어 배경으로 표시합니다. 계정은 필요하지 않으나, Yandex Music은 모든 국가에서 이용 가능하지 않습니다.&lt;br&gt;&lt;br&gt;&lt;b&gt;기본 아트워크&lt;/b&gt;&lt;br&gt;둘 이상 활성화된 경우, 곡에 해당 아트워크가 있을 때 기본 아트워크가 사용됩니다. 플레이어에서 비디오를 표시하는 동안에는 애니메이션 아트워크가 표시되지 않습니다.&lt;br&gt;&lt;br&gt;&lt;b&gt;면책 조항&lt;/b&gt;&lt;br&gt;Spotify Canvas는 Spotify 계정을 통해 비공식 Spotify API를 사용합니다. 주의해서 사용하시기 바랍니다.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">이 기기 파일에서는 가사를 사용할 수 없습니다.</string>
   <string name="morphe_music_lyrics_enabled_title">서드파티 가사 사용하기</string>
@@ -656,6 +661,9 @@ Rime 단어 목록에서 읽어 올 단어 목록에 체크한 다음 '저장'�
   <string name="morphe_music_lyrics_cache_offsets_cleared">임시 오프셋이 삭제되었습니다</string>
   <string name="morphe_music_lyrics_cache_confirm_all">이 기기에 저장된 모든 캐시 가사 데이터 %1$s MB (%2$s개 항목)를 삭제하시겠습니까?</string>
   <string name="morphe_music_token_dialog_get_token">토큰 가져오기</string>
+  <string name="morphe_music_token_dialog_log_in">로그인</string>
+  <string name="morphe_music_cookie_login_continue">계속</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView를 사용할 수 없습니다. 로그인하려면 설치하거나 활성화하세요</string>
   <string name="morphe_music_apple_music_token_title">Apple Music Media-user-token</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"music.apple.com에서 media-user-token 쿠키를 붙여넣으세요
 
@@ -667,12 +675,18 @@ Rime 단어 목록에서 읽어 올 단어 목록에 체크한 다음 '저장'�
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token이 삭제됨</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: 잘못된 media-user-token - 확인 후 다시 시도하세요</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Spotify에서 sp_dc 쿠키를 붙여넣으세요
+  <string name="morphe_music_spotify_token_dialog_instruction">"로그인 버튼을 눌러 Spotify에 로그인하거나, Spotify에서 sp_dc 쿠키를 붙여넣으세요.
 
-단계:
-1. open.spotify.com에 로그인합니다
+쿠키를 붙여넣는 단계:
+1. open.spotify.com에서 로그인합니다
 2. 개발자 도구 → 애플리케이션 → 쿠키 → open.spotify.com을 엽니다
-3. 'sp_dc' 값을 복사합니다"</string>
+3. \"sp_dc\" 값을 복사합니다"</string>
+  <string name="morphe_music_spotify_login_title">Spotify 로그인</string>
+  <string name="morphe_music_spotify_login_confirm">"이 앱에서 Spotify 로그인 페이지가 열리며, 로그인하면 sp_dc 쿠키가 저장됩니다.
+
+이런 방식으로 Spotify 계정을 사용하는 것은 Spotify 이용 약관에서 권장하지 않으며, Spotify가 계정을 차단하거나 비활성화할 수 있습니다.
+
+이메일과 비밀번호 또는 로그인 코드로 로그인하세요. Google, Facebook 또는 Apple 계정을 통한 로그인은 여기에서 작동하지 않을 수 있습니다."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc가 저장됨</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc가 삭제됨</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc가 더 이상 작동하지 않습니다. 설정에서 새 토큰을 붙여넣으세요</string>
@@ -950,6 +964,7 @@ LOGIN_INFO"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"로마자 표기 또는 음역 대상 언어:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">가사를 번역할 수 없습니다</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">가사를 번역할 수 없습니다: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">로마자 표기됨</string>
   <string name="morphe_romanize_language_DEFAULT">자동</string>
   <string name="morphe_music_lyrics_romanizing">로마자 표기 중…</string>
@@ -1032,6 +1047,7 @@ LOGIN_INFO"</string>
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">이름과 값을 큰따옴표로 묶어 입력하세요 (예시: {\"temperature\": 0.3}). 따옴표로 묶지 않은 값에 / 또는 :가 포함되어 있으면 입력이 거부됩니다. 모델과 메시지는 여기에서 설정할 수 없습니다</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">추론 강도</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">기본값</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">매우 높음</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">인증 키 (무료 또는 프로)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI가 이 트랙의 구간을 감지하지 못했습니다</string>
   <string name="morphe_music_lyrics_ai_section_detecting">감지하는 중</string>
@@ -1136,9 +1152,8 @@ LOGIN_INFO"</string>
   <string name="morphe_music_smart_loudness_auto_limit_summary">부스트를 +2 dB로 제한합니다. 이 기능 없이 더 높은 부스트를 사용하려면 확인이 필요합니다</string>
   <string name="morphe_music_smart_loudness_confirm_gain">조용한 트랙을 최대 +%s dB까지 부스트하시겠습니까? 큰 소리 부분은 압축되고 크로스페이드가 겹치는 트랙을 제한하지만, 오디오 클리핑 및 왜곡이 발생할 수 있습니다.</string>
   <string name="morphe_music_smart_loudness_song_boost">곡 볼륨 부스트</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">모든 곡의 볼륨을 최대 진폭의 2배(+6 dB)까지 높입니다. 큰 소리 부분은 압축됩니다</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">모든 곡을 %s%% 부스트하시겠습니까? 큰 소리 부분은 압축되지만, 오디오 왜곡이 발생할 수 있습니다. 높은 볼륨은 청력, 스피커 및 헤드폰에 손상을 줄 수 있습니다.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">조용한 트랙의 볼륨을 최대 +%1$s dB까지 높이시겠습니까? 큰 부분은 압축되고 크로스페이드가 중첩되는 트랙을 제한하지만, 여전히 오디오 클리핑 및 왜곡이 발생할 수 있습니다.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">신호 진폭을 최대 2배(+6 dB)까지 높입니다. 게인이 너무 높으면 특히 소리가 큰 트랙에서 클리핑이 발생할 수 있습니다.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">모든 곡을 %s%%만큼 증폭하시겠습니까? 게인이 높으면 클리핑과 왜곡이 발생할 수 있습니다. 높은 볼륨은 청력, 스피커 및 헤드폰에 손상을 줄 수 있습니다.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">스마트 다운로드</string>
   <string name="morphe_music_smart_downloads_screen_summary">자주 재생하는 곡을 자동으로 다운로드합니다</string>

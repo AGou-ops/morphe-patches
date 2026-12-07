@@ -562,17 +562,22 @@ Et tagada scrobblingi sünkroonimine taustal taasesituse ajal, veendu, et YouTub
 Andmebaas on litsentseeritud ODC Open Database License (ODbL) järgi. xoundbyte'i Soul Over AI kirjekandmed on litsentseeritud CC BY 4.0 järgi. Mitte seotud SoundProofi või Soul Over AI-ga ega nende poolt heaks kiidetud."</string>
   <!-- layout.animatedartwork.animatedArtworkPatch -->
   <string name="morphe_music_animated_artwork_screen_title">Animeeritud albumikunst</string>
-  <string name="morphe_music_animated_artwork_screen_summary">Kuva pleieri ekraanil Spotify ja Apple Musici animeeritud albumikunst</string>
+  <string name="morphe_music_animated_artwork_screen_summary">Kuva Spotify, Apple Music ja Yandex Musici animeeritud albumikunst playeris</string>
   <string name="morphe_music_spotify_canvas_title">Spotify Canvas</string>
-  <string name="morphe_music_spotify_canvas_summary">Kuvab laulu Spotify Canvase pleieri taustal, kui laulul on selline olemas. Vajalik on Spotify token. Iga laulu pealkiri ja artist saadetakse Spotifyle</string>
+  <string name="morphe_music_spotify_canvas_summary">Kuvab laulu Spotify Canvasi playeri taustaks, kui laulul on selline olemas. Võib nõuda Spotify tokent</string>
   <string name="morphe_music_animated_artwork_spotify_token_title">Spotify token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary">Spotify sp_dc küpsis. Spotify laulutekstide jaoks kasutatakse sama token</string>
   <string name="morphe_music_animated_artwork_spotify_token_summary_rejected">Spotify ei aktsepteeri enam seda tokenit. Puuduta, et kleepida uus sp_dc küpsis</string>
+  <string name="morphe_music_yandex_music_video_shot_title">Yandex Musici videolõigud</string>
+  <string name="morphe_music_yandex_music_video_shot_summary">Kuvab Yandex Musici videolõigu playeri taustaks, kui laulul on selline olemas. Ei ole saadaval kõigis riikides</string>
+  <string name="morphe_music_artwork_background_brightness_title">Taustavideo helegus</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Musici animeeritud albumikunst</string>
-  <string name="morphe_music_apple_music_artwork_summary">Kuvab mängijas Apple Musici animeeritud albumikunsti, kui albumil selline on. Iga laulu pealkiri, artist ja album saadetakse Apple Musici</string>
+  <string name="morphe_music_apple_music_artwork_summary">Kuvab Apple Musici animeeritud albumikunsti playeris, kui albumil on selline olemas</string>
   <string name="morphe_music_animated_artwork_priority_title">Eelistatud albumikunst</string>
   <string name="morphe_music_animated_artwork_priority_entry_spotify_canvas">Spotify Canvas</string>
   <string name="morphe_music_animated_artwork_priority_entry_apple_music">Apple Music</string>
+  <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
+  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;Kuvat korduva Canvasi videofaili mängija taustana. Kasutab teie Spotify tokent, samamoodi kui Spotify laulutekstid.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Musici albumikaanid&lt;/b&gt;&lt;br&gt;Kuvatab animeeritud albumikaanid mängija albumikaanide kohal.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Musici videolõigud&lt;/b&gt;&lt;br&gt;Kuvatab korduvat videolõiku mängija taustana. Kontot ei ole vaja, kuid Yandex Music ei ole kõigis riikides saadaval.&lt;br&gt;&lt;br&gt;&lt;b&gt;Eelistatud kaanid&lt;/b&gt;&lt;br&gt;Kui on aktiveeritud rohkem kui üks, kasutatakse eelistatud kaane siis, kui laulul on see saadaval. Animeeritud kaane ei kuvata, kui mängija näitab videot.&lt;br&gt;&lt;br&gt;&lt;b&gt;Vastutuse piiramine&lt;/b&gt;&lt;br&gt;Spotify Canvas kasutab teie Spotify kontoga mitteofitsiaalset Spotify API-t. Kasutage seda ettevaatavalt.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">Laulusõnad ei ole selle seadme faili jaoks saadaval.</string>
   <string name="morphe_music_lyrics_enabled_title">Kasuta kolmandate osapoolte laulusõnu</string>
@@ -657,6 +662,9 @@ Esimeses veerus on sõna ja teises selle hääldus. Täiendavaid veerge ja ridu,
   <string name="morphe_music_lyrics_cache_offsets_cleared">Ajutised nihked tühistatud</string>
   <string name="morphe_music_lyrics_cache_confirm_all">Kustutada selle seadmesse salvestatud kogu vahemälule kirjutatud laulusõnade andmed (%1$s MB, %2$s üksust)?</string>
   <string name="morphe_music_token_dialog_get_token">Hangi token</string>
+  <string name="morphe_music_token_dialog_log_in">Logi sisse</string>
+  <string name="morphe_music_cookie_login_continue">Jätka</string>
+  <string name="morphe_music_cookie_login_no_webview">Android System WebView ei ole saadaval. Sisselogimiseks installige või aktiveerige see</string>
   <string name="morphe_music_apple_music_token_title">Apple Music Media-kasutaja-token</string>
   <string name="morphe_music_apple_music_token_dialog_instruction">"Kleepige music.apple.com cookie media-user-token
 
@@ -668,12 +676,18 @@ Sammud:
   <string name="morphe_music_apple_music_token_toast_cleared">Apple Music: media-user-token on kustutatud</string>
   <string name="morphe_music_apple_music_token_toast_invalid">Apple Music: kehtetu media-user-token – palun kontrollige ja proovige uuesti</string>
   <string name="morphe_music_spotify_token_title">Spotify SpDc</string>
-  <string name="morphe_music_spotify_token_dialog_instruction">"Kleepige Spotify cookie sp_dc.
+  <string name="morphe_music_spotify_token_dialog_instruction">"Puudutage Logi sisse, et logida sisse Spotifysse, või kleepige Spotify sp_dc cookie.
 
-Sammud:
+Sammud cookie kleepimiseks:
 1. Logige sisse open.spotify.com
 2. Avage DevTools → Application → Cookies → open.spotify.com
 3. Kopeerige väärtus \"sp_dc\""</string>
+  <string name="morphe_music_spotify_login_title">Logi sisse Spotifysse</string>
+  <string name="morphe_music_spotify_login_confirm">"Spotify sisselogimislehek avaneb selles rakenduses ja sp_dc cookie salvestatakse pärast sisselogimist.
+
+Spotify konto kasutamine sellel viisil ei ole vastavus Spotify kasutustingimustega ning Spotify võib konto blokeerida või disable'ida.
+
+Logige sisse e-posti ja parooliga või sisselogimiskoodiga. Google'i, Facebooki või Apple'i kaudu sisselogimine ei pruugi siin toimida."</string>
   <string name="morphe_music_spotify_token_toast_saved">Spotify: sp_dc on salvestatud</string>
   <string name="morphe_music_spotify_token_toast_cleared">Spotify: sp_dc on kustutatud</string>
   <string name="morphe_music_spotify_token_toast_rejected">Spotify: sp_dc ei tööta enam. Sisestage seadetele uus token</string>
@@ -949,6 +963,7 @@ Puuduta allpool kaks korda, et salvestada SponsorBlock segment"</string>
   <string name="morphe_music_lyrics_romanization_target_language">"Romaniseerimise või transliteratsiooni sihtkeel:
 %s"</string>
   <string name="morphe_music_lyrics_translate_failed">Laulusõnu ei õnnestunud tõlkida</string>
+  <string name="morphe_music_lyrics_translate_failed_reason">Laulusõnu ei õnnestunud tõlkida: %s</string>
   <string name="morphe_music_lyrics_romanize_hide">Romaniseeritud</string>
   <string name="morphe_romanize_language_DEFAULT">Automaatne</string>
   <string name="morphe_music_lyrics_romanizing">Romaniseerimine…</string>
@@ -1031,6 +1046,7 @@ Laulutekstid pärinevad kolmandate osapoolte teenustest, mis ei ole Morphega seo
   <string name="morphe_music_lyrics_ai_config_extra_body_hint">Pane nimed ja väärtused jutumärkidesse, nt. {\"temperature\": 0.3}. Väärtust, mis pole jutumärkidesse pandud ja sisaldab märki / või :, käsitletakse veana. Mudelit ja sõnumeid ei saa siin määrata.</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort">Mõtlemise panus</string>
   <string name="morphe_music_lyrics_ai_config_reasoning_effort_default">Vaikimisi</string>
+  <string name="morphe_music_lyrics_ai_config_reasoning_effort_xhigh">Eriti kõrge</string>
   <string name="morphe_music_lyrics_ai_config_deepl_key_label">Autentimisvõti (Tasuta või Pro)</string>
   <string name="morphe_music_lyrics_ai_section_failed">AI ei suutnud selle loo jaoks jaotusi tuvastada</string>
   <string name="morphe_music_lyrics_ai_section_detecting">Tuvastamine</string>
@@ -1135,9 +1151,8 @@ Et see töötaks ka taustal esituse ajal, määrake YouTube Musicu akukasutus se
   <string name="morphe_music_smart_loudness_auto_limit_summary">Piirab tõstust +2 dB-ni. Kõrgemat tõstust ilma selle funktsioonita tuleb kinnitada</string>
   <string name="morphe_music_smart_loudness_confirm_gain">Võimendada vaikseid lugusid kuni +%s dB? Valjad osad on kompressioonis ja Crossfade piirab kattuvaid rajasid, kuid heli võib siiski lõikuda ja moonutuda.</string>
   <string name="morphe_music_smart_loudness_song_boost">Laulude helitõstus</string>
-  <string name="morphe_music_smart_loudness_song_boost_summary">Tõstab kõigi laulude helitugevust kuni kahekordse amplitudini (+6 dB). Valjad osad on komprimeeritud</string>
-  <string name="morphe_music_smart_loudness_song_boost_confirm">Kas tõsta kõigi laulude helitugevust %s%%? Valjad osad on komprimeeritud, kuid heli võib siiski moonutuda. Kõrge helitugevus võib kahjustada teie kuulmist, kõlarid ja kõrvaklaape.</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Võimendada vaikseid lugusid kuni +%1$s dB? Valjad osad on kompressioonis ja Crossfade piirab kattuvaid rajasid, kuid heli võib siiski lõikuda ja moonutuda.</string>
+  <string name="morphe_music_smart_loudness_song_boost_summary">Suurendab signaali amplituudi kuni kahekordseni (+6 dB). Kõrgem võimendus võib põhjustada lõikamist, eriti valjatele rajadele.</string>
+  <string name="morphe_music_smart_loudness_song_boost_confirm">Kas suurendada kõiki lugusid %s%%? Kõrgem võimendus võib põhjustada lõikamist ja moonutust. Suur helitugevus võib kahjustada teie kuulmist, kõlarid ja kõrvaklapid.</string>
   <!-- interaction.downloads.smartDownloadsPatch -->
   <string name="morphe_music_smart_downloads_screen_title">Nutikad allalaadimised</string>
   <string name="morphe_music_smart_downloads_screen_summary">Laadi automaatselt alla laulud, mida kuulad sageli</string>
