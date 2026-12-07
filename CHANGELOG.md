@@ -1,3 +1,10 @@
+## [2.6.5](https://github.com/AGou-ops/morphe-patches/compare/v2.6.4...v2.6.5) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* build the GMS replacement pairs correctly ([229335f](https://github.com/AGou-ops/morphe-patches/commit/229335fcc9b8447e94141b5ec228e42ddb599369))
+* map GMS namespaces to the custom MicroG package ([8b3785c](https://github.com/AGou-ops/morphe-patches/commit/8b3785c4e1210b7157ef1e8f78f3b9279466ea68))
+
 ## [2.6.4](https://github.com/AGou-ops/morphe-patches/compare/v2.6.3...v2.6.4) (2026-12-07)
 
 ### 🐛 Bug Fixes
