@@ -87,6 +87,14 @@ internal object ServiceCheckFingerprint : Fingerprint(
     strings = listOf("Google Play Services not available")
 )
 
+internal object GmsCorePackageNameFingerprint : Fingerprint(
+    definingClass = EXTENSION_CLASS,
+    name = "getGmsCorePackageName",
+    accessFlags = listOf(AccessFlags.PRIVATE, AccessFlags.STATIC),
+    returnType = "Ljava/lang/String;",
+    parameters = listOf()
+)
+
 internal object GmsCoreSupportFingerprint : Fingerprint(
     definingClass = EXTENSION_CLASS,
     name = "getGmsCoreVendorGroupId",

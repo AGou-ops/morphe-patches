@@ -61,7 +61,7 @@ import app.morphe.extension.shared.ui.CustomDialog;
 @SuppressWarnings("unused")
 public class GmsCoreSupportPatch {
     private static final String GMS_CORE_PACKAGE_NAME
-            = getGmsCoreVendorGroupId() + ".android.gms";
+            = getGmsCorePackageName();
     private static final Uri GMS_CORE_PROVIDER
             = Uri.parse("content://" + getGmsCoreVendorGroupId() + ".android.gsf.gservices/prefix");
 
@@ -872,8 +872,13 @@ public class GmsCoreSupportPatch {
         //noinspection SwitchStatementWithTooFewBranches
         return switch (getGmsCoreVendorGroupId()) {
             case "app.revanced" -> "https://morphe.software/microg";
-            default -> getGmsCoreVendorGroupId() + ".android.gms";
+            default -> GMS_CORE_PACKAGE_NAME;
         };
+    }
+
+    @SuppressWarnings("SameReturnValue")
+    private static String getGmsCorePackageName() {
+        return "app.revanced.android.gms"; // Modified during patching.
     }
 
     @SuppressWarnings("SameReturnValue")

@@ -44,9 +44,23 @@ internal const val EXTENSION_CLASS =
     "Lapp/morphe/extension/shared/patches/GmsCoreSupportPatch;"
 
 /**
- * Old vendor id for maximum backwards compatibility.
+ * Package name of the MicroG build the patched apps connect to.
  */
-internal const val GMS_CORE_VENDOR_GROUP_ID = "app.revanced"
+internal const val GMS_CORE_PACKAGE_NAME = "com.yenaly1.han1meviewer"
+
+/**
+ * Vendor group id used by the MicroG namespaces, such as its permissions and providers.
+ */
+internal val GMS_CORE_VENDOR_GROUP_ID: String =
+    when {
+        GMS_CORE_PACKAGE_NAME.endsWith(".android.gms") ->
+            GMS_CORE_PACKAGE_NAME.removeSuffix(".android.gms")
+        GMS_CORE_PACKAGE_NAME.endsWith(".gms") ->
+            GMS_CORE_PACKAGE_NAME.removeSuffix(".gms")
+        // Custom application ids keep the two segment vendor id used by MicroG, and replace
+        // only the trailing ".android.gms" with their own suffix.
+        else -> GMS_CORE_PACKAGE_NAME.substringBeforeLast('.')
+    }
 
 /**
  * A patch that allows patched Google apps to run without root and under a different package name
@@ -108,7 +122,7 @@ fun gmsCoreSupportPatch(
 
         val exactReplacements = listOf(
             "com.google" to GMS_CORE_VENDOR_GROUP_ID,
-            "com.google.android.gms" to "$GMS_CORE_VENDOR_GROUP_ID.android.gms",
+            "com.google.android.gms" to GMS_CORE_PACKAGE_NAME,
 
             // Package names.
             "$fromPackageName.SuggestionProvider" to "$toPackageName.SuggestionProvider",
@@ -174,6 +188,11 @@ fun gmsCoreSupportPatch(
         // Change the vendor of GmsCore in the extension.
         GmsCoreSupportFingerprint.method.returnEarly(
             GMS_CORE_VENDOR_GROUP_ID
+        )
+
+        // Set the exact package name of GmsCore in the extension.
+        GmsCorePackageNameFingerprint.method.returnEarly(
+            GMS_CORE_PACKAGE_NAME
         )
 
         // GNP expects the original Google package even when the installed app is renamed.
@@ -532,19 +551,19 @@ fun gmsCoreSupportResourcePatch(
 
                 // Spoof package name and signature.
                 application.appendChild("meta-data") {
-                    setAttribute("android:name", "$GMS_CORE_VENDOR_GROUP_ID.android.gms.SPOOFED_PACKAGE_NAME")
+                    setAttribute("android:name", "$GMS_CORE_PACKAGE_NAME.SPOOFED_PACKAGE_NAME")
                     setAttribute("android:value", fromPackageName)
                 }
 
                 application.appendChild("meta-data") {
-                    setAttribute("android:name", "$GMS_CORE_VENDOR_GROUP_ID.android.gms.SPOOFED_PACKAGE_SIGNATURE")
+                    setAttribute("android:name", "$GMS_CORE_PACKAGE_NAME.SPOOFED_PACKAGE_SIGNATURE")
                     setAttribute("android:value", spoofedPackageSignature)
                 }
 
                 // GmsCore presence detection in extension.
                 application.appendChild("meta-data") {
-                    setAttribute("android:name", "app.revanced.MICROG_PACKAGE_NAME")
-                    setAttribute("android:value", "$GMS_CORE_VENDOR_GROUP_ID.android.gms")
+                    setAttribute("android:name", "$GMS_CORE_VENDOR_GROUP_ID.MICROG_PACKAGE_NAME")
+                    setAttribute("android:value", GMS_CORE_PACKAGE_NAME)
                 }
             }
         }
@@ -583,6 +602,9 @@ fun gmsCoreSupportResourcePatch(
                 // Also add the external PoToken provider app to the queries.
                 manifest.elements("queries").firstOrNull()?.let { queries ->
                     queries.appendChild("package") { setAttribute("android:name", "app.morphe.pot.helper") }
+                    if (queries.elements("package").none { it.attribute("android:name") == GMS_CORE_PACKAGE_NAME }) {
+                        queries.appendChild("package") { setAttribute("android:name", GMS_CORE_PACKAGE_NAME) }
+                    }
                     queries.parent!!.insertChild(queries.index + 1, "uses-permission") {
                         setAttribute("android:name", "android.permission.REQUEST_DELETE_PACKAGES")
                     }
@@ -597,7 +619,7 @@ fun gmsCoreSupportResourcePatch(
             IntentPreference(
                 "microg_settings",
                 intent = IntentPreference.Intent("", "org.microg.gms.ui.SettingsActivity") {
-                    "$GMS_CORE_VENDOR_GROUP_ID.android.gms"
+                    GMS_CORE_PACKAGE_NAME
                 }
             ),
             SwitchPreference("morphe_gms_core_battery_optimization_dialog")
